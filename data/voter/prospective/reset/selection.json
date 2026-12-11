@@ -1,0 +1,7020 @@
+[
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1037",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1037",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "10",
+      "10"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1037",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "10",
+      "10"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1037",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "10",
+      "10"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1037",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0031",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0031",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0031",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0031",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0031",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0625",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0625",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0625",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0625",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0625",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0714",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0714",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0714",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "576",
+      "576"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0714",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "576",
+      "576"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0714",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0732",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0732",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0732",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "1",
+      "1"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0732",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0732",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "70",
+      "70"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0080",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "70",
+      "70"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0080",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "70",
+      "70"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0080",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "70",
+      "70"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0080",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "70",
+      "70"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0080",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "85",
+      "85"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0763",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0763",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0763",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0763",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0763",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "30",
+      "30"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1309",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "30",
+      "30"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1309",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "30",
+      "30"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1309",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "30",
+      "30"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1309",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "30",
+      "30"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1309",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "9",
+      "9"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0277",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0277",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "9",
+      "9"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0277",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "9",
+      "9"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0277",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "9",
+      "9"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0277",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0616",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0616",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0616",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0616",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0616",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [
+      0
+    ],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0,
+      1
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0090",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0090",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0090",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0090",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0090",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "120",
+      "120"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0679",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0679",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "120",
+      "120"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0679",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "120",
+      "120"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0679",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "180",
+      "180"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0679",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [
+      1
+    ],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0,
+      1
+    ],
+    "expected_endpoint_actions": [
+      "60",
+      null
+    ],
+    "greedy_pins": [
+      1,
+      1
+    ],
+    "minimum_pins": [
+      1,
+      1
+    ],
+    "question": "GSM8K-test-1134",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1134",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1134",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1134",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1134",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0884",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0884",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "50",
+      "50"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0884",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0884",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0884",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "71",
+      "71"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1293",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1293",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "71",
+      "71"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1293",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "71",
+      "71"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1293",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1293",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "2.5",
+      "2.5"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0437",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "2.5",
+      "2.5"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0437",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "2.5",
+      "2.5"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0437",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "2.5",
+      "2.5"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0437",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "2.5",
+      "2.5"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0437",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0907",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0907",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0907",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0907",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0907",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "105",
+      "105"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0165",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0165",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "105",
+      "105"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0165",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "105",
+      "105"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0165",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "105",
+      "105"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0165",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "60",
+      "60"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0339",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0339",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [
+      1
+    ],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0,
+      1
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0339",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0339",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "60",
+      "60"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0339",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "8",
+      "8"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0905",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "8",
+      "8"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0905",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0905",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "8",
+      "8"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0905",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "8",
+      "8"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0905",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1010",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1010",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1010",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1010",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1010",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0689",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0689",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0689",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0689",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0689",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0269",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "1375",
+      "1375"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0269",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "1375",
+      "1375"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0269",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "1375",
+      "1375"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0269",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0269",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0250",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0250",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0250",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0250",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0250",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0863",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0863",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0863",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0863",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0863",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0672",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0672",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0672",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0672",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0672",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1054",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1054",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "45",
+      "45"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1054",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1054",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1054",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "3",
+      "3"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1226",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1226",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1226",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "3",
+      "3"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1226",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "3",
+      "3"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1226",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0735",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0735",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "18",
+      "18"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0735",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0735",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0735",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1156",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "15",
+      "15"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1156",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1156",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1156",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1156",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "168",
+      "168"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0709",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "168",
+      "168"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0709",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0709",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "144",
+      "144"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0709",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0709",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0799",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0799",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0799",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0799",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0799",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0018",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0018",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0018",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0018",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0018",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1231",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "380",
+      "380"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1231",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "380",
+      "380"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1231",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1231",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1231",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "280",
+      "280"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0941",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "280",
+      "280"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0941",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "280",
+      "280"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0941",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "280",
+      "280"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0941",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "280",
+      "280"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0941",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0652",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0652",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0652",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0652",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0652",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0746",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0746",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0746",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0746",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0746",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "594",
+      "594"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1312",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "594",
+      "594"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1312",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "594",
+      "594"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1312",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "594",
+      "594"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1312",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "594",
+      "594"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1312",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0716",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "38500",
+      "38500"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0716",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "385000",
+      "385000"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0716",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0716",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "38500",
+      "38500"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0716",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1162",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1162",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1162",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1162",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1162",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1174",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1174",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1174",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1174",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1174",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0505",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0505",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0505",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0505",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0505",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [
+      2
+    ],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0,
+      1
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0428",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0428",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0428",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0428",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0428",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0321",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0321",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0321",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0321",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [
+      0
+    ],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0,
+      1
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0321",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0847",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0847",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0847",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0847",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0847",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "7",
+      "7"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0906",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "7",
+      "7"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0906",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "7",
+      "7"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0906",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "7",
+      "7"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0906",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "7",
+      "7"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0906",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [
+      1
+    ],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0,
+      1
+    ],
+    "expected_endpoint_actions": [
+      "43",
+      "43"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0531",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "47",
+      "47"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0531",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "47",
+      "47"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0531",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0531",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0531",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "21",
+      "21"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0380",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "21",
+      "21"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0380",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "21",
+      "21"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0380",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "21",
+      "21"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0380",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "21",
+      "21"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0380",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1061",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1061",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "31",
+      "31"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1061",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1061",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-1061",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 0,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "940",
+      "940"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0132",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 1,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0132",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 2,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      null,
+      null
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0132",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 3,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "940",
+      "940"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0132",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  },
+  {
+    "batch": 4,
+    "changed_slots": [],
+    "cohort": "fixed-profile-50-reset",
+    "endpoint_masks": [
+      0
+    ],
+    "expected_endpoint_actions": [
+      "940",
+      "940"
+    ],
+    "greedy_pins": [
+      0,
+      0
+    ],
+    "minimum_pins": [
+      0,
+      0
+    ],
+    "question": "GSM8K-test-0132",
+    "rankings": {
+      "endpoint_only": [],
+      "first_change": [],
+      "greedy_certificate": [],
+      "greedy_coverage": [],
+      "minimum_certificate": []
+    }
+  }
+]

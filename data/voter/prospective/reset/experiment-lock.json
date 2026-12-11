@@ -1,0 +1,85 @@
+{
+  "baseline_tradeoff": "Exact and greedy pin solvers get identical labels. Greedy-coverage baseline uses same labels/features and picks any unused hybrid; exact and greedy certificates prioritize tests inside either sufficient cube then both fall back to unrestricted coverage. No selector tests a mutant or sees failures at design time.",
+  "endpoint_plan": "Same distinct endpoints first. Focal budget is two new voter tests per pair. Budgets 0,1,4,8 are a sensitivity curve.",
+  "families": [
+    "validity",
+    "threshold",
+    "indexing",
+    "counting",
+    "fallback"
+  ],
+  "generalization": "New verified questions under the frozen protocol; captured labels alone do not imply jointly reachable mixed executions.",
+  "input_sha256": "71754f19f9ef4fc928ff395f730981bd4b1448ee1628e0da2f47e68b103312c2",
+  "mutants": {
+    "allow_one_failed_parse": "validity",
+    "count_only_contiguous_runs": "counting",
+    "drop_first_vote": "indexing",
+    "drop_last_vote": "indexing",
+    "duplicate_first_instead_of_last": "indexing",
+    "duplicate_last_instead_of_first": "indexing",
+    "first_label_on_no_majority": "fallback",
+    "gate_on_first_slot_only": "validity",
+    "high_threshold_four": "threshold",
+    "ignore_failed_parse": "validity",
+    "invalid_as_numeric_zero": "validity",
+    "low_threshold_two": "threshold",
+    "majority_of_valid_inputs": "threshold",
+    "only_first_candidate_check": "counting",
+    "only_last_candidate_check": "counting",
+    "plurality_fallback_first_tie": "fallback",
+    "truncate_decimal_keys": "counting"
+  },
+  "non_equivalence": "Brute-force distinct behavioral signatures against an independent oracle on all six-to-the-fifth abstract vectors (recheck on recorded support); exclude an equivalent suite, never relabel unexposed functional variants as production defects.",
+  "plan_sha256": "0f8596db92bd6fdd28328a524224b5d3d68c09eeb2e022e146928a4d74b3c259",
+  "scripts": {
+    "capture_pairs.py": "ec57794c2372589da06e658506f3f2bfa9aca9fa733bab9551b06ceb347d3a71",
+    "mutants.py": "b94d179998915e2ebc23784341738da46fd83559435d1f0416642708279bf9f0",
+    "voter_eval.py": "ad799db061efa8af2c4d4bc2fed0315c40c6ef427e60641a5f4f409be9e135cc"
+  },
+  "strategies": [
+    "endpoint_only",
+    "first_change",
+    "greedy_coverage",
+    "greedy_certificate",
+    "minimum_certificate"
+  ],
+  "test_budgets": [
+    0,
+    1,
+    2,
+    4,
+    8
+  ],
+  "test_data": "Verified 50-question cohort. Ten APC configuration pairs or five same-configuration forward pairs per question.",
+  "test_data_provenance": {
+    "condition": "configuration-reset",
+    "hardware_verification": [
+      {
+        "filename": "pairs.jsonl",
+        "sha256": "fead377599181c41453bc3a43cea430417eb677031e68d8b08ac21e67061eedc"
+      },
+      {
+        "filename": "summary.json",
+        "sha256": "9d7eb445bd1789366b91c84eaf64af58564a162c2151082565541b0cc30989a9"
+      },
+      {
+        "filename": "verified-capture.sha256",
+        "sha256": "295ed188f9a81b35c7954e244fe45a9f9333f02ba21f0f1687911dce3df5c9fa"
+      },
+      {
+        "filename": "metal-independent.json",
+        "sha256": "17b91cdabbac4aefe165085cb4d7050f5e9fa60b34812b50fe7bc6ed266d5a8f"
+      },
+      {
+        "filename": "freeze.json",
+        "sha256": "61ce526eace3adbb88a59ec128952fc2f73d84511a68530a212f239c25f229da"
+      }
+    ],
+    "method_manifest_sha256": "6c38776fdcb14eec330d0b519542cdd5870bbd1a42cdf4bdc7db755f3140bc02",
+    "verified_pair_export": {
+      "filename": "voter-prospective-source.jsonl",
+      "sha256": "319d589881db0adb857aaf1331a2b90ac39361a1677af110f9184c0dfc74926a"
+    }
+  },
+  "voter_spec": "Five parsed decimals required, unique answer appearing at least three times; otherwise abstain. Parse-invalid is None. Score released label or abstain."
+}

@@ -1,0 +1,3 @@
+# Optional. The primary checks and synthetic voter tests use Python 3.12 only.
+pydantic==2.13.4
+matplotlib==3.11.0

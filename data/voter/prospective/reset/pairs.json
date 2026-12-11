@@ -1,0 +1,4785 @@
+{
+  "condition": "configuration-reset",
+  "pairs": [
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1037",
+      "x": [
+        null,
+        "10",
+        "10",
+        "10",
+        null
+      ],
+      "z": [
+        null,
+        "10",
+        "10",
+        "10",
+        null
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1037",
+      "x": [
+        "60",
+        "10",
+        "80",
+        "10",
+        "80"
+      ],
+      "z": [
+        "60",
+        "10",
+        "80",
+        "10",
+        "80"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1037",
+      "x": [
+        "10",
+        "8",
+        "10",
+        "10",
+        "10"
+      ],
+      "z": [
+        "10",
+        "8",
+        "10",
+        "10",
+        "10"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1037",
+      "x": [
+        "80",
+        "10",
+        "10",
+        "80",
+        "10"
+      ],
+      "z": [
+        "80",
+        "10",
+        "10",
+        "80",
+        "10"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1037",
+      "x": [
+        "10",
+        "60",
+        "10",
+        "10",
+        "10"
+      ],
+      "z": [
+        "10",
+        "60",
+        "10",
+        "10",
+        "10"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0031",
+      "x": [
+        "87",
+        "142",
+        null,
+        null,
+        "109"
+      ],
+      "z": [
+        "87",
+        "142",
+        null,
+        null,
+        "109"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0031",
+      "x": [
+        "109",
+        null,
+        "9",
+        "109",
+        "88.5"
+      ],
+      "z": [
+        "109",
+        null,
+        "9",
+        "109",
+        "88.5"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0031",
+      "x": [
+        "60.5",
+        "51",
+        null,
+        "44.4",
+        "119"
+      ],
+      "z": [
+        "60.5",
+        "51",
+        null,
+        "44.4",
+        "119"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0031",
+      "x": [
+        null,
+        null,
+        "66",
+        "60",
+        null
+      ],
+      "z": [
+        null,
+        null,
+        "66",
+        "60",
+        null
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0031",
+      "x": [
+        "109",
+        "109",
+        "109",
+        null,
+        "112"
+      ],
+      "z": [
+        "109",
+        "109",
+        "109",
+        null,
+        "112"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0625",
+      "x": [
+        "98",
+        "95",
+        "149",
+        "85",
+        "141"
+      ],
+      "z": [
+        "98",
+        "95",
+        "149",
+        "85",
+        "141"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0625",
+      "x": [
+        "131",
+        "84.99999999999996",
+        "85",
+        "85",
+        "122"
+      ],
+      "z": [
+        "131",
+        "84.99999999999996",
+        "85",
+        "85",
+        "122"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0625",
+      "x": [
+        "85",
+        "125",
+        "131",
+        "76",
+        "125"
+      ],
+      "z": [
+        "85",
+        "125",
+        "131",
+        "76",
+        "125"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0625",
+      "x": [
+        "85",
+        "124",
+        "131",
+        "131",
+        "97"
+      ],
+      "z": [
+        "85",
+        "124",
+        "131",
+        "131",
+        "97"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0625",
+      "x": [
+        "101",
+        "122",
+        "85",
+        "99",
+        "101"
+      ],
+      "z": [
+        "101",
+        "122",
+        "85",
+        "99",
+        "101"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0714",
+      "x": [
+        "19.999999999999996",
+        "648",
+        "576",
+        "192",
+        "576"
+      ],
+      "z": [
+        "19.999999999999996",
+        "648",
+        "576",
+        "192",
+        "576"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0714",
+      "x": [
+        "576",
+        "32",
+        "648",
+        "192",
+        "576"
+      ],
+      "z": [
+        "576",
+        "32",
+        "648",
+        "192",
+        "576"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0714",
+      "x": [
+        "384",
+        "576",
+        "1920",
+        "576",
+        "19.999999999999996"
+      ],
+      "z": [
+        "384",
+        "576",
+        "1920",
+        "576",
+        "19.999999999999996"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0714",
+      "x": [
+        "648",
+        "16",
+        "576",
+        "576",
+        "576"
+      ],
+      "z": [
+        "648",
+        "16",
+        "576",
+        "576",
+        "576"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0714",
+      "x": [
+        "576",
+        "576",
+        "576",
+        "576",
+        "576"
+      ],
+      "z": [
+        "576",
+        "576",
+        "576",
+        "576",
+        "576"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0732",
+      "x": [
+        "4",
+        "1",
+        "1",
+        "4",
+        "3"
+      ],
+      "z": [
+        "4",
+        "1",
+        "1",
+        "4",
+        "3"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0732",
+      "x": [
+        "3",
+        "3",
+        "1",
+        null,
+        "3"
+      ],
+      "z": [
+        "3",
+        "3",
+        "1",
+        null,
+        "3"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0732",
+      "x": [
+        "8",
+        "3",
+        "12",
+        "2",
+        "11"
+      ],
+      "z": [
+        "8",
+        "3",
+        "12",
+        "2",
+        "11"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0732",
+      "x": [
+        "18",
+        "1",
+        "4",
+        "1",
+        "1"
+      ],
+      "z": [
+        "18",
+        "1",
+        "4",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0732",
+      "x": [
+        "25",
+        "3",
+        "4",
+        "9",
+        null
+      ],
+      "z": [
+        "25",
+        "3",
+        "4",
+        "9",
+        null
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0080",
+      "x": [
+        "70",
+        "70",
+        "70",
+        "70",
+        "70"
+      ],
+      "z": [
+        "70",
+        "70",
+        "70",
+        "70",
+        "70"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0080",
+      "x": [
+        "70",
+        "70",
+        "70",
+        "70",
+        "70"
+      ],
+      "z": [
+        "70",
+        "70",
+        "70",
+        "70",
+        "70"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0080",
+      "x": [
+        "70",
+        "70",
+        "70",
+        "70",
+        "70"
+      ],
+      "z": [
+        "70",
+        "70",
+        "70",
+        "70",
+        "70"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0080",
+      "x": [
+        "70",
+        "70",
+        "70",
+        "70",
+        "70"
+      ],
+      "z": [
+        "70",
+        "70",
+        "70",
+        "70",
+        "70"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0080",
+      "x": [
+        "70",
+        "70",
+        "70",
+        "70",
+        "65"
+      ],
+      "z": [
+        "70",
+        "70",
+        "70",
+        "70",
+        "65"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0763",
+      "x": [
+        "85",
+        "-85",
+        "85",
+        "85",
+        "85"
+      ],
+      "z": [
+        "85",
+        "-85",
+        "85",
+        "85",
+        "85"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0763",
+      "x": [
+        "60",
+        "95",
+        "45",
+        "85",
+        "200"
+      ],
+      "z": [
+        "60",
+        "95",
+        "45",
+        "85",
+        "200"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0763",
+      "x": [
+        "75",
+        "45",
+        "115",
+        null,
+        "25"
+      ],
+      "z": [
+        "75",
+        "45",
+        "115",
+        null,
+        "25"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0763",
+      "x": [
+        "85",
+        "175",
+        "5",
+        "40",
+        "85"
+      ],
+      "z": [
+        "85",
+        "175",
+        "5",
+        "40",
+        "85"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0763",
+      "x": [
+        "115",
+        null,
+        "85",
+        "85",
+        "85"
+      ],
+      "z": [
+        "115",
+        null,
+        "85",
+        "85",
+        "85"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1309",
+      "x": [
+        "30",
+        "30",
+        "30",
+        "30",
+        "30"
+      ],
+      "z": [
+        "30",
+        "30",
+        "30",
+        "30",
+        "30"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1309",
+      "x": [
+        "30",
+        "30",
+        "30",
+        "30",
+        "30"
+      ],
+      "z": [
+        "30",
+        "30",
+        "30",
+        "30",
+        "30"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1309",
+      "x": [
+        "30",
+        "20",
+        "30",
+        "30",
+        "30"
+      ],
+      "z": [
+        "30",
+        "20",
+        "30",
+        "30",
+        "30"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1309",
+      "x": [
+        "30",
+        "30",
+        "30",
+        "30",
+        "30"
+      ],
+      "z": [
+        "30",
+        "30",
+        "30",
+        "30",
+        "30"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1309",
+      "x": [
+        "30",
+        "20",
+        "30",
+        "30",
+        "30"
+      ],
+      "z": [
+        "30",
+        "20",
+        "30",
+        "30",
+        "30"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0277",
+      "x": [
+        "16",
+        "9",
+        "24",
+        "9",
+        "9"
+      ],
+      "z": [
+        "16",
+        "9",
+        "24",
+        "9",
+        "9"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0277",
+      "x": [
+        "9",
+        "24",
+        null,
+        "9",
+        "9"
+      ],
+      "z": [
+        "9",
+        "24",
+        null,
+        "9",
+        "9"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0277",
+      "x": [
+        "9",
+        "9",
+        "9",
+        "9",
+        "9"
+      ],
+      "z": [
+        "9",
+        "9",
+        "9",
+        "9",
+        "9"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0277",
+      "x": [
+        "9",
+        "22",
+        "9",
+        "9",
+        "9"
+      ],
+      "z": [
+        "9",
+        "22",
+        "9",
+        "9",
+        "9"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0277",
+      "x": [
+        "9",
+        "9",
+        "24",
+        "56",
+        "9"
+      ],
+      "z": [
+        "9",
+        "9",
+        "24",
+        "56",
+        "9"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0616",
+      "x": [
+        "39",
+        "30",
+        "35",
+        "54.5",
+        "40"
+      ],
+      "z": [
+        "39",
+        "30",
+        "35",
+        "54.5",
+        "40"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0616",
+      "x": [
+        "38",
+        "41",
+        "30.5",
+        "30.5",
+        "34"
+      ],
+      "z": [
+        "38",
+        "41",
+        "30.5",
+        "30.5",
+        "34"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0616",
+      "x": [
+        "36.6",
+        "33.5",
+        "32",
+        "36.3",
+        "40"
+      ],
+      "z": [
+        "36.6",
+        "33.5",
+        "32",
+        "36.3",
+        "40"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0616",
+      "x": [
+        "37",
+        "37.5",
+        "44.5",
+        "41.5",
+        "25.5"
+      ],
+      "z": [
+        "37",
+        "37.5",
+        "44.5",
+        "41.5",
+        "25.5"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0616",
+      "x": [
+        "41.5",
+        "36.2",
+        "32",
+        "32",
+        "33"
+      ],
+      "z": [
+        "41.5",
+        "36.2",
+        "32",
+        "32",
+        "33"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0090",
+      "x": [
+        "9",
+        "18",
+        null,
+        "18",
+        "24"
+      ],
+      "z": [
+        null,
+        "18",
+        null,
+        "18",
+        "24"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0090",
+      "x": [
+        null,
+        null,
+        "24",
+        null,
+        "24"
+      ],
+      "z": [
+        null,
+        null,
+        "24",
+        null,
+        "24"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0090",
+      "x": [
+        "9",
+        "18",
+        "14",
+        "128",
+        "24"
+      ],
+      "z": [
+        "9",
+        "18",
+        "14",
+        "128",
+        "24"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0090",
+      "x": [
+        "32",
+        "31",
+        "24",
+        "12",
+        "3"
+      ],
+      "z": [
+        "32",
+        "31",
+        "24",
+        "12",
+        "3"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0090",
+      "x": [
+        "40",
+        "18",
+        "24",
+        null,
+        "56"
+      ],
+      "z": [
+        "40",
+        "18",
+        "24",
+        null,
+        "56"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0679",
+      "x": [
+        "120",
+        "120",
+        "240",
+        "120",
+        "120"
+      ],
+      "z": [
+        "120",
+        "120",
+        "240",
+        "120",
+        "120"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0679",
+      "x": [
+        "1056",
+        "60",
+        "120",
+        "120",
+        "90"
+      ],
+      "z": [
+        "1056",
+        "60",
+        "120",
+        "120",
+        "90"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0679",
+      "x": [
+        "120",
+        "120",
+        "120",
+        "120",
+        "180"
+      ],
+      "z": [
+        "120",
+        "120",
+        "120",
+        "120",
+        "180"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0679",
+      "x": [
+        "120",
+        "120",
+        "72",
+        "90",
+        "120"
+      ],
+      "z": [
+        "120",
+        "120",
+        "72",
+        "90",
+        "120"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0679",
+      "x": [
+        "120",
+        "180",
+        "180",
+        "120",
+        "180"
+      ],
+      "z": [
+        "120",
+        "180",
+        "180",
+        "120",
+        "180"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1134",
+      "x": [
+        "320",
+        "60",
+        "60",
+        "80",
+        "60"
+      ],
+      "z": [
+        "320",
+        null,
+        "60",
+        "80",
+        "60"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1134",
+      "x": [
+        "89",
+        "60",
+        null,
+        "50",
+        "60"
+      ],
+      "z": [
+        "89",
+        "60",
+        null,
+        "50",
+        "60"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1134",
+      "x": [
+        "30",
+        "43",
+        "20",
+        "60",
+        "40"
+      ],
+      "z": [
+        "30",
+        "43",
+        "20",
+        "60",
+        "40"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1134",
+      "x": [
+        null,
+        null,
+        null,
+        "45",
+        "80"
+      ],
+      "z": [
+        null,
+        null,
+        null,
+        "45",
+        "80"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1134",
+      "x": [
+        "40",
+        "80",
+        "40",
+        "120",
+        "60"
+      ],
+      "z": [
+        "40",
+        "80",
+        "40",
+        "120",
+        "60"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0884",
+      "x": [
+        "25",
+        "50",
+        "50",
+        "50",
+        null
+      ],
+      "z": [
+        "25",
+        "50",
+        "50",
+        "50",
+        null
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0884",
+      "x": [
+        "20",
+        null,
+        "50",
+        "21.6666666667",
+        "16.6666666667"
+      ],
+      "z": [
+        "20",
+        null,
+        "50",
+        "21.6666666667",
+        "16.6666666667"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0884",
+      "x": [
+        "16.67",
+        "50",
+        "16.66666667",
+        "50",
+        "50"
+      ],
+      "z": [
+        "16.67",
+        "50",
+        "16.66666667",
+        "50",
+        "50"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0884",
+      "x": [
+        "25",
+        "16.67",
+        "50",
+        "50",
+        "16.6"
+      ],
+      "z": [
+        "25",
+        "16.67",
+        "50",
+        "50",
+        "16.6"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0884",
+      "x": [
+        "50",
+        null,
+        "25",
+        "25",
+        "16.67"
+      ],
+      "z": [
+        "50",
+        null,
+        "25",
+        "25",
+        "16.67"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1293",
+      "x": [
+        "75",
+        "71",
+        "75",
+        "71",
+        "71"
+      ],
+      "z": [
+        "75",
+        "71",
+        "75",
+        "71",
+        "71"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1293",
+      "x": [
+        "71",
+        "71",
+        null,
+        "71",
+        "71"
+      ],
+      "z": [
+        "71",
+        "71",
+        null,
+        "71",
+        "71"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1293",
+      "x": [
+        "71",
+        "71",
+        "71",
+        "71",
+        "31"
+      ],
+      "z": [
+        "71",
+        "71",
+        "71",
+        "71",
+        "31"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1293",
+      "x": [
+        "71",
+        "71",
+        "71",
+        "71",
+        "71"
+      ],
+      "z": [
+        "71",
+        "71",
+        "71",
+        "71",
+        "71"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1293",
+      "x": [
+        null,
+        "71",
+        "71",
+        "75",
+        "71"
+      ],
+      "z": [
+        null,
+        "71",
+        "71",
+        "75",
+        "71"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0437",
+      "x": [
+        "2.5",
+        "2.5",
+        "15",
+        "2.5",
+        "15"
+      ],
+      "z": [
+        "2.5",
+        "2.5",
+        "15",
+        "2.5",
+        "15"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0437",
+      "x": [
+        "2.5",
+        "2.5",
+        "2.5",
+        "2.5",
+        "2.5"
+      ],
+      "z": [
+        "2.5",
+        "2.5",
+        "2.5",
+        "2.5",
+        "2.5"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0437",
+      "x": [
+        "2.5",
+        "2.5",
+        "2.5",
+        "15",
+        "2.5"
+      ],
+      "z": [
+        "2.5",
+        "2.5",
+        "2.5",
+        "15",
+        "2.5"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0437",
+      "x": [
+        "15",
+        "2.5",
+        "2.5",
+        "2.5",
+        "2.5"
+      ],
+      "z": [
+        "15",
+        "2.5",
+        "2.5",
+        "2.5",
+        "2.5"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0437",
+      "x": [
+        "2.5",
+        "15",
+        "2.5",
+        "2.5",
+        "2.5"
+      ],
+      "z": [
+        "2.5",
+        "15",
+        "2.5",
+        "2.5",
+        "2.5"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0907",
+      "x": [
+        "4.6",
+        "6",
+        null,
+        "6",
+        "4.5"
+      ],
+      "z": [
+        "4.6",
+        "6",
+        null,
+        "6",
+        "4.5"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0907",
+      "x": [
+        "4.7",
+        "6",
+        null,
+        "3",
+        "2"
+      ],
+      "z": [
+        "4.7",
+        "6",
+        null,
+        "3",
+        "2"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0907",
+      "x": [
+        null,
+        null,
+        null,
+        "6",
+        null
+      ],
+      "z": [
+        null,
+        null,
+        null,
+        "6",
+        null
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0907",
+      "x": [
+        "3.4",
+        "4",
+        "3.6",
+        "5",
+        "6"
+      ],
+      "z": [
+        "3.4",
+        "4",
+        "3.6",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0907",
+      "x": [
+        "9",
+        "6.3",
+        null,
+        null,
+        null
+      ],
+      "z": [
+        "9",
+        "6.3",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0165",
+      "x": [
+        "105",
+        "81",
+        "105",
+        "105",
+        "105"
+      ],
+      "z": [
+        "105",
+        "81",
+        "105",
+        "105",
+        "105"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0165",
+      "x": [
+        "105",
+        "105",
+        "105",
+        null,
+        "-36"
+      ],
+      "z": [
+        "105",
+        "105",
+        "105",
+        null,
+        "-36"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0165",
+      "x": [
+        "78.75",
+        "105",
+        "105",
+        "105",
+        "105"
+      ],
+      "z": [
+        "78.75",
+        "105",
+        "105",
+        "105",
+        "105"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0165",
+      "x": [
+        "105",
+        "105",
+        "105",
+        "105",
+        "105"
+      ],
+      "z": [
+        "105",
+        "105",
+        "105",
+        "105",
+        "105"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0165",
+      "x": [
+        "105",
+        "105",
+        "105",
+        "105",
+        "105"
+      ],
+      "z": [
+        "105",
+        "105",
+        "105",
+        "105",
+        "105"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0339",
+      "x": [
+        "60",
+        "60",
+        "60",
+        "60",
+        "62"
+      ],
+      "z": [
+        "60",
+        "60",
+        "60",
+        "60",
+        "62"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0339",
+      "x": [
+        "60",
+        null,
+        "50",
+        "42.857142857142856",
+        "76.5667"
+      ],
+      "z": [
+        "60",
+        null,
+        "50",
+        "42.857142857142856",
+        "76.5667"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0339",
+      "x": [
+        "60",
+        "56",
+        "70",
+        null,
+        null
+      ],
+      "z": [
+        "60",
+        null,
+        "70",
+        null,
+        null
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0339",
+      "x": [
+        "95",
+        "49",
+        "70",
+        "70",
+        "50"
+      ],
+      "z": [
+        "95",
+        "49",
+        "70",
+        "70",
+        "50"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0339",
+      "x": [
+        "60",
+        "60",
+        "68.33333333333333",
+        "60",
+        "30"
+      ],
+      "z": [
+        "60",
+        "60",
+        "68.33333333333333",
+        "60",
+        "30"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0905",
+      "x": [
+        "8",
+        "8",
+        "24",
+        "8",
+        "8"
+      ],
+      "z": [
+        "8",
+        "8",
+        "24",
+        "8",
+        "8"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0905",
+      "x": [
+        "8",
+        "24",
+        "8",
+        "8",
+        "8"
+      ],
+      "z": [
+        "8",
+        "24",
+        "8",
+        "8",
+        "8"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0905",
+      "x": [
+        "8",
+        "1",
+        "8",
+        "0.1",
+        "24"
+      ],
+      "z": [
+        "8",
+        "1",
+        "8",
+        "0.1",
+        "24"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0905",
+      "x": [
+        "0.125",
+        "8",
+        "8",
+        "8",
+        "8"
+      ],
+      "z": [
+        "0.125",
+        "8",
+        "8",
+        "8",
+        "8"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0905",
+      "x": [
+        "8",
+        "8",
+        "8",
+        "8",
+        "8"
+      ],
+      "z": [
+        "8",
+        "8",
+        "8",
+        "8",
+        "8"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1010",
+      "x": [
+        "1125",
+        "1125",
+        "563",
+        "750.5",
+        "375"
+      ],
+      "z": [
+        "1125",
+        "1125",
+        "563",
+        "750.5",
+        "375"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1010",
+      "x": [
+        "1125",
+        null,
+        "1125",
+        "3750",
+        "1575"
+      ],
+      "z": [
+        "1125",
+        null,
+        "1125",
+        "3750",
+        "1575"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1010",
+      "x": [
+        "2812.5",
+        "750",
+        "1687.5",
+        "2250",
+        "562.5"
+      ],
+      "z": [
+        "2812.5",
+        "750",
+        "1687.5",
+        "2250",
+        "562.5"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1010",
+      "x": [
+        null,
+        "1275",
+        "2625",
+        "1875",
+        "375"
+      ],
+      "z": [
+        null,
+        "1275",
+        "2625",
+        "1875",
+        "375"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1010",
+      "x": [
+        "1725",
+        "1875",
+        "750",
+        "3750",
+        "712.5"
+      ],
+      "z": [
+        "1725",
+        "1875",
+        "750",
+        "3750",
+        "712.5"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0689",
+      "x": [
+        "100",
+        "20",
+        "100",
+        "90",
+        "180"
+      ],
+      "z": [
+        "100",
+        "20",
+        "100",
+        "90",
+        "180"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0689",
+      "x": [
+        null,
+        "30",
+        "80",
+        "100",
+        "100"
+      ],
+      "z": [
+        null,
+        "30",
+        "80",
+        "100",
+        "100"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0689",
+      "x": [
+        "0",
+        "60",
+        "90",
+        "90",
+        "20"
+      ],
+      "z": [
+        "0",
+        "60",
+        "90",
+        "90",
+        "20"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0689",
+      "x": [
+        "380",
+        null,
+        "0",
+        "100",
+        "110"
+      ],
+      "z": [
+        "380",
+        null,
+        "0",
+        "100",
+        "110"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0689",
+      "x": [
+        "70",
+        "180",
+        "40",
+        "100",
+        "0"
+      ],
+      "z": [
+        "70",
+        "180",
+        "40",
+        "100",
+        "0"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0269",
+      "x": [
+        "1450",
+        "1425",
+        "1375",
+        "1375",
+        "1450"
+      ],
+      "z": [
+        "1450",
+        "1425",
+        "1375",
+        "1375",
+        "1450"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0269",
+      "x": [
+        "1375",
+        "1375",
+        "1450",
+        "1375",
+        "1325"
+      ],
+      "z": [
+        "1375",
+        "1375",
+        "1450",
+        "1375",
+        "1325"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0269",
+      "x": [
+        "1375",
+        "1300",
+        "1375",
+        "1375",
+        "1425"
+      ],
+      "z": [
+        "1375",
+        "1300",
+        "1375",
+        "1375",
+        "1425"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0269",
+      "x": [
+        "1375",
+        "1375",
+        "1375",
+        "1375",
+        "1450"
+      ],
+      "z": [
+        "1375",
+        "1375",
+        "1375",
+        "1375",
+        "1450"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0269",
+      "x": [
+        "1375",
+        "1175",
+        "1375",
+        "1475",
+        "1575"
+      ],
+      "z": [
+        "1375",
+        "1175",
+        "1375",
+        "1475",
+        "1575"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0250",
+      "x": [
+        "92",
+        "76",
+        "28",
+        null,
+        null
+      ],
+      "z": [
+        "92",
+        "76",
+        "28",
+        null,
+        null
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0250",
+      "x": [
+        "5000",
+        "13.5",
+        "76",
+        "34",
+        "41"
+      ],
+      "z": [
+        "5000",
+        "13.5",
+        "76",
+        "34",
+        "41"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0250",
+      "x": [
+        "340",
+        "34",
+        "2000",
+        "74",
+        "36"
+      ],
+      "z": [
+        "340",
+        "34",
+        "2000",
+        "74",
+        "36"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0250",
+      "x": [
+        "2600",
+        "34",
+        null,
+        "9200",
+        "7800"
+      ],
+      "z": [
+        "2600",
+        "34",
+        null,
+        "9200",
+        "7800"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0250",
+      "x": [
+        "2600",
+        "3800",
+        "78",
+        "46",
+        "5522"
+      ],
+      "z": [
+        "2600",
+        "3800",
+        "78",
+        "46",
+        "5522"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0863",
+      "x": [
+        "22",
+        "4000",
+        "600",
+        "22",
+        "40"
+      ],
+      "z": [
+        "22",
+        "4000",
+        "600",
+        "22",
+        "40"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0863",
+      "x": [
+        "40",
+        "400",
+        "2.5",
+        "80",
+        "80"
+      ],
+      "z": [
+        "40",
+        "400",
+        "2.5",
+        "80",
+        "80"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0863",
+      "x": [
+        "4000",
+        "400",
+        "200",
+        "4000",
+        "40"
+      ],
+      "z": [
+        "4000",
+        "400",
+        "200",
+        "4000",
+        "40"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0863",
+      "x": [
+        "40",
+        "40",
+        "400",
+        "4000",
+        "44"
+      ],
+      "z": [
+        "40",
+        "40",
+        "400",
+        "4000",
+        "44"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0863",
+      "x": [
+        "40",
+        "40",
+        "4000",
+        "400",
+        "120"
+      ],
+      "z": [
+        "40",
+        "40",
+        "4000",
+        "400",
+        "120"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0672",
+      "x": [
+        "15",
+        "1.5",
+        "5.5",
+        null,
+        "5"
+      ],
+      "z": [
+        "15",
+        "1.5",
+        "5.5",
+        null,
+        "5"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0672",
+      "x": [
+        "4.5",
+        null,
+        null,
+        null,
+        "4.25"
+      ],
+      "z": [
+        "4.5",
+        null,
+        null,
+        null,
+        "4.25"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0672",
+      "x": [
+        null,
+        "7.5",
+        "15",
+        "15",
+        null
+      ],
+      "z": [
+        null,
+        "7.5",
+        "15",
+        "15",
+        null
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0672",
+      "x": [
+        "4",
+        "3.5",
+        "5",
+        "5",
+        null
+      ],
+      "z": [
+        "4",
+        "3.5",
+        "5",
+        "5",
+        null
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0672",
+      "x": [
+        "15",
+        "4.25",
+        null,
+        "10",
+        "10.5"
+      ],
+      "z": [
+        "15",
+        "4.25",
+        null,
+        "10",
+        "10.5"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1054",
+      "x": [
+        "41",
+        "39",
+        "13",
+        "45",
+        "33"
+      ],
+      "z": [
+        "41",
+        "39",
+        "13",
+        "45",
+        "33"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1054",
+      "x": [
+        "37",
+        "33",
+        "49",
+        "31",
+        "39"
+      ],
+      "z": [
+        "37",
+        "33",
+        "49",
+        "31",
+        "39"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1054",
+      "x": [
+        "45",
+        "45",
+        "35.3",
+        "35",
+        "45"
+      ],
+      "z": [
+        "45",
+        "45",
+        "35.3",
+        "35",
+        "45"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1054",
+      "x": [
+        "41",
+        "49",
+        "55",
+        "39",
+        "35"
+      ],
+      "z": [
+        "41",
+        "49",
+        "55",
+        "39",
+        "35"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1054",
+      "x": [
+        null,
+        null,
+        "55",
+        "41",
+        "25"
+      ],
+      "z": [
+        null,
+        null,
+        "55",
+        "41",
+        "25"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1226",
+      "x": [
+        "3",
+        "3",
+        "6",
+        "7",
+        "3"
+      ],
+      "z": [
+        "3",
+        "3",
+        "6",
+        "7",
+        "3"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1226",
+      "x": [
+        "3",
+        null,
+        "3",
+        "3",
+        "3.5"
+      ],
+      "z": [
+        "3",
+        null,
+        "3",
+        "3",
+        "3.5"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1226",
+      "x": [
+        "3",
+        "4",
+        "3",
+        null,
+        "3"
+      ],
+      "z": [
+        "3",
+        "4",
+        "3",
+        null,
+        "3"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1226",
+      "x": [
+        "3",
+        "3",
+        "3",
+        "3",
+        "3"
+      ],
+      "z": [
+        "3",
+        "3",
+        "3",
+        "3",
+        "3"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1226",
+      "x": [
+        "3",
+        "3",
+        "4",
+        "4",
+        "3"
+      ],
+      "z": [
+        "3",
+        "3",
+        "4",
+        "4",
+        "3"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0735",
+      "x": [
+        "19",
+        "18.000000000000004",
+        "16",
+        "19",
+        "20"
+      ],
+      "z": [
+        "19",
+        "18.000000000000004",
+        "16",
+        "19",
+        "20"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0735",
+      "x": [
+        "13",
+        "16",
+        "18",
+        "20",
+        "22"
+      ],
+      "z": [
+        "13",
+        "16",
+        "18",
+        "20",
+        "22"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0735",
+      "x": [
+        "18",
+        "20",
+        "18",
+        "18",
+        "22"
+      ],
+      "z": [
+        "18",
+        "20",
+        "18",
+        "18",
+        "22"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0735",
+      "x": [
+        "20",
+        "17",
+        "15.000000000000002",
+        "19",
+        "18"
+      ],
+      "z": [
+        "20",
+        "17",
+        "15.000000000000002",
+        "19",
+        "18"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0735",
+      "x": [
+        "17",
+        "19",
+        "18",
+        "13",
+        "18"
+      ],
+      "z": [
+        "17",
+        "19",
+        "18",
+        "13",
+        "18"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1156",
+      "x": [
+        "15",
+        "13",
+        "14",
+        "14.6",
+        "132"
+      ],
+      "z": [
+        "15",
+        "13",
+        "14",
+        "14.6",
+        "132"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1156",
+      "x": [
+        "13",
+        "15",
+        "8",
+        "15",
+        "15"
+      ],
+      "z": [
+        "13",
+        "15",
+        "8",
+        "15",
+        "15"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1156",
+      "x": [
+        "15",
+        "11",
+        "15",
+        "231.48",
+        "26"
+      ],
+      "z": [
+        "15",
+        "11",
+        "15",
+        "231.48",
+        "26"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1156",
+      "x": [
+        "15",
+        "15",
+        "202",
+        null,
+        "101"
+      ],
+      "z": [
+        "15",
+        "15",
+        "202",
+        null,
+        "101"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1156",
+      "x": [
+        "6.8",
+        "101",
+        "156",
+        "13",
+        "15"
+      ],
+      "z": [
+        "6.8",
+        "101",
+        "156",
+        "13",
+        "15"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0709",
+      "x": [
+        "168",
+        "168",
+        "168",
+        "144",
+        "144"
+      ],
+      "z": [
+        "168",
+        "168",
+        "168",
+        "144",
+        "144"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0709",
+      "x": [
+        "168",
+        "168",
+        "168",
+        "168",
+        "168"
+      ],
+      "z": [
+        "168",
+        "168",
+        "168",
+        "168",
+        "168"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0709",
+      "x": [
+        "168",
+        "144",
+        null,
+        "168",
+        "168"
+      ],
+      "z": [
+        "168",
+        "144",
+        null,
+        "168",
+        "168"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0709",
+      "x": [
+        "144",
+        "168",
+        "168",
+        "144",
+        "144"
+      ],
+      "z": [
+        "144",
+        "168",
+        "168",
+        "144",
+        "144"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0709",
+      "x": [
+        "168",
+        "72",
+        "144",
+        "144",
+        "168"
+      ],
+      "z": [
+        "168",
+        "72",
+        "144",
+        "144",
+        "168"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0799",
+      "x": [
+        "20",
+        "200",
+        "-15.5",
+        "110",
+        "818.5"
+      ],
+      "z": [
+        "20",
+        "200",
+        "-15.5",
+        "110",
+        "818.5"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0799",
+      "x": [
+        "104",
+        "200",
+        "180",
+        "1200",
+        "220"
+      ],
+      "z": [
+        "104",
+        "200",
+        "180",
+        "1200",
+        "220"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0799",
+      "x": [
+        "135",
+        "120",
+        "60",
+        "60",
+        "100"
+      ],
+      "z": [
+        "135",
+        "120",
+        "60",
+        "60",
+        "100"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0799",
+      "x": [
+        "800",
+        "50",
+        "400",
+        "200",
+        "11.5"
+      ],
+      "z": [
+        "800",
+        "50",
+        "400",
+        "200",
+        "11.5"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0799",
+      "x": [
+        null,
+        null,
+        "20",
+        "20",
+        "140"
+      ],
+      "z": [
+        null,
+        null,
+        "20",
+        "20",
+        "140"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0018",
+      "x": [
+        "470",
+        "53500",
+        "1100",
+        "1150",
+        "1305"
+      ],
+      "z": [
+        "470",
+        "53500",
+        "1100",
+        "1150",
+        "1305"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0018",
+      "x": [
+        "850",
+        "57500",
+        "1300",
+        "47500",
+        "1150"
+      ],
+      "z": [
+        "850",
+        "57500",
+        "1300",
+        "47500",
+        "1150"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0018",
+      "x": [
+        "950",
+        "470",
+        "800",
+        "950",
+        "650"
+      ],
+      "z": [
+        "950",
+        "470",
+        "800",
+        "950",
+        "650"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0018",
+      "x": [
+        "900",
+        "42500",
+        "950",
+        "1250",
+        "1250"
+      ],
+      "z": [
+        "900",
+        "42500",
+        "950",
+        "1250",
+        "1250"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0018",
+      "x": [
+        "350000",
+        "1100",
+        "950",
+        "57500",
+        "57500"
+      ],
+      "z": [
+        "350000",
+        "1100",
+        "950",
+        "57500",
+        "57500"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1231",
+      "x": [
+        "410",
+        "380",
+        "380",
+        "400",
+        "400"
+      ],
+      "z": [
+        "410",
+        "380",
+        "380",
+        "400",
+        "400"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1231",
+      "x": [
+        "400",
+        "380",
+        "410",
+        "380",
+        "380"
+      ],
+      "z": [
+        "400",
+        "380",
+        "410",
+        "380",
+        "380"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1231",
+      "x": [
+        "380",
+        "380",
+        "440",
+        "380",
+        "380"
+      ],
+      "z": [
+        "380",
+        "380",
+        "440",
+        "380",
+        "380"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1231",
+      "x": [
+        "420",
+        "380",
+        "360",
+        "380",
+        "410"
+      ],
+      "z": [
+        "420",
+        "380",
+        "360",
+        "380",
+        "410"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1231",
+      "x": [
+        "380",
+        "300",
+        "380",
+        "400",
+        "340"
+      ],
+      "z": [
+        "380",
+        "300",
+        "380",
+        "400",
+        "340"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0941",
+      "x": [
+        "280",
+        "280",
+        "280",
+        "280",
+        "280"
+      ],
+      "z": [
+        "280",
+        "280",
+        "280",
+        "280",
+        "280"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0941",
+      "x": [
+        "280",
+        "280",
+        "280",
+        "28",
+        "392"
+      ],
+      "z": [
+        "280",
+        "280",
+        "280",
+        "28",
+        "392"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0941",
+      "x": [
+        "280",
+        "280",
+        "280",
+        "336",
+        "280"
+      ],
+      "z": [
+        "280",
+        "280",
+        "280",
+        "336",
+        "280"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0941",
+      "x": [
+        "280",
+        "280",
+        "280",
+        "280",
+        "280"
+      ],
+      "z": [
+        "280",
+        "280",
+        "280",
+        "280",
+        "280"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0941",
+      "x": [
+        "280",
+        "200",
+        "280",
+        "281",
+        "280"
+      ],
+      "z": [
+        "280",
+        "200",
+        "280",
+        "281",
+        "280"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0652",
+      "x": [
+        null,
+        "2100",
+        "1400",
+        "408",
+        "2100"
+      ],
+      "z": [
+        null,
+        "2100",
+        "1400",
+        "408",
+        "2100"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0652",
+      "x": [
+        null,
+        "3500",
+        "5000",
+        "2600",
+        "1000"
+      ],
+      "z": [
+        null,
+        "3500",
+        "5000",
+        "2600",
+        "1000"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0652",
+      "x": [
+        "450",
+        "4500",
+        "2100",
+        "1520",
+        "1575"
+      ],
+      "z": [
+        "450",
+        "4500",
+        "2100",
+        "1520",
+        "1575"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0652",
+      "x": [
+        null,
+        "2100",
+        "2100",
+        null,
+        "2400"
+      ],
+      "z": [
+        null,
+        "2100",
+        "2100",
+        null,
+        "2400"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0652",
+      "x": [
+        "1200",
+        "2280",
+        null,
+        "3600",
+        "2100"
+      ],
+      "z": [
+        "1200",
+        "2280",
+        null,
+        "3600",
+        "2100"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0746",
+      "x": [
+        null,
+        "550",
+        "100",
+        "7005",
+        "1250"
+      ],
+      "z": [
+        null,
+        "550",
+        "100",
+        "7005",
+        "1250"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0746",
+      "x": [
+        null,
+        "100",
+        null,
+        "300",
+        "2050"
+      ],
+      "z": [
+        null,
+        "100",
+        null,
+        "300",
+        "2050"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0746",
+      "x": [
+        "10850",
+        "9985",
+        "-250",
+        "6500",
+        "-1000"
+      ],
+      "z": [
+        "10850",
+        "9985",
+        "-250",
+        "6500",
+        "-1000"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0746",
+      "x": [
+        "1000",
+        "550",
+        "15900",
+        "1400",
+        "9800"
+      ],
+      "z": [
+        "1000",
+        "550",
+        "15900",
+        "1400",
+        "9800"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0746",
+      "x": [
+        "750",
+        "3600",
+        "590",
+        "-100",
+        "550"
+      ],
+      "z": [
+        "750",
+        "3600",
+        "590",
+        "-100",
+        "550"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1312",
+      "x": [
+        "594",
+        "606",
+        "594",
+        "594",
+        "594"
+      ],
+      "z": [
+        "594",
+        "606",
+        "594",
+        "594",
+        "594"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1312",
+      "x": [
+        "594",
+        "594",
+        "606",
+        "594",
+        "594"
+      ],
+      "z": [
+        "594",
+        "594",
+        "606",
+        "594",
+        "594"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1312",
+      "x": [
+        "606",
+        "604",
+        "594",
+        "594",
+        "594"
+      ],
+      "z": [
+        "606",
+        "604",
+        "594",
+        "594",
+        "594"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1312",
+      "x": [
+        "594",
+        "606",
+        "594",
+        "594",
+        "606"
+      ],
+      "z": [
+        "594",
+        "606",
+        "594",
+        "594",
+        "606"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1312",
+      "x": [
+        "606",
+        "594",
+        "594",
+        "594",
+        "606"
+      ],
+      "z": [
+        "606",
+        "594",
+        "594",
+        "594",
+        "606"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0716",
+      "x": [
+        "385000",
+        "770",
+        "38500",
+        "38500",
+        "770"
+      ],
+      "z": [
+        "385000",
+        "770",
+        "38500",
+        "38500",
+        "770"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0716",
+      "x": [
+        "38500",
+        "365000",
+        "38500",
+        "38500",
+        "36500"
+      ],
+      "z": [
+        "38500",
+        "365000",
+        "38500",
+        "38500",
+        "36500"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0716",
+      "x": [
+        "385000",
+        "385000",
+        "385000",
+        "385000",
+        "385000"
+      ],
+      "z": [
+        "385000",
+        "385000",
+        "385000",
+        "385000",
+        "385000"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0716",
+      "x": [
+        "48000.8",
+        "35000",
+        "410000",
+        "770",
+        "38500"
+      ],
+      "z": [
+        "48000.8",
+        "35000",
+        "410000",
+        "770",
+        "38500"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0716",
+      "x": [
+        "38500",
+        "365000",
+        "38500",
+        "38500",
+        "385000"
+      ],
+      "z": [
+        "38500",
+        "365000",
+        "38500",
+        "38500",
+        "385000"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1162",
+      "x": [
+        "210",
+        "35.0025988474",
+        "210",
+        "44",
+        "78"
+      ],
+      "z": [
+        "210",
+        "35.0025988474",
+        "210",
+        "44",
+        "78"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1162",
+      "x": [
+        "160",
+        "300",
+        null,
+        null,
+        "46"
+      ],
+      "z": [
+        "160",
+        "300",
+        null,
+        null,
+        "46"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1162",
+      "x": [
+        "44",
+        "56",
+        "89",
+        "140",
+        null
+      ],
+      "z": [
+        "44",
+        "56",
+        "89",
+        "140",
+        null
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1162",
+      "x": [
+        "2600",
+        "208",
+        "230",
+        "420",
+        "350"
+      ],
+      "z": [
+        "2600",
+        "208",
+        "230",
+        "420",
+        "350"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1162",
+      "x": [
+        "125",
+        "265",
+        "60",
+        "265",
+        null
+      ],
+      "z": [
+        "125",
+        "265",
+        "60",
+        "265",
+        null
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1174",
+      "x": [
+        "0.6",
+        "0.1",
+        "0.144",
+        "120",
+        "72"
+      ],
+      "z": [
+        "0.6",
+        "0.1",
+        "0.144",
+        "120",
+        "72"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1174",
+      "x": [
+        "120",
+        "25",
+        "2.78",
+        "120",
+        "0.83"
+      ],
+      "z": [
+        "120",
+        "25",
+        "2.78",
+        "120",
+        "0.83"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1174",
+      "x": [
+        "144",
+        "0.08333333333333333",
+        "114.4",
+        "1.2",
+        "12"
+      ],
+      "z": [
+        "144",
+        "0.08333333333333333",
+        "114.4",
+        "1.2",
+        "12"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1174",
+      "x": [
+        "10",
+        "1.2",
+        "10",
+        "1.2",
+        "1"
+      ],
+      "z": [
+        "10",
+        "1.2",
+        "10",
+        "1.2",
+        "1"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1174",
+      "x": [
+        "120",
+        "120",
+        "8.33",
+        "12",
+        "14.4"
+      ],
+      "z": [
+        "120",
+        "120",
+        "8.33",
+        "12",
+        "14.4"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0505",
+      "x": [
+        "-2",
+        "4",
+        "2",
+        "1",
+        "4"
+      ],
+      "z": [
+        "-2",
+        "4",
+        "2",
+        "1",
+        "4"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0505",
+      "x": [
+        "2.25",
+        "4.5",
+        "2",
+        null,
+        "2.5"
+      ],
+      "z": [
+        "2.25",
+        "4.5",
+        "2",
+        null,
+        "2.5"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0505",
+      "x": [
+        "1.5",
+        null,
+        "2",
+        "2.5",
+        "2"
+      ],
+      "z": [
+        "1.5",
+        null,
+        "2",
+        "2.5",
+        "2"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0505",
+      "x": [
+        "2",
+        null,
+        null,
+        "2.5",
+        "2"
+      ],
+      "z": [
+        "2",
+        null,
+        null,
+        "2.5",
+        "2"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0505",
+      "x": [
+        "3",
+        "2.5",
+        "1.4",
+        "1.125",
+        "4.5"
+      ],
+      "z": [
+        "3",
+        "2.5",
+        "1.4",
+        "1.125",
+        "4.5"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0428",
+      "x": [
+        "50",
+        "100",
+        "75",
+        "60",
+        "350"
+      ],
+      "z": [
+        "50",
+        "100",
+        "300",
+        "60",
+        "350"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0428",
+      "x": [
+        "234",
+        "77",
+        "20",
+        "34",
+        "100"
+      ],
+      "z": [
+        "234",
+        "77",
+        "20",
+        "34",
+        "100"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0428",
+      "x": [
+        "75",
+        "200",
+        "90",
+        "33.33",
+        "120"
+      ],
+      "z": [
+        "75",
+        "200",
+        "90",
+        "33.33",
+        "120"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0428",
+      "x": [
+        "120",
+        "25",
+        "49.5",
+        "90",
+        "150"
+      ],
+      "z": [
+        "120",
+        "25",
+        "49.5",
+        "90",
+        "150"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0428",
+      "x": [
+        "34",
+        "66.6666666667",
+        "25",
+        "34",
+        "90"
+      ],
+      "z": [
+        "34",
+        "66.6666666667",
+        "25",
+        "34",
+        "90"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0321",
+      "x": [
+        "15",
+        "30",
+        "9",
+        "13",
+        "22"
+      ],
+      "z": [
+        "15",
+        "30",
+        "9",
+        "13",
+        "22"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0321",
+      "x": [
+        null,
+        "5",
+        "4.5",
+        "10",
+        "8"
+      ],
+      "z": [
+        null,
+        "5",
+        "4.5",
+        "10",
+        "8"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0321",
+      "x": [
+        "12",
+        "8",
+        "9",
+        "8",
+        "13"
+      ],
+      "z": [
+        "12",
+        "8",
+        "9",
+        "8",
+        "13"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0321",
+      "x": [
+        "30",
+        "25",
+        null,
+        "8",
+        "-7"
+      ],
+      "z": [
+        "30",
+        "25",
+        null,
+        "8",
+        "-7"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0321",
+      "x": [
+        "30",
+        null,
+        "8",
+        "3",
+        "22.5"
+      ],
+      "z": [
+        "17",
+        null,
+        "8",
+        "3",
+        "22.5"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0847",
+      "x": [
+        "7",
+        "12",
+        null,
+        "11",
+        "2.27"
+      ],
+      "z": [
+        "7",
+        "12",
+        null,
+        "11",
+        "2.27"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0847",
+      "x": [
+        null,
+        "357.9999999999999",
+        "5.67",
+        "13",
+        "35"
+      ],
+      "z": [
+        null,
+        "357.9999999999999",
+        "5.67",
+        "13",
+        "35"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0847",
+      "x": [
+        "11",
+        "100",
+        null,
+        "22",
+        "11.43"
+      ],
+      "z": [
+        "11",
+        "100",
+        null,
+        "22",
+        "11.43"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0847",
+      "x": [
+        "14",
+        "11",
+        "13",
+        "13.75",
+        "8"
+      ],
+      "z": [
+        "14",
+        "11",
+        "13",
+        "13.75",
+        "8"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0847",
+      "x": [
+        "0.1",
+        "11",
+        "10",
+        "3.75",
+        "5"
+      ],
+      "z": [
+        "0.1",
+        "11",
+        "10",
+        "3.75",
+        "5"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0906",
+      "x": [
+        "7",
+        "7",
+        "7",
+        "7",
+        "7"
+      ],
+      "z": [
+        "7",
+        "7",
+        "7",
+        "7",
+        "7"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0906",
+      "x": [
+        "7",
+        "7",
+        "7",
+        "7",
+        "7"
+      ],
+      "z": [
+        "7",
+        "7",
+        "7",
+        "7",
+        "7"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0906",
+      "x": [
+        "7",
+        "7",
+        "7",
+        "7",
+        "7"
+      ],
+      "z": [
+        "7",
+        "7",
+        "7",
+        "7",
+        "7"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0906",
+      "x": [
+        "7",
+        "7",
+        "7",
+        "7",
+        "7"
+      ],
+      "z": [
+        "7",
+        "7",
+        "7",
+        "7",
+        "7"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0906",
+      "x": [
+        "7",
+        "7",
+        "7",
+        "7",
+        "7"
+      ],
+      "z": [
+        "7",
+        "7",
+        "7",
+        "7",
+        "7"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0531",
+      "x": [
+        "43",
+        "54.00000000000001",
+        "45",
+        "43",
+        "43"
+      ],
+      "z": [
+        "43",
+        "48",
+        "45",
+        "43",
+        "43"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0531",
+      "x": [
+        "47",
+        "47",
+        "47",
+        "34",
+        "47"
+      ],
+      "z": [
+        "47",
+        "47",
+        "47",
+        "34",
+        "47"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0531",
+      "x": [
+        "47",
+        "59",
+        "47",
+        "47",
+        "45"
+      ],
+      "z": [
+        "47",
+        "59",
+        "47",
+        "47",
+        "45"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0531",
+      "x": [
+        "49",
+        "47",
+        "47",
+        "43",
+        "43"
+      ],
+      "z": [
+        "49",
+        "47",
+        "47",
+        "43",
+        "43"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0531",
+      "x": [
+        "46",
+        "46",
+        "45",
+        "43",
+        "45"
+      ],
+      "z": [
+        "46",
+        "46",
+        "45",
+        "43",
+        "45"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0380",
+      "x": [
+        "21",
+        "21",
+        "21",
+        "21",
+        "21"
+      ],
+      "z": [
+        "21",
+        "21",
+        "21",
+        "21",
+        "21"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0380",
+      "x": [
+        "21",
+        "21",
+        "21",
+        "21",
+        "21"
+      ],
+      "z": [
+        "21",
+        "21",
+        "21",
+        "21",
+        "21"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0380",
+      "x": [
+        "21",
+        "21",
+        "21",
+        "21",
+        "21"
+      ],
+      "z": [
+        "21",
+        "21",
+        "21",
+        "21",
+        "21"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0380",
+      "x": [
+        "11",
+        "21",
+        "21",
+        "21",
+        "21"
+      ],
+      "z": [
+        "11",
+        "21",
+        "21",
+        "21",
+        "21"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0380",
+      "x": [
+        "21",
+        "21",
+        "21",
+        "21",
+        "21"
+      ],
+      "z": [
+        "21",
+        "21",
+        "21",
+        "21",
+        "21"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1061",
+      "x": [
+        null,
+        "31",
+        "31",
+        "31",
+        "19"
+      ],
+      "z": [
+        null,
+        "31",
+        "31",
+        "31",
+        "19"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1061",
+      "x": [
+        "31",
+        null,
+        null,
+        "31",
+        null
+      ],
+      "z": [
+        "31",
+        null,
+        null,
+        "31",
+        null
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1061",
+      "x": [
+        "31",
+        "31",
+        "31",
+        "31",
+        "21"
+      ],
+      "z": [
+        "31",
+        "31",
+        "31",
+        "31",
+        "21"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1061",
+      "x": [
+        "40",
+        "31",
+        "52",
+        "31",
+        "21"
+      ],
+      "z": [
+        "40",
+        "31",
+        "52",
+        "31",
+        "21"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-1061",
+      "x": [
+        "31",
+        "31",
+        null,
+        "31",
+        "31"
+      ],
+      "z": [
+        "31",
+        "31",
+        null,
+        "31",
+        "31"
+      ]
+    },
+    {
+      "batch": 0,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0132",
+      "x": [
+        "940",
+        "940",
+        "940",
+        "940",
+        "940"
+      ],
+      "z": [
+        "940",
+        "940",
+        "940",
+        "940",
+        "940"
+      ]
+    },
+    {
+      "batch": 1,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0132",
+      "x": [
+        null,
+        "940",
+        "940",
+        null,
+        "940"
+      ],
+      "z": [
+        null,
+        "940",
+        "940",
+        null,
+        "940"
+      ]
+    },
+    {
+      "batch": 2,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0132",
+      "x": [
+        "1040",
+        "940",
+        "940",
+        null,
+        "940"
+      ],
+      "z": [
+        "1040",
+        "940",
+        "940",
+        null,
+        "940"
+      ]
+    },
+    {
+      "batch": 3,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0132",
+      "x": [
+        "940",
+        "940",
+        "940",
+        "940",
+        "940"
+      ],
+      "z": [
+        "940",
+        "940",
+        "940",
+        "940",
+        "940"
+      ]
+    },
+    {
+      "batch": 4,
+      "cohort": "fixed-profile-50-reset",
+      "question": "GSM8K-test-0132",
+      "x": [
+        "940",
+        "940",
+        "940",
+        "940",
+        "940"
+      ],
+      "z": [
+        "940",
+        "940",
+        "940",
+        "940",
+        "940"
+      ]
+    }
+  ],
+  "source": {
+    "condition": "configuration-reset",
+    "hardware_verification": [
+      {
+        "filename": "pairs.jsonl",
+        "sha256": "fead377599181c41453bc3a43cea430417eb677031e68d8b08ac21e67061eedc"
+      },
+      {
+        "filename": "summary.json",
+        "sha256": "9d7eb445bd1789366b91c84eaf64af58564a162c2151082565541b0cc30989a9"
+      },
+      {
+        "filename": "verified-capture.sha256",
+        "sha256": "295ed188f9a81b35c7954e244fe45a9f9333f02ba21f0f1687911dce3df5c9fa"
+      },
+      {
+        "filename": "metal-independent.json",
+        "sha256": "17b91cdabbac4aefe165085cb4d7050f5e9fa60b34812b50fe7bc6ed266d5a8f"
+      },
+      {
+        "filename": "freeze.json",
+        "sha256": "61ce526eace3adbb88a59ec128952fc2f73d84511a68530a212f239c25f229da"
+      }
+    ],
+    "method_manifest_sha256": "6c38776fdcb14eec330d0b519542cdd5870bbd1a42cdf4bdc7db755f3140bc02",
+    "verified_pair_export": {
+      "filename": "voter-prospective-source.jsonl",
+      "sha256": "319d589881db0adb857aaf1331a2b90ac39361a1677af110f9184c0dfc74926a"
+    }
+  }
+}
