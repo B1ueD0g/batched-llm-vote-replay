@@ -1,0 +1,127 @@
+{
+  "source_capture_sha256": "d350a80a4547c8f5165a36c028af5ae55931b77a6afaf6e1a8e60934fafb6b22",
+  "followup_freeze_sha256": "76fc81d1c2882b473ef6cec5a6325c32e370e14c2de80078937902c8e054397c",
+  "positive_case_status": "selected",
+  "cases": [
+    {
+      "reason": "first_stable_new_wrong_release",
+      "question": "GSM8K-test-0437",
+      "batch": 0,
+      "arm_repetitions": 2,
+      "stable": true,
+      "shared_label_reproduction": true,
+      "isolated_label_reproduction": true,
+      "recovered_old_decision": true,
+      "case_supported_exact": true,
+      "predictions": {},
+      "views": {
+        "shared": {
+          "same_path_repeat": true,
+          "labels": [
+            "2.5",
+            "2.5",
+            "15",
+            "2.5",
+            "15"
+          ],
+          "state": {
+            "state": "wrong_release",
+            "answer": "2.5"
+          },
+          "hits_by_slot": [
+            0,
+            128,
+            128,
+            128,
+            128
+          ],
+          "prefill_rows": 178,
+          "forward_rows": 311
+        },
+        "isolated": {
+          "same_path_repeat": true,
+          "labels": [
+            "2.5",
+            "2.5",
+            "15",
+            "15",
+            "15"
+          ],
+          "state": {
+            "state": "correct_release",
+            "answer": "15"
+          },
+          "hits_by_slot": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "prefill_rows": 690,
+          "forward_rows": 843
+        }
+      }
+    },
+    {
+      "reason": "first_stable_unchanged_control",
+      "question": "GSM8K-test-0018",
+      "batch": 0,
+      "arm_repetitions": 2,
+      "stable": true,
+      "shared_label_reproduction": true,
+      "isolated_label_reproduction": true,
+      "recovered_old_decision": true,
+      "case_supported_exact": true,
+      "predictions": {},
+      "views": {
+        "isolated": {
+          "same_path_repeat": true,
+          "labels": [
+            "470",
+            "53500",
+            "1100",
+            "1150",
+            "1305"
+          ],
+          "state": {
+            "state": "no_majority",
+            "answer": null
+          },
+          "hits_by_slot": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "prefill_rows": 800,
+          "forward_rows": 985
+        },
+        "shared": {
+          "same_path_repeat": true,
+          "labels": [
+            "470",
+            "53500",
+            "1100",
+            "1150",
+            "1305"
+          ],
+          "state": {
+            "state": "no_majority",
+            "answer": null
+          },
+          "hits_by_slot": [
+            0,
+            144,
+            144,
+            144,
+            144
+          ],
+          "prefill_rows": 224,
+          "forward_rows": 409
+        }
+      }
+    }
+  ]
+}

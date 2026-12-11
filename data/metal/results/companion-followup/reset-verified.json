@@ -1,0 +1,144 @@
+{
+  "profile": "reset",
+  "followup_freeze_sha256": "17b6940dcfbf6941c7b71ef723ebc5f706d9e4718c29133d0c68185a7ed262af",
+  "issues": [],
+  "expected_groups": 24,
+  "verified_groups": 24,
+  "capture_sha256": "aa9754462486e02e545a99476a8ef4ca8937528082ff22241f7f2facfbcb789e",
+  "cases": [
+    {
+      "question": "GSM8K-test-1134",
+      "batch": 0,
+      "profile": "reset",
+      "gold": "50",
+      "selection_methods": [
+        "cyc"
+      ],
+      "missing_groups": [],
+      "single_tape_source": "targeted_fresh_companions",
+      "status": "verified",
+      "exact_same_path_stable": true,
+      "labels_before": [
+        "320",
+        "60",
+        "60",
+        "80",
+        "60"
+      ],
+      "decision_before": {
+        "state": "wrong_release",
+        "answer": "60"
+      },
+      "comparisons": {
+        "cyc": {
+          "calls": 5,
+          "model_forward_rows": 2245,
+          "labels_after": [
+            "320",
+            null,
+            "60",
+            "80",
+            "60"
+          ],
+          "decision_after": {
+            "state": "format_abstention",
+            "answer": null
+          },
+          "decision_changed": true,
+          "terminal_changed_slots": [
+            1
+          ],
+          "primary_labels_reproduced": true,
+          "primary_decision_pair_reproduced": true
+        },
+        "single": {
+          "calls": 5,
+          "model_forward_rows": 2352,
+          "labels_after": [
+            "320",
+            null,
+            "60",
+            "80",
+            "60"
+          ],
+          "decision_after": {
+            "state": "format_abstention",
+            "answer": null
+          },
+          "decision_changed": true,
+          "terminal_changed_slots": [
+            1
+          ],
+          "primary_labels_reproduced": null,
+          "primary_decision_pair_reproduced": null
+        }
+      }
+    },
+    {
+      "question": "GSM8K-test-1293",
+      "batch": 4,
+      "profile": "reset",
+      "gold": "67",
+      "selection_methods": [
+        "single"
+      ],
+      "missing_groups": [],
+      "single_tape_source": "registered_matched_anchor",
+      "status": "verified",
+      "exact_same_path_stable": true,
+      "labels_before": [
+        null,
+        "71",
+        "71",
+        "75",
+        "71"
+      ],
+      "decision_before": {
+        "state": "format_abstention",
+        "answer": null
+      },
+      "comparisons": {
+        "cyc": {
+          "calls": 5,
+          "model_forward_rows": 1903,
+          "labels_after": [
+            null,
+            "71",
+            "71",
+            "75",
+            "71"
+          ],
+          "decision_after": {
+            "state": "format_abstention",
+            "answer": null
+          },
+          "decision_changed": false,
+          "terminal_changed_slots": [],
+          "primary_labels_reproduced": true,
+          "primary_decision_pair_reproduced": true
+        },
+        "single": {
+          "calls": 5,
+          "model_forward_rows": 1915,
+          "labels_after": [
+            "33",
+            "71",
+            "71",
+            "75",
+            "71"
+          ],
+          "decision_after": {
+            "state": "wrong_release",
+            "answer": "71"
+          },
+          "decision_changed": true,
+          "terminal_changed_slots": [
+            0
+          ],
+          "primary_labels_reproduced": true,
+          "primary_decision_pair_reproduced": true
+        }
+      }
+    }
+  ]
+}

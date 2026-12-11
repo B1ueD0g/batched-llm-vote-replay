@@ -1,0 +1,184 @@
+{
+  "created_at": "2026-12-11T19:25:16.395863+08:00",
+  "schema": "jss-apc-salt-replay-v1",
+  "main_freeze_sha256": "61ce526eace3adbb88a59ec128952fc2f73d84511a68530a212f239c25f229da",
+  "pairs_sha256": "fead377599181c41453bc3a43cea430417eb677031e68d8b08ac21e67061eedc",
+  "source_sha256": "e0c31e9a122dc4f15f5586e4fa9c6d8d60318201d52dfa4f83472b71d587b222",
+  "selection_rule": "once primary analysis frozen, pick first by numeric stable wrong release (baseline strict state different) then other stable release change; include first stable unchanged question as control; independently rerun two groups twice per shared or unique salt state while APC remains enabled; retain unsuccessful cases",
+  "positive_case_status": "selected",
+  "cases": [
+    {
+      "row": {
+        "cohort": "jss_apc_off_reset",
+        "question": "GSM8K-test-0437",
+        "arm": "anchor",
+        "batch": 0,
+        "gold": "15",
+        "x": [
+          "2.5",
+          "2.5",
+          "15",
+          "15",
+          "15"
+        ],
+        "z": [
+          "2.5",
+          "2.5",
+          "15",
+          "2.5",
+          "15"
+        ],
+        "before": {
+          "state": "correct_release",
+          "answer": "15"
+        },
+        "after": {
+          "state": "wrong_release",
+          "answer": "2.5"
+        },
+        "terminal_changes": 1,
+        "terminal_shift_locations": [
+          {
+            "slot": 3,
+            "first_unequal_shared_position": 5,
+            "verified_shared_native_key": [
+              690570759,
+              1079047309
+            ],
+            "unequal_token_ids": [
+              48038,
+              608
+            ],
+            "committed_lengths": [
+              41,
+              21
+            ],
+            "stopping_statuses": [
+              "eog",
+              "eog"
+            ],
+            "parsed_labels": [
+              "15",
+              "2.5"
+            ]
+          }
+        ],
+        "label_changes": 1,
+        "decision_changed": true,
+        "diagnostic_state_changed": true,
+        "repeat_terminal_stability": true,
+        "apc_reset_hit_slots": 4,
+        "apc_reset_cached_tokens_by_slot": [
+          0,
+          128,
+          128,
+          128,
+          128
+        ]
+      },
+      "reason": "first_stable_new_wrong_release",
+      "exposures": {
+        "shared": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "isolated": []
+      },
+      "order": [
+        "shared",
+        "isolated",
+        "isolated",
+        "shared"
+      ],
+      "spec": {
+        "batch": 0,
+        "seeds": [
+          "4c82afa37e80a221",
+          "11541962c0684fef",
+          "50a7f43e9c482993",
+          "5bc68c68eb3f2310",
+          "45526759512b0310"
+        ],
+        "prompt_hex": "3c7c696d5f73746172747c3e73797374656d0a536f6c7665207468652061726974686d6574696320776f72642070726f626c656d2e204769766520612062726965662063616c63756c6174696f6e2066697273742e205468656e2070757420796f7572206e756d65726963616c20616e73776572206f6e20697473206f776e206c696e652e2053746172742074686174206c696e6520776974682046696e616c3a20666f6c6c6f776564206279206f6e6520737061636520616e6420746865206e756d6265722c207573696e6720706c61696e20646967697473207769746820616e206f7074696f6e616c206d696e7573206f7220646563696d616c20706f696e742e20456e6420746865206c696e6520776974682061206e65776c696e652e20446f206e6f742070757420756e6974732c20636f6d6d61732c204d61726b646f776e206f722070756e6374756174696f6e206f6e2074686174206c696e652e20466f726d617420796f757220726573706f6e73652061732074776f207061727473206f6e207365706172617465206c696e65733a0a576f726b3a20612073686f72742063616c63756c6174696f6e0a46696e616c3a20746865206e756d6265723c7c696d5f656e647c3e0a3c7c696d5f73746172747c3e757365720a526f7279206d616b657320612063616b65207468617420776569676873203230206f756e6365732e20536865206375747320696e746f2038207069656365732e20526f727920616e6420686572206d6f6d2065616368206861766520612070696563652e20486f77206d75636820646f6573207468652072656d61696e696e672063616b652077656967683f3c7c696d5f656e647c3e0a3c7c696d5f73746172747c3e617373697374616e740a"
+      },
+      "mixture_predictions": {},
+      "limits": "additional single-slot arms only when both selectors are distinct realizable nonzero stages"
+    },
+    {
+      "row": {
+        "cohort": "jss_apc_off_reset",
+        "question": "GSM8K-test-0018",
+        "arm": "anchor",
+        "batch": 0,
+        "gold": "57500",
+        "x": [
+          "470",
+          "53500",
+          "1100",
+          "1150",
+          "1305"
+        ],
+        "z": [
+          "470",
+          "53500",
+          "1100",
+          "1150",
+          "1305"
+        ],
+        "before": {
+          "state": "no_majority",
+          "answer": null
+        },
+        "after": {
+          "state": "no_majority",
+          "answer": null
+        },
+        "terminal_changes": 0,
+        "terminal_shift_locations": [],
+        "label_changes": 0,
+        "decision_changed": false,
+        "diagnostic_state_changed": false,
+        "repeat_terminal_stability": true,
+        "apc_reset_hit_slots": 4,
+        "apc_reset_cached_tokens_by_slot": [
+          0,
+          144,
+          144,
+          144,
+          144
+        ]
+      },
+      "reason": "first_stable_unchanged_control",
+      "exposures": {
+        "shared": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "isolated": []
+      },
+      "order": [
+        "isolated",
+        "shared",
+        "shared",
+        "isolated"
+      ],
+      "spec": {
+        "batch": 0,
+        "seeds": [
+          "2a392b0c7ec836ed",
+          "24c96a5281c147a6",
+          "63152f85080a4f22",
+          "056e32c1f86c2018",
+          "17e1a998ecef6ce9"
+        ],
+        "prompt_hex": "3c7c696d5f73746172747c3e73797374656d0a536f6c7665207468652061726974686d6574696320776f72642070726f626c656d2e204769766520612062726965662063616c63756c6174696f6e2066697273742e205468656e2070757420796f7572206e756d65726963616c20616e73776572206f6e20697473206f776e206c696e652e2053746172742074686174206c696e6520776974682046696e616c3a20666f6c6c6f776564206279206f6e6520737061636520616e6420746865206e756d6265722c207573696e6720706c61696e20646967697473207769746820616e206f7074696f6e616c206d696e7573206f7220646563696d616c20706f696e742e20456e6420746865206c696e6520776974682061206e65776c696e652e20446f206e6f742070757420756e6974732c20636f6d6d61732c204d61726b646f776e206f722070756e6374756174696f6e206f6e2074686174206c696e652e20466f726d617420796f757220726573706f6e73652061732074776f207061727473206f6e207365706172617465206c696e65733a0a576f726b3a20612073686f72742063616c63756c6174696f6e0a46696e616c3a20746865206e756d6265723c7c696d5f656e647c3e0a3c7c696d5f73746172747c3e757365720a4a696c6c20676574732070616964202432302070657220686f757220746f20746561636820616e642024333020746f20626520612063686565726c656164696e6720636f6163682e2049662073686520776f726b73203530207765656b73206120796561722c20333520686f7572732061207765656b2061732061207465616368657220616e6420313520686f7572732061207765656b206173206120636f6163682c207768617427732068657220616e6e75616c2073616c6172793f3c7c696d5f656e647c3e0a3c7c696d5f73746172747c3e617373697374616e740a"
+      },
+      "mixture_predictions": {},
+      "limits": "additional single-slot arms only when both selectors are distinct realizable nonzero stages"
+    }
+  ]
+}
