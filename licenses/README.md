@@ -1,0 +1,7 @@
+# Provenance and permissions
+
+- The original analysis, verification and plotting code is distributed under the [MIT license](../LICENSE). The agreement covers that software and accompanying documentation only.
+- The frozen prompts and answers derive from the [GSM8K test split](https://github.com/openai/grade-school-math). The prompts include template text and are stored as UTF-8 bytes in hexadecimal. The source [OpenAI MIT notice](GSM8K-MIT.txt) applies to the dataset material.
+- The two Inspect AI source snapshots retain the UK AI Security Institute's MIT notices [before](../data/voter/inspect-ai/before/LICENSE) and [after](../data/voter/inspect-ai/after/LICENSE) [repair 4769](https://github.com/UKGovernmentBEIS/inspect_ai/pull/4769). Revision identifiers and digests are in the [snapshot manifest](../data/voter/inspect-ai/freeze.json). The replay adapter exercises the upstream scalar reducer code in isolation.
+- Model responses, execution records and measurements document these particular runs. The software license does not relicense third-party material or grant rights in model weights or generated content. The [model family](https://huggingface.co/Qwen/Qwen2.5-3B-Instruct) and runtime are external dependencies of the original acquisition. No weights, font files or inference environment are distributed.
+- When reusing materials, cite this version and credit the relevant upstream projects. The two comparison profiles are experimental settings on one system.

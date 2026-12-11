@@ -1,0 +1,3 @@
+# Preserve exact digests on checkouts that would otherwise rewrite newlines.
+* -text
+*.gz binary

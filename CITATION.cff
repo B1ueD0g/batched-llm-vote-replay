@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite this version of the replication data and accompanying software."
+type: dataset
+title: "When Does the Vote Change? Replication Data and Code for Batched LLM Decoding"
+authors:
+  - family-names: Bu
+    given-names: Songbo
+    orcid: "https://orcid.org/0009-0004-5955-8698"
+  - family-names: Tan
+    given-names: Zhizhong
+version: "1.0.0"
+date-released: 2026-12-12
+repository-code: "https://github.com/B1ueD0g/batched-llm-vote-replay"
+url: "https://github.com/B1ueD0g/batched-llm-vote-replay/releases/tag/1.0.0"
+keywords:
+  - software testing
+  - regression testing
+  - batched inference
+  - reproducibility
+  - language models
