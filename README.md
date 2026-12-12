@@ -43,6 +43,19 @@ The reference votes combine outputs from multiple calls. The voter tests combine
 
 ## Scope and reuse
 
-The recordings come from one Apple M3 Pro using a four-bit Qwen2.5-3B-Instruct checkpoint and vLLM-Metal. The release supports offline reconstruction of these observations. It excludes model weights, live model execution, the manuscript and the earlier study cohorts. The [historical artifact](https://github.com/B1ueD0g/five-from-one/tree/427eff1fb84dd43204b2903a9bb6d19a7cd6452e) has different questions and protocols.
+The recordings come from one Apple M3 Pro using a four-bit Qwen2.5-3B-Instruct checkpoint and vLLM-Metal. The release supports offline reconstruction of these observations. It excludes model weights, live model execution, the manuscript and the earlier study cohorts.
 
 For attribution, use [CITATION.cff](CITATION.cff) and identify the version you used. The [MIT license](LICENSE) applies to original software. See [licenses](licenses/README.md) for dataset, model and upstream software attribution.
+
+## Earlier study materials
+
+The earlier *Five from One* experiments used different questions and protocols. Their counts are separate from the 50-question study above. All links below point to archived material in this repository.
+
+| Material | What to download | Offline check |
+|---|---|---|
+| Original study cited in the paper | [Source and data at commit 427eff1](https://github.com/B1ueD0g/batched-llm-vote-replay/tree/427eff1fb84dd43204b2903a9bb6d19a7cd6452e) | `python3 -B verify_release.py` |
+| Review snapshot | [Source at commit d2bedbc](https://github.com/B1ueD0g/batched-llm-vote-replay/tree/d2bedbc114241c322f39eb8c38bd0cce77b7cbbf) | `python3 -B verify_release.py` |
+| IST reviewer package | [IST 1.0.0](https://github.com/B1ueD0g/batched-llm-vote-replay/releases/tag/ist-1.0.0) | `python3 -B verify.py` |
+| Preliminary IST package | [4 December 2026](https://github.com/B1ueD0g/batched-llm-vote-replay/releases/tag/ist-reproducibility-20261204) | `python3 -B verify.py` |
+
+Run each check from its own extracted directory. For the two IST archives use the attached ZIP and its companion `SHA256SUMS`. Their tags distinguish the older packages from the current [release 1.0.0](https://github.com/B1ueD0g/batched-llm-vote-replay/releases/tag/1.0.0). The historical snapshots preserve their original metadata. Cite them using the commit links above.
