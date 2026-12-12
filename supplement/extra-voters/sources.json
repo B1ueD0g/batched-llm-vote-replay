@@ -1,0 +1,78 @@
+{
+  "dspy-10720": {
+    "pull": "https://github.com/stanfordnlp/dspy/pull/10720",
+    "applied": "2026-10-27T16:02:12Z",
+    "license": "MIT",
+    "files": {
+      "upstream/dspy-10720/before-aggregation.py": {
+        "sha256": "3646ae96196927983d62416755a001e888a00052c00136d196a2ea16daa370a3",
+        "before": "https://github.com/stanfordnlp/dspy/blob/cb2ed98879eb428ca36f91cf50fc4ba7e5ed1708/dspy/predict/aggregation.py"
+      },
+      "upstream/dspy-10720/metrics.py": {
+        "sha256": "1285cbcd142b05896cb3de3df3c653f229e36dd2e7c7621e8ba0e5085c9a71bd",
+        "before": "https://github.com/stanfordnlp/dspy/blob/cb2ed98879eb428ca36f91cf50fc4ba7e5ed1708/dspy/evaluate/metrics.py",
+        "after": "https://github.com/stanfordnlp/dspy/blob/159898accc7ae83c2847309aad295468ea4da31c/dspy/evaluate/metrics.py"
+      },
+      "upstream/dspy-10720/LICENSE": {
+        "sha256": "fc84421fcf968a696680dacf66ad53db769f699f557690127c5ccb3f6358cfdb",
+        "before": "https://github.com/stanfordnlp/dspy/blob/cb2ed98879eb428ca36f91cf50fc4ba7e5ed1708/LICENSE",
+        "after": "https://github.com/stanfordnlp/dspy/blob/159898accc7ae83c2847309aad295468ea4da31c/LICENSE"
+      },
+      "upstream/dspy-10720/after-aggregation.py": {
+        "sha256": "a975e8ad21c830362446b16087ecdd84d77374a94b2a676ddf75340ee1398048",
+        "after": "https://github.com/stanfordnlp/dspy/blob/159898accc7ae83c2847309aad295468ea4da31c/dspy/predict/aggregation.py"
+      }
+    },
+    "before": "cb2ed98879eb428ca36f91cf50fc4ba7e5ed1708",
+    "after": "159898accc7ae83c2847309aad295468ea4da31c"
+  },
+  "evalscope-1839": {
+    "pull": "https://github.com/modelscope/evalscope/pull/1839",
+    "applied": "2026-10-12T07:17:49Z",
+    "license": "Apache-2.0",
+    "files": {
+      "upstream/evalscope-1839/before-aggregators.py": {
+        "sha256": "fa60fbe8519f496229b2f9f07af1fba5d65d1be7a74ea31346516f38444f88bc",
+        "before": "https://github.com/modelscope/evalscope/blob/40395b16ba51731bfda6f099c1ded902303b56c0/evalscope/metrics/aggregators/aggregators.py"
+      },
+      "upstream/evalscope-1839/functions.py": {
+        "sha256": "31106d194919b93089996cf2afd58c957e17fb603663a006792b648ed0b6f234",
+        "before": "https://github.com/modelscope/evalscope/blob/40395b16ba51731bfda6f099c1ded902303b56c0/evalscope/metrics/utils/functions.py",
+        "after": "https://github.com/modelscope/evalscope/blob/cbe6c8019c72a75749290b02a95be03aea094e49/evalscope/metrics/utils/functions.py"
+      },
+      "upstream/evalscope-1839/LICENSE": {
+        "sha256": "2bfd8cd37a4dd0fc55332c7d21050ab071a1843324c39af2434dab94cbf38f72",
+        "before": "https://github.com/modelscope/evalscope/blob/40395b16ba51731bfda6f099c1ded902303b56c0/LICENSE",
+        "after": "https://github.com/modelscope/evalscope/blob/cbe6c8019c72a75749290b02a95be03aea094e49/LICENSE"
+      },
+      "upstream/evalscope-1839/after-aggregators.py": {
+        "sha256": "57150b8cc83c86988c67f1c581af1f42e3a9fdd1b4fc0c6f7a4b04de54665f4b",
+        "after": "https://github.com/modelscope/evalscope/blob/cbe6c8019c72a75749290b02a95be03aea094e49/evalscope/metrics/aggregators/aggregators.py"
+      }
+    },
+    "before": "40395b16ba51731bfda6f099c1ded902303b56c0",
+    "after": "cbe6c8019c72a75749290b02a95be03aea094e49"
+  },
+  "Skills-679": {
+    "pull": "https://github.com/NVIDIA-NeMo/Skills/pull/679",
+    "applied": "2025-08-18T12:56:08Z",
+    "license": "Apache-2.0",
+    "files": {
+      "upstream/Skills-679/before-base.py": {
+        "sha256": "1705a3287bfdd222b54ea71f7b361ec1c910ada3f78c9d46bade0b974ea81e1a",
+        "before": "https://github.com/NVIDIA-NeMo/Skills/blob/9ea9677e532fe277fafcc6474e4ce151091ac10e/nemo_skills/evaluation/metrics/base.py"
+      },
+      "upstream/Skills-679/LICENSE": {
+        "sha256": "43070e2d4e532684de521b885f385d0841030efa2b1a20bafb76133a5e1379c1",
+        "before": "https://github.com/NVIDIA-NeMo/Skills/blob/9ea9677e532fe277fafcc6474e4ce151091ac10e/LICENSE",
+        "after": "https://github.com/NVIDIA-NeMo/Skills/blob/d20fbb2ccdd803fce1ff12dbc76d1ee8690fc542/LICENSE"
+      },
+      "upstream/Skills-679/after-base.py": {
+        "sha256": "5097ff4e499b3ffbf2a7ab037077ecf114a0db322eb19f56bdd7bd03188b2839",
+        "after": "https://github.com/NVIDIA-NeMo/Skills/blob/d20fbb2ccdd803fce1ff12dbc76d1ee8690fc542/nemo_skills/evaluation/metrics/base.py"
+      }
+    },
+    "before": "9ea9677e532fe277fafcc6474e4ce151091ac10e",
+    "after": "d20fbb2ccdd803fce1ff12dbc76d1ee8690fc542"
+  }
+}

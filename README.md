@@ -9,26 +9,43 @@ Two cache settings returned 58 wrong answers each. Matching the batches shows th
 
 ## Reproduce the study
 
-Unzip the release or clone this repository at tag `1.0.0`. From the repository root, use Python 3.12 with assertions enabled. The main checks and the raw reconstruction use only the standard library. No model weights, network connection, serving engine or GPU are needed.
+Use Python 3.12 with assertions enabled. The trace and voter checks run offline with the standard library. Allow at least 300 MiB of temporary space. The Inspect AI comparison and figure exports have optional dependencies.
 
-```sh
-python3 -B verify.py
-```
+### From a checkout of main
 
-This command checks the SHA-256 manifest, reads the compressed traces and verifies the paired decisions, timing, sampling steps, algorithms and sensitivity analyses. To rebuild the primary tables, run the second trace reader and repeat the 17-variant voter assessment, use the following command. Allow at least 300 MiB of temporary space.
+The repository contains the 50-question study and a [supplement](supplement/README.md) with ten additional questions. Run the following from the repository root to reconstruct the primary results with two trace readers, repeat the voter tests and verify the supplement.
 
-```sh
-python3 -B verify.py --rebuild --voters
-```
+~~~sh
+python3 -B verify.py --rebuild --voters --extension
+~~~
 
-For the historical Inspect AI comparison and the five PDF figures, install the optional dependencies in a fresh environment. The figure directory must not exist. The original plots used Arial. Font substitution can change the appearance of the labels.
+To check the historical Inspect AI repair and produce all six vector figures, install the optional dependencies in a fresh environment. Choose a new output directory. The reference build uses Arial.
 
-```sh
+~~~sh
 python3 -m pip install -r requirements.txt
 python3 -B verify.py --inspect --figures rebuilt-figures
-```
+~~~
 
-Success ends with `All requested checks passed.` A failed assertion, a missing file or a mismatched digest stops the run. Use `python3 -B verify.py --integrity-only` to check file integrity alone.
+The final line reads `All requested checks passed.` For a digest check alone run `python3 -B verify.py --integrity-only`.
+
+### From the two release archives
+
+Download [JSS-replay-1.0.0.zip](https://github.com/B1ueD0g/batched-llm-vote-replay/releases/download/1.0.0/JSS-replay-1.0.0.zip) and [JSS-supplement-1.0.0.zip](https://github.com/B1ueD0g/batched-llm-vote-replay/releases/download/1.0.0/JSS-supplement-1.0.0.zip). Extract them separately in an empty directory. The original `1.0.0` tag and primary ZIP retain the earlier five-figure workflow. The companion ZIP supplies the additional evidence and the [six current figures](supplement/figures/README.md).
+
+~~~sh
+unzip JSS-replay-1.0.0.zip -d primary
+unzip JSS-supplement-1.0.0.zip -d extra
+(cd primary && python3 -B verify.py --rebuild --voters)
+python3 -B extra/verify_extension.py primary
+~~~
+
+For the optional comparison and figure exports from these archives, run the following in the same parent directory.
+
+~~~sh
+python3 -m pip install -r primary/requirements.txt
+(cd primary && python3 -B verify.py --inspect)
+python3 -B extra/figures/make_figures.py --base primary --output rebuilt-figures
+~~~
 
 ## What the numbers mean
 
@@ -38,14 +55,16 @@ Success ends with `All requested checks passed.` A failed assertion, a missing f
 | Companion replay at a fixed cache setting | 250 cyclic references per setting | One changed vote per setting. At equal call budgets, cyclic replay covers five times as many anchors as single-target replay and misses a change on their common anchors. |
 | Offline voter tests | 500 cache-policy pairs and two sets of 250 companion pairs | Selection plans and outcomes match the frozen results under all 17 synthetic variants |
 | Inspect AI before and after one historical repair | Same 500 physical pairs recoded in two ways | Endpoints vs all mixtures distinguish 310 vs 310 pairs for numeric categories and 52 vs 56 pairs for grades |
+| Four schedules on ten held-out questions | 400 additional calls across four processes | All 50 physical cache comparisons preserved the vote. A permuted schedule changed one assembled vote. |
+| Three further aggregation changes | EvalScope, NeMo Skills and DSPy on the recorded label pairs | Mixtures exposed differences on one extra pair for EvalScope and five for NeMo Skills. Endpoint checks already distinguished all three revisions. |
 
-The reference votes combine outputs from multiple calls. The voter tests combine recorded labels offline. Neither comparison adds to the 33 observed configuration changes. The 500 paired votes share 50 questions.
+The reference votes combine outputs from multiple calls. The voter tests combine recorded labels offline. Neither comparison adds to the 33 observed configuration changes. The 500 paired votes share 50 questions. The ten held-out questions are reported separately.
 
 ## Scope and reuse
 
 The recordings come from one Apple M3 Pro using a four-bit Qwen2.5-3B-Instruct checkpoint and vLLM-Metal. The release supports offline reconstruction of these observations. It excludes model weights, live model execution, the manuscript and the earlier study cohorts.
 
-For attribution, use [CITATION.cff](CITATION.cff) and identify the version you used. The [MIT license](LICENSE) applies to original software. See [licenses](licenses/README.md) for dataset, model and upstream software attribution.
+For attribution, use [CITATION.cff](CITATION.cff) and identify the version you used. The [MIT license](LICENSE) applies to original software. See [licenses](licenses/README.md) and the [supplemental source manifest](supplement/extra-voters/sources.json) for dataset, model and upstream software attribution.
 
 ## Earlier study materials
 

@@ -13,6 +13,7 @@ DATA = ROOT / "data"
 METAL = DATA / "metal"
 VOTER = DATA / "voter"
 SCRIPTS = ROOT / "scripts"
+SUPPLEMENT = ROOT / "supplement"
 
 
 def digest(path):
@@ -81,11 +82,12 @@ def main():
     args.add_argument("--rebuild", action="store_true", help="Reconstruct the main results from raw shards")
     args.add_argument("--voters", action="store_true", help="Verify the 17 synthetic voter variants")
     args.add_argument("--inspect", action="store_true", help="Run the historical Inspect AI comparison")
-    args.add_argument("--figures", type=Path, help="Write the five vector figures to a new directory")
+    args.add_argument("--extension", action="store_true", help="Verify the additional traces, proofs and historical comparisons")
+    args.add_argument("--figures", type=Path, help="Write the six manuscript figures to a new directory")
     opts = args.parse_args()
     if not __debug__:
         args.error("Assertions must be enabled. Remove -O and PYTHONOPTIMIZE.")
-    if opts.integrity_only and (opts.rebuild or opts.voters or opts.inspect or opts.figures):
+    if opts.integrity_only and (opts.rebuild or opts.voters or opts.inspect or opts.extension or opts.figures):
         args.error("Use --integrity-only by itself.")
     check_manifest()
     if opts.integrity_only:
@@ -100,11 +102,15 @@ def main():
         folder = VOTER / "inspect-ai"
         run(folder / "prospective.py", VOTER / "prospective/apc/pairs.json",
             METAL / "freeze.json", folder / "prospective-results.json", "--check")
+    if opts.extension:
+        run(SUPPLEMENT / "verify_extension.py", ROOT)
     if opts.figures:
         target = opts.figures.resolve()
         target.mkdir(parents=True, exist_ok=False)
-        run(SCRIPTS / "make_figures.py", "--evidence", DATA, "--output", target)
-        assert len(list(target.glob("*.pdf"))) == 5
+        run(SUPPLEMENT / "figures/make_figures.py", "--base", ROOT, "--output", target)
+        assert {p.stem for p in target.glob("*.pdf")} == {
+            "motivation", "overview", "method", "equal_budget", "reversal", "offline_coverage"
+        }
     print("All requested checks passed.")
 
 

@@ -1,0 +1,351 @@
+{
+  "input_sha256": "fead377599181c41453bc3a43cea430417eb677031e68d8b08ac21e67061eedc",
+  "physical": {
+    "off_to_reset": {
+      "cases": 500,
+      "deletion_probes_per_method": 369,
+      "direct_pins": 42,
+      "distance": {
+        "0": 255,
+        "1": 151,
+        "2": 67,
+        "3": 24,
+        "4": 3
+      },
+      "endpoint_box_vectors": 1065,
+      "invalid_last_above_minimum": 0,
+      "invalid_last_pins": 42,
+      "largest_box": 16,
+      "largest_natural_excess": 0,
+      "natural_above_minimum": 0,
+      "natural_pins": 42,
+      "permutations_above_minimum": 0,
+      "permutations_checked": 756
+    },
+    "reset_to_off": {
+      "cases": 500,
+      "deletion_probes_per_method": 369,
+      "direct_pins": 37,
+      "distance": {
+        "0": 255,
+        "1": 151,
+        "2": 67,
+        "3": 24,
+        "4": 3
+      },
+      "endpoint_box_vectors": 1065,
+      "invalid_last_above_minimum": 0,
+      "invalid_last_pins": 37,
+      "largest_box": 16,
+      "largest_natural_excess": 0,
+      "natural_above_minimum": 0,
+      "natural_pins": 37,
+      "permutations_above_minimum": 0,
+      "permutations_checked": 756
+    }
+  },
+  "seed": 243114,
+  "small": {
+    "2": {
+      "cases": 81,
+      "deletion_probes_per_method": 108,
+      "direct_pins": 54,
+      "distance": {
+        "0": 9,
+        "1": 36,
+        "2": 36
+      },
+      "endpoint_box_vectors": 225,
+      "invalid_last_above_minimum": 0,
+      "invalid_last_pins": 54,
+      "largest_box": 4,
+      "largest_natural_excess": 0,
+      "natural_above_minimum": 0,
+      "natural_pins": 54,
+      "permutations_above_minimum": 0,
+      "permutations_checked": 117
+    },
+    "3": {
+      "cases": 1458,
+      "deletion_probes_per_method": 2916,
+      "direct_pins": 938,
+      "distance": {
+        "0": 54,
+        "1": 324,
+        "2": 648,
+        "3": 432
+      },
+      "endpoint_box_vectors": 6750,
+      "invalid_last_above_minimum": 0,
+      "invalid_last_pins": 938,
+      "largest_box": 8,
+      "largest_natural_excess": 0,
+      "natural_above_minimum": 0,
+      "natural_pins": 938,
+      "permutations_above_minimum": 0,
+      "permutations_checked": 4266
+    },
+    "4": {
+      "cases": 13122,
+      "deletion_probes_per_method": 34992,
+      "direct_pins": 6390,
+      "distance": {
+        "0": 162,
+        "1": 1296,
+        "2": 3888,
+        "3": 5184,
+        "4": 2592
+      },
+      "endpoint_box_vectors": 101250,
+      "invalid_last_above_minimum": 0,
+      "invalid_last_pins": 6390,
+      "largest_box": 16,
+      "largest_natural_excess": 2,
+      "natural_above_minimum": 60,
+      "natural_pins": 6456,
+      "permutations_above_minimum": 1008,
+      "permutations_checked": 102546
+    },
+    "5": {
+      "cases": 177147,
+      "deletion_probes_per_method": 590490,
+      "direct_pins": 81650,
+      "distance": {
+        "0": 729,
+        "1": 7290,
+        "2": 29160,
+        "3": 58320,
+        "4": 58320,
+        "5": 23328
+      },
+      "endpoint_box_vectors": 2278125,
+      "invalid_last_above_minimum": 0,
+      "invalid_last_pins": 81650,
+      "largest_box": 32,
+      "largest_natural_excess": 2,
+      "natural_above_minimum": 498,
+      "natural_pins": 82180,
+      "permutations_above_minimum": 0,
+      "permutations_checked": 0
+    }
+  },
+  "stress": {
+    "15": {
+      "cases": 1,
+      "deletion_probes_per_method": 15,
+      "direct_pins": 1,
+      "distance": {
+        "15": 1
+      },
+      "endpoint_box_vectors": 32768,
+      "invalid_last_above_minimum": 0,
+      "invalid_last_pins": 1,
+      "largest_box": 32768,
+      "largest_natural_excess": 13,
+      "natural_above_minimum": 1,
+      "natural_pins": 14,
+      "permutations_above_minimum": 0,
+      "permutations_checked": 0
+    },
+    "21": {
+      "cases": 1,
+      "deletion_probes_per_method": 21,
+      "direct_pins": 1,
+      "distance": {
+        "21": 1
+      },
+      "endpoint_box_vectors": 2097152,
+      "invalid_last_above_minimum": 0,
+      "invalid_last_pins": 1,
+      "largest_box": 2097152,
+      "largest_natural_excess": 19,
+      "natural_above_minimum": 1,
+      "natural_pins": 20,
+      "permutations_above_minimum": 0,
+      "permutations_checked": 0
+    },
+    "31": {
+      "cases": 1,
+      "deletion_probes_per_method": 31,
+      "direct_pins": 1,
+      "distance": {
+        "31": 1
+      },
+      "endpoint_box_vectors": 2147483648,
+      "invalid_last_above_minimum": 0,
+      "invalid_last_pins": 1,
+      "largest_box": 2147483648,
+      "largest_natural_excess": 29,
+      "natural_above_minimum": 1,
+      "natural_pins": 30,
+      "permutations_above_minimum": 0,
+      "permutations_checked": 0
+    },
+    "5": {
+      "cases": 1,
+      "deletion_probes_per_method": 5,
+      "direct_pins": 1,
+      "distance": {
+        "5": 1
+      },
+      "endpoint_box_vectors": 32,
+      "invalid_last_above_minimum": 0,
+      "invalid_last_pins": 1,
+      "largest_box": 32,
+      "largest_natural_excess": 3,
+      "natural_above_minimum": 1,
+      "natural_pins": 4,
+      "permutations_above_minimum": 0,
+      "permutations_checked": 0
+    },
+    "9": {
+      "cases": 1,
+      "deletion_probes_per_method": 9,
+      "direct_pins": 1,
+      "distance": {
+        "9": 1
+      },
+      "endpoint_box_vectors": 512,
+      "invalid_last_above_minimum": 0,
+      "invalid_last_pins": 1,
+      "largest_box": 512,
+      "largest_natural_excess": 7,
+      "natural_above_minimum": 1,
+      "natural_pins": 8,
+      "permutations_above_minimum": 0,
+      "permutations_checked": 0
+    }
+  },
+  "synthetic": {
+    "15": {
+      "cases": 1000,
+      "deletion_probes_per_method": 11580,
+      "direct_pins": 843,
+      "distance": {
+        "10": 138,
+        "11": 229,
+        "12": 237,
+        "13": 193,
+        "14": 90,
+        "15": 16,
+        "6": 4,
+        "7": 7,
+        "8": 19,
+        "9": 67
+      },
+      "endpoint_box_vectors": 5201280,
+      "invalid_last_above_minimum": 0,
+      "invalid_last_pins": 843,
+      "largest_box": 32768,
+      "largest_natural_excess": 5,
+      "natural_above_minimum": 255,
+      "natural_pins": 1260,
+      "permutations_above_minimum": 0,
+      "permutations_checked": 0
+    },
+    "21": {
+      "cases": 1000,
+      "deletion_probes_per_method": 15861,
+      "direct_pins": 786,
+      "distance": {
+        "10": 8,
+        "11": 8,
+        "12": 34,
+        "13": 62,
+        "14": 115,
+        "15": 182,
+        "16": 196,
+        "17": 178,
+        "18": 133,
+        "19": 56,
+        "20": 21,
+        "21": 3,
+        "9": 4
+      },
+      "endpoint_box_vectors": 137234432,
+      "invalid_last_above_minimum": 0,
+      "invalid_last_pins": 786,
+      "largest_box": 2097152,
+      "largest_natural_excess": 6,
+      "natural_above_minimum": 298,
+      "natural_pins": 1341,
+      "permutations_above_minimum": 0,
+      "permutations_checked": 0
+    },
+    "31": {
+      "cases": 1000,
+      "deletion_probes_per_method": 23541,
+      "direct_pins": 753,
+      "distance": {
+        "15": 1,
+        "16": 1,
+        "17": 6,
+        "18": 17,
+        "19": 27,
+        "20": 52,
+        "21": 82,
+        "22": 127,
+        "23": 171,
+        "24": 161,
+        "25": 149,
+        "26": 95,
+        "27": 75,
+        "28": 28,
+        "29": 8
+      },
+      "endpoint_box_vectors": 38166691840,
+      "invalid_last_above_minimum": 0,
+      "invalid_last_pins": 753,
+      "largest_box": 536870912,
+      "largest_natural_excess": 9,
+      "natural_above_minimum": 334,
+      "natural_pins": 1416,
+      "permutations_above_minimum": 0,
+      "permutations_checked": 0
+    },
+    "5": {
+      "cases": 1000,
+      "deletion_probes_per_method": 3976,
+      "direct_pins": 914,
+      "distance": {
+        "1": 3,
+        "2": 49,
+        "3": 230,
+        "4": 405,
+        "5": 313
+      },
+      "endpoint_box_vectors": 18538,
+      "invalid_last_above_minimum": 0,
+      "invalid_last_pins": 914,
+      "largest_box": 32,
+      "largest_natural_excess": 2,
+      "natural_above_minimum": 79,
+      "natural_pins": 1005,
+      "permutations_above_minimum": 0,
+      "permutations_checked": 0
+    },
+    "9": {
+      "cases": 1000,
+      "deletion_probes_per_method": 6955,
+      "direct_pins": 881,
+      "distance": {
+        "3": 5,
+        "4": 24,
+        "5": 80,
+        "6": 232,
+        "7": 304,
+        "8": 271,
+        "9": 84
+      },
+      "endpoint_box_vectors": 169128,
+      "invalid_last_above_minimum": 0,
+      "invalid_last_pins": 881,
+      "largest_box": 512,
+      "largest_natural_excess": 4,
+      "natural_above_minimum": 180,
+      "natural_pins": 1118,
+      "permutations_above_minimum": 0,
+      "permutations_checked": 0
+    }
+  }
+}

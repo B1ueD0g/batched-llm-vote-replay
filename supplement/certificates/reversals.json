@@ -1,0 +1,2119 @@
+{
+  "exhaustive_pairs_and_thresholds_by_width": {
+    "2": 81,
+    "3": 1458,
+    "4": 13122,
+    "5": 177147
+  },
+  "input_sha256": "fead377599181c41453bc3a43cea430417eb677031e68d8b08ac21e67061eedc",
+  "off_to_reset": {
+    "cases": {
+      "equal_endpoints": [
+        {
+          "arm": "anchor",
+          "batch": 2,
+          "gold": "100",
+          "minimal_sets_one_based": [
+            [
+              5
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0689",
+          "x": [
+            "0",
+            null,
+            "90",
+            "100",
+            "90"
+          ],
+          "x_decision": null,
+          "z": [
+            "0",
+            "60",
+            "90",
+            "90",
+            "20"
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "cyclic",
+          "batch": 8,
+          "gold": "168",
+          "minimal_sets_one_based": [
+            [
+              2
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0709",
+          "x": [
+            "144",
+            "168",
+            "168",
+            "144",
+            "144"
+          ],
+          "x_decision": "144",
+          "z": [
+            "144",
+            "144",
+            "168",
+            "144",
+            "168"
+          ],
+          "z_decision": "144"
+        }
+      ],
+      "new_wrong": [
+        {
+          "arm": "anchor",
+          "batch": 2,
+          "gold": "67",
+          "minimal_sets_one_based": [
+            [
+              1
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-1293",
+          "x": [
+            null,
+            "71",
+            "71",
+            "71",
+            "31"
+          ],
+          "x_decision": null,
+          "z": [
+            "71",
+            "71",
+            "71",
+            "71",
+            "31"
+          ],
+          "z_decision": "71"
+        },
+        {
+          "arm": "cyclic",
+          "batch": 7,
+          "gold": "67",
+          "minimal_sets_one_based": [
+            [
+              1
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-1293",
+          "x": [
+            null,
+            "71",
+            "75",
+            "75",
+            "71"
+          ],
+          "x_decision": null,
+          "z": [
+            "71",
+            "71",
+            "75",
+            "75",
+            "71"
+          ],
+          "z_decision": "71"
+        },
+        {
+          "arm": "anchor",
+          "batch": 0,
+          "gold": "15",
+          "minimal_sets_one_based": [
+            [
+              4
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0437",
+          "x": [
+            "2.5",
+            "2.5",
+            "15",
+            "15",
+            "15"
+          ],
+          "x_decision": "15",
+          "z": [
+            "2.5",
+            "2.5",
+            "15",
+            "2.5",
+            "15"
+          ],
+          "z_decision": "2.5"
+        },
+        {
+          "arm": "cyclic",
+          "batch": 7,
+          "gold": "15",
+          "minimal_sets_one_based": [
+            [
+              2,
+              4
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0437",
+          "x": [
+            "2.5",
+            "12.5",
+            "15",
+            "10",
+            "2.5"
+          ],
+          "x_decision": null,
+          "z": [
+            "2.5",
+            "2.5",
+            "15",
+            "2.5",
+            "2.5"
+          ],
+          "z_decision": "2.5"
+        },
+        {
+          "arm": "cyclic",
+          "batch": 6,
+          "gold": "40",
+          "minimal_sets_one_based": [
+            [
+              2
+            ],
+            [
+              4
+            ]
+          ],
+          "minimum_pins": 2,
+          "question": "GSM8K-test-0863",
+          "x": [
+            "40",
+            "200",
+            "4000",
+            "200",
+            "40"
+          ],
+          "x_decision": null,
+          "z": [
+            "40",
+            "4000",
+            "4000",
+            "4000",
+            "40"
+          ],
+          "z_decision": "4000"
+        },
+        {
+          "arm": "cyclic",
+          "batch": 9,
+          "gold": "13",
+          "minimal_sets_one_based": [
+            [
+              2
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-1156",
+          "x": [
+            "6.8",
+            "11",
+            "15",
+            "15",
+            "132"
+          ],
+          "x_decision": null,
+          "z": [
+            "6.8",
+            "15",
+            "15",
+            "15",
+            "132"
+          ],
+          "z_decision": "15"
+        }
+      ],
+      "other_changes": [
+        {
+          "arm": "anchor",
+          "batch": 1,
+          "gold": "10",
+          "minimal_sets_one_based": [
+            [
+              1
+            ],
+            [
+              3
+            ],
+            [
+              5
+            ]
+          ],
+          "minimum_pins": 3,
+          "question": "GSM8K-test-1037",
+          "x": [
+            "10",
+            "10",
+            "10",
+            "10",
+            "10"
+          ],
+          "x_decision": "10",
+          "z": [
+            "60",
+            "10",
+            "80",
+            "10",
+            "80"
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "cyclic",
+          "batch": 8,
+          "gold": "10",
+          "minimal_sets_one_based": [
+            [
+              3
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-1037",
+          "x": [
+            "80",
+            "8",
+            "10",
+            "10",
+            "10"
+          ],
+          "x_decision": "10",
+          "z": [
+            "80",
+            "8",
+            "80",
+            "10",
+            "10"
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "cyclic",
+          "batch": 9,
+          "gold": "10",
+          "minimal_sets_one_based": [
+            [
+              5
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-1037",
+          "x": [
+            "10",
+            "10",
+            "10",
+            "10",
+            "10"
+          ],
+          "x_decision": "10",
+          "z": [
+            "10",
+            "10",
+            "10",
+            "10",
+            null
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "cyclic",
+          "batch": 5,
+          "gold": "576",
+          "minimal_sets_one_based": [
+            [
+              4,
+              5
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0714",
+          "x": [
+            "19.999999999999996",
+            "576",
+            "576",
+            "20736",
+            "648"
+          ],
+          "x_decision": null,
+          "z": [
+            "19.999999999999996",
+            "576",
+            "576",
+            "576",
+            "576"
+          ],
+          "z_decision": "576"
+        },
+        {
+          "arm": "anchor",
+          "batch": 0,
+          "gold": "1",
+          "minimal_sets_one_based": [
+            [
+              5
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0732",
+          "x": [
+            "4",
+            "1",
+            "1",
+            "4",
+            "1"
+          ],
+          "x_decision": "1",
+          "z": [
+            "4",
+            "1",
+            "1",
+            "4",
+            "3"
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "anchor",
+          "batch": 1,
+          "gold": "1",
+          "minimal_sets_one_based": [
+            [
+              4
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0732",
+          "x": [
+            "3",
+            "3",
+            "1",
+            "3",
+            "3"
+          ],
+          "x_decision": "3",
+          "z": [
+            "3",
+            "3",
+            "1",
+            null,
+            "3"
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "anchor",
+          "batch": 0,
+          "gold": "85",
+          "minimal_sets_one_based": [
+            [
+              1
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0763",
+          "x": [
+            null,
+            "85",
+            "85",
+            "85",
+            "85"
+          ],
+          "x_decision": null,
+          "z": [
+            "85",
+            "-85",
+            "85",
+            "85",
+            "85"
+          ],
+          "z_decision": "85"
+        },
+        {
+          "arm": "anchor",
+          "batch": 1,
+          "gold": "9",
+          "minimal_sets_one_based": [
+            [
+              3
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0277",
+          "x": [
+            "9",
+            "9",
+            "9",
+            "9",
+            "9"
+          ],
+          "x_decision": "9",
+          "z": [
+            "9",
+            "24",
+            null,
+            "9",
+            "9"
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "cyclic",
+          "batch": 7,
+          "gold": "9",
+          "minimal_sets_one_based": [
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ],
+          "minimum_pins": 2,
+          "question": "GSM8K-test-0277",
+          "x": [
+            "9",
+            "9",
+            "9",
+            "56",
+            "9"
+          ],
+          "x_decision": "9",
+          "z": [
+            "9",
+            "24",
+            "24",
+            "56",
+            "9"
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "cyclic",
+          "batch": 8,
+          "gold": "9",
+          "minimal_sets_one_based": [
+            [
+              3
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0277",
+          "x": [
+            "9",
+            "9",
+            "9",
+            "9",
+            "9"
+          ],
+          "x_decision": "9",
+          "z": [
+            "9",
+            "9",
+            null,
+            "9",
+            "9"
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "cyclic",
+          "batch": 5,
+          "gold": "60",
+          "minimal_sets_one_based": [
+            [
+              4
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0339",
+          "x": [
+            "60",
+            "60",
+            "70",
+            "60",
+            "60"
+          ],
+          "x_decision": "60",
+          "z": [
+            "60",
+            "60",
+            "70",
+            null,
+            "76.5667"
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "anchor",
+          "batch": 1,
+          "gold": "100",
+          "minimal_sets_one_based": [
+            [
+              1
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0689",
+          "x": [
+            "100",
+            "30",
+            "100",
+            "100",
+            "100"
+          ],
+          "x_decision": "100",
+          "z": [
+            null,
+            "30",
+            "80",
+            "100",
+            "100"
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "cyclic",
+          "batch": 5,
+          "gold": "100",
+          "minimal_sets_one_based": [
+            [
+              4
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0689",
+          "x": [
+            "100",
+            "180",
+            "0",
+            "100",
+            "100"
+          ],
+          "x_decision": "100",
+          "z": [
+            "100",
+            "180",
+            "0",
+            "90",
+            "100"
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "anchor",
+          "batch": 1,
+          "gold": "1375",
+          "minimal_sets_one_based": [
+            [
+              1
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0269",
+          "x": [
+            "1450",
+            "1375",
+            "1450",
+            "1375",
+            "1325"
+          ],
+          "x_decision": null,
+          "z": [
+            "1375",
+            "1375",
+            "1450",
+            "1375",
+            "1325"
+          ],
+          "z_decision": "1375"
+        },
+        {
+          "arm": "cyclic",
+          "batch": 6,
+          "gold": "1375",
+          "minimal_sets_one_based": [
+            [
+              1
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0269",
+          "x": [
+            "1450",
+            "1425",
+            "1375",
+            "1375",
+            "1425"
+          ],
+          "x_decision": null,
+          "z": [
+            "1375",
+            "1425",
+            "1375",
+            "1375",
+            "1425"
+          ],
+          "z_decision": "1375"
+        },
+        {
+          "arm": "anchor",
+          "batch": 0,
+          "gold": "3",
+          "minimal_sets_one_based": [
+            [
+              5
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-1226",
+          "x": [
+            "3",
+            "3",
+            "6",
+            "5",
+            "8"
+          ],
+          "x_decision": null,
+          "z": [
+            "3",
+            "3",
+            "6",
+            "7",
+            "3"
+          ],
+          "z_decision": "3"
+        },
+        {
+          "arm": "anchor",
+          "batch": 4,
+          "gold": "168",
+          "minimal_sets_one_based": [
+            [
+              5
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0709",
+          "x": [
+            "168",
+            "72",
+            "144",
+            "144",
+            "144"
+          ],
+          "x_decision": "144",
+          "z": [
+            "168",
+            "72",
+            "144",
+            "144",
+            "168"
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "anchor",
+          "batch": 0,
+          "gold": "440",
+          "minimal_sets_one_based": [
+            [
+              1
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-1231",
+          "x": [
+            "400",
+            "380",
+            "380",
+            "400",
+            "400"
+          ],
+          "x_decision": "400",
+          "z": [
+            "410",
+            "380",
+            "380",
+            "400",
+            "400"
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "anchor",
+          "batch": 3,
+          "gold": "440",
+          "minimal_sets_one_based": [
+            [
+              3
+            ],
+            [
+              5
+            ]
+          ],
+          "minimum_pins": 2,
+          "question": "GSM8K-test-1231",
+          "x": [
+            "420",
+            "380",
+            "380",
+            "380",
+            "380"
+          ],
+          "x_decision": "380",
+          "z": [
+            "420",
+            "380",
+            "360",
+            "380",
+            "410"
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "cyclic",
+          "batch": 5,
+          "gold": "440",
+          "minimal_sets_one_based": [
+            [
+              3
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-1231",
+          "x": [
+            "410",
+            "300",
+            "380",
+            "380",
+            "380"
+          ],
+          "x_decision": "380",
+          "z": [
+            "410",
+            "300",
+            "360",
+            "380",
+            "380"
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "anchor",
+          "batch": 4,
+          "gold": "280",
+          "minimal_sets_one_based": [
+            [
+              5
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0941",
+          "x": [
+            "280",
+            "200",
+            "280",
+            "281",
+            "285"
+          ],
+          "x_decision": null,
+          "z": [
+            "280",
+            "200",
+            "280",
+            "281",
+            "280"
+          ],
+          "z_decision": "280"
+        },
+        {
+          "arm": "cyclic",
+          "batch": 5,
+          "gold": "280",
+          "minimal_sets_one_based": [
+            [
+              4
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0941",
+          "x": [
+            "280",
+            "200",
+            "280",
+            "280",
+            "392"
+          ],
+          "x_decision": "280",
+          "z": [
+            "280",
+            "200",
+            "280",
+            "336",
+            "392"
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "cyclic",
+          "batch": 9,
+          "gold": "2100",
+          "minimal_sets_one_based": [
+            [
+              1
+            ],
+            [
+              3
+            ],
+            [
+              5
+            ]
+          ],
+          "minimum_pins": 3,
+          "question": "GSM8K-test-0652",
+          "x": [
+            null,
+            "2100",
+            null,
+            "2600",
+            "4600"
+          ],
+          "x_decision": null,
+          "z": [
+            "1200",
+            "2100",
+            "2100",
+            "2600",
+            "2100"
+          ],
+          "z_decision": "2100"
+        },
+        {
+          "arm": "anchor",
+          "batch": 1,
+          "gold": "594",
+          "minimal_sets_one_based": [
+            [
+              1
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-1312",
+          "x": [
+            null,
+            "594",
+            "606",
+            "594",
+            "594"
+          ],
+          "x_decision": null,
+          "z": [
+            "594",
+            "594",
+            "606",
+            "594",
+            "594"
+          ],
+          "z_decision": "594"
+        },
+        {
+          "arm": "cyclic",
+          "batch": 6,
+          "gold": "594",
+          "minimal_sets_one_based": [
+            [
+              1
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-1312",
+          "x": [
+            null,
+            "606",
+            "594",
+            "594",
+            "594"
+          ],
+          "x_decision": null,
+          "z": [
+            "594",
+            "606",
+            "594",
+            "594",
+            "594"
+          ],
+          "z_decision": "594"
+        },
+        {
+          "arm": "cyclic",
+          "batch": 7,
+          "gold": "36",
+          "minimal_sets_one_based": [
+            [
+              2
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0531",
+          "x": [
+            "47",
+            "43",
+            "45",
+            "43",
+            "43"
+          ],
+          "x_decision": "43",
+          "z": [
+            "47",
+            "47",
+            "45",
+            "43",
+            "43"
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "anchor",
+          "batch": 0,
+          "gold": "31",
+          "minimal_sets_one_based": [
+            [
+              1
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-1061",
+          "x": [
+            "37",
+            "31",
+            "31",
+            "31",
+            "19"
+          ],
+          "x_decision": "31",
+          "z": [
+            null,
+            "31",
+            "31",
+            "31",
+            "19"
+          ],
+          "z_decision": null
+        }
+      ]
+    },
+    "counts": {
+      "any_singleton": 33,
+      "any_witness": 35,
+      "changed": 33,
+      "changed_hidden_by_correctness": 11,
+      "changed_no_singleton": 2,
+      "changed_singleton": 31,
+      "changed_visible_by_correctness": 22,
+      "equal_endpoints_with_witness": 2,
+      "new_wrong": 6,
+      "new_wrong_hidden_by_correctness": 5,
+      "new_wrong_no_singleton": 1,
+      "new_wrong_singleton": 5,
+      "new_wrong_visible_by_correctness": 1,
+      "total_pins": 42,
+      "total_witnesses": 42
+    },
+    "histograms": {
+      "family_size_all": {
+        "0": 465,
+        "1": 30,
+        "2": 3,
+        "3": 2
+      },
+      "family_size_changed": {
+        "1": 28,
+        "2": 3,
+        "3": 2
+      },
+      "family_size_new_wrong": {
+        "1": 5,
+        "2": 1
+      },
+      "minimum_rollback_size_changed": {
+        "1": 31,
+        "2": 2
+      },
+      "minimum_rollback_size_new_wrong": {
+        "1": 5,
+        "2": 1
+      },
+      "witness_sizes_all": {
+        "1": 40,
+        "2": 2
+      }
+    },
+    "pairs": 500
+  },
+  "reset_to_off": {
+    "cases": {
+      "equal_endpoints": [
+        {
+          "arm": "anchor",
+          "batch": 2,
+          "gold": "100",
+          "minimal_sets_one_based": [
+            [
+              2,
+              4
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0689",
+          "x": [
+            "0",
+            "60",
+            "90",
+            "90",
+            "20"
+          ],
+          "x_decision": null,
+          "z": [
+            "0",
+            null,
+            "90",
+            "100",
+            "90"
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "cyclic",
+          "batch": 8,
+          "gold": "168",
+          "minimal_sets_one_based": [
+            [
+              5
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0709",
+          "x": [
+            "144",
+            "144",
+            "168",
+            "144",
+            "168"
+          ],
+          "x_decision": "144",
+          "z": [
+            "144",
+            "168",
+            "168",
+            "144",
+            "144"
+          ],
+          "z_decision": "144"
+        }
+      ],
+      "new_wrong": [
+        {
+          "arm": "anchor",
+          "batch": 1,
+          "gold": "1",
+          "minimal_sets_one_based": [
+            [
+              4
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0732",
+          "x": [
+            "3",
+            "3",
+            "1",
+            null,
+            "3"
+          ],
+          "x_decision": null,
+          "z": [
+            "3",
+            "3",
+            "1",
+            "3",
+            "3"
+          ],
+          "z_decision": "3"
+        },
+        {
+          "arm": "anchor",
+          "batch": 4,
+          "gold": "168",
+          "minimal_sets_one_based": [
+            [
+              5
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0709",
+          "x": [
+            "168",
+            "72",
+            "144",
+            "144",
+            "168"
+          ],
+          "x_decision": null,
+          "z": [
+            "168",
+            "72",
+            "144",
+            "144",
+            "144"
+          ],
+          "z_decision": "144"
+        },
+        {
+          "arm": "anchor",
+          "batch": 0,
+          "gold": "440",
+          "minimal_sets_one_based": [
+            [
+              1
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-1231",
+          "x": [
+            "410",
+            "380",
+            "380",
+            "400",
+            "400"
+          ],
+          "x_decision": null,
+          "z": [
+            "400",
+            "380",
+            "380",
+            "400",
+            "400"
+          ],
+          "z_decision": "400"
+        },
+        {
+          "arm": "anchor",
+          "batch": 3,
+          "gold": "440",
+          "minimal_sets_one_based": [
+            [
+              3,
+              5
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-1231",
+          "x": [
+            "420",
+            "380",
+            "360",
+            "380",
+            "410"
+          ],
+          "x_decision": null,
+          "z": [
+            "420",
+            "380",
+            "380",
+            "380",
+            "380"
+          ],
+          "z_decision": "380"
+        },
+        {
+          "arm": "cyclic",
+          "batch": 5,
+          "gold": "440",
+          "minimal_sets_one_based": [
+            [
+              3
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-1231",
+          "x": [
+            "410",
+            "300",
+            "360",
+            "380",
+            "380"
+          ],
+          "x_decision": null,
+          "z": [
+            "410",
+            "300",
+            "380",
+            "380",
+            "380"
+          ],
+          "z_decision": "380"
+        },
+        {
+          "arm": "cyclic",
+          "batch": 7,
+          "gold": "36",
+          "minimal_sets_one_based": [
+            [
+              2
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0531",
+          "x": [
+            "47",
+            "47",
+            "45",
+            "43",
+            "43"
+          ],
+          "x_decision": null,
+          "z": [
+            "47",
+            "43",
+            "45",
+            "43",
+            "43"
+          ],
+          "z_decision": "43"
+        }
+      ],
+      "other_changes": [
+        {
+          "arm": "anchor",
+          "batch": 1,
+          "gold": "10",
+          "minimal_sets_one_based": [
+            [
+              1,
+              3,
+              5
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-1037",
+          "x": [
+            "60",
+            "10",
+            "80",
+            "10",
+            "80"
+          ],
+          "x_decision": null,
+          "z": [
+            "10",
+            "10",
+            "10",
+            "10",
+            "10"
+          ],
+          "z_decision": "10"
+        },
+        {
+          "arm": "cyclic",
+          "batch": 8,
+          "gold": "10",
+          "minimal_sets_one_based": [
+            [
+              3
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-1037",
+          "x": [
+            "80",
+            "8",
+            "80",
+            "10",
+            "10"
+          ],
+          "x_decision": null,
+          "z": [
+            "80",
+            "8",
+            "10",
+            "10",
+            "10"
+          ],
+          "z_decision": "10"
+        },
+        {
+          "arm": "cyclic",
+          "batch": 9,
+          "gold": "10",
+          "minimal_sets_one_based": [
+            [
+              5
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-1037",
+          "x": [
+            "10",
+            "10",
+            "10",
+            "10",
+            null
+          ],
+          "x_decision": null,
+          "z": [
+            "10",
+            "10",
+            "10",
+            "10",
+            "10"
+          ],
+          "z_decision": "10"
+        },
+        {
+          "arm": "cyclic",
+          "batch": 5,
+          "gold": "576",
+          "minimal_sets_one_based": [
+            [
+              4
+            ],
+            [
+              5
+            ]
+          ],
+          "minimum_pins": 2,
+          "question": "GSM8K-test-0714",
+          "x": [
+            "19.999999999999996",
+            "576",
+            "576",
+            "576",
+            "576"
+          ],
+          "x_decision": "576",
+          "z": [
+            "19.999999999999996",
+            "576",
+            "576",
+            "20736",
+            "648"
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "anchor",
+          "batch": 0,
+          "gold": "1",
+          "minimal_sets_one_based": [
+            [
+              5
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0732",
+          "x": [
+            "4",
+            "1",
+            "1",
+            "4",
+            "3"
+          ],
+          "x_decision": null,
+          "z": [
+            "4",
+            "1",
+            "1",
+            "4",
+            "1"
+          ],
+          "z_decision": "1"
+        },
+        {
+          "arm": "anchor",
+          "batch": 0,
+          "gold": "85",
+          "minimal_sets_one_based": [
+            [
+              1
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0763",
+          "x": [
+            "85",
+            "-85",
+            "85",
+            "85",
+            "85"
+          ],
+          "x_decision": "85",
+          "z": [
+            null,
+            "85",
+            "85",
+            "85",
+            "85"
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "anchor",
+          "batch": 1,
+          "gold": "9",
+          "minimal_sets_one_based": [
+            [
+              3
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0277",
+          "x": [
+            "9",
+            "24",
+            null,
+            "9",
+            "9"
+          ],
+          "x_decision": null,
+          "z": [
+            "9",
+            "9",
+            "9",
+            "9",
+            "9"
+          ],
+          "z_decision": "9"
+        },
+        {
+          "arm": "cyclic",
+          "batch": 7,
+          "gold": "9",
+          "minimal_sets_one_based": [
+            [
+              2,
+              3
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0277",
+          "x": [
+            "9",
+            "24",
+            "24",
+            "56",
+            "9"
+          ],
+          "x_decision": null,
+          "z": [
+            "9",
+            "9",
+            "9",
+            "56",
+            "9"
+          ],
+          "z_decision": "9"
+        },
+        {
+          "arm": "cyclic",
+          "batch": 8,
+          "gold": "9",
+          "minimal_sets_one_based": [
+            [
+              3
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0277",
+          "x": [
+            "9",
+            "9",
+            null,
+            "9",
+            "9"
+          ],
+          "x_decision": null,
+          "z": [
+            "9",
+            "9",
+            "9",
+            "9",
+            "9"
+          ],
+          "z_decision": "9"
+        },
+        {
+          "arm": "anchor",
+          "batch": 2,
+          "gold": "67",
+          "minimal_sets_one_based": [
+            [
+              1
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-1293",
+          "x": [
+            "71",
+            "71",
+            "71",
+            "71",
+            "31"
+          ],
+          "x_decision": "71",
+          "z": [
+            null,
+            "71",
+            "71",
+            "71",
+            "31"
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "cyclic",
+          "batch": 7,
+          "gold": "67",
+          "minimal_sets_one_based": [
+            [
+              1
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-1293",
+          "x": [
+            "71",
+            "71",
+            "75",
+            "75",
+            "71"
+          ],
+          "x_decision": "71",
+          "z": [
+            null,
+            "71",
+            "75",
+            "75",
+            "71"
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "anchor",
+          "batch": 0,
+          "gold": "15",
+          "minimal_sets_one_based": [
+            [
+              4
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0437",
+          "x": [
+            "2.5",
+            "2.5",
+            "15",
+            "2.5",
+            "15"
+          ],
+          "x_decision": "2.5",
+          "z": [
+            "2.5",
+            "2.5",
+            "15",
+            "15",
+            "15"
+          ],
+          "z_decision": "15"
+        },
+        {
+          "arm": "cyclic",
+          "batch": 7,
+          "gold": "15",
+          "minimal_sets_one_based": [
+            [
+              2
+            ],
+            [
+              4
+            ]
+          ],
+          "minimum_pins": 2,
+          "question": "GSM8K-test-0437",
+          "x": [
+            "2.5",
+            "2.5",
+            "15",
+            "2.5",
+            "2.5"
+          ],
+          "x_decision": "2.5",
+          "z": [
+            "2.5",
+            "12.5",
+            "15",
+            "10",
+            "2.5"
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "cyclic",
+          "batch": 5,
+          "gold": "60",
+          "minimal_sets_one_based": [
+            [
+              4
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0339",
+          "x": [
+            "60",
+            "60",
+            "70",
+            null,
+            "76.5667"
+          ],
+          "x_decision": null,
+          "z": [
+            "60",
+            "60",
+            "70",
+            "60",
+            "60"
+          ],
+          "z_decision": "60"
+        },
+        {
+          "arm": "anchor",
+          "batch": 1,
+          "gold": "100",
+          "minimal_sets_one_based": [
+            [
+              1
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0689",
+          "x": [
+            null,
+            "30",
+            "80",
+            "100",
+            "100"
+          ],
+          "x_decision": null,
+          "z": [
+            "100",
+            "30",
+            "100",
+            "100",
+            "100"
+          ],
+          "z_decision": "100"
+        },
+        {
+          "arm": "cyclic",
+          "batch": 5,
+          "gold": "100",
+          "minimal_sets_one_based": [
+            [
+              4
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0689",
+          "x": [
+            "100",
+            "180",
+            "0",
+            "90",
+            "100"
+          ],
+          "x_decision": null,
+          "z": [
+            "100",
+            "180",
+            "0",
+            "100",
+            "100"
+          ],
+          "z_decision": "100"
+        },
+        {
+          "arm": "anchor",
+          "batch": 1,
+          "gold": "1375",
+          "minimal_sets_one_based": [
+            [
+              1
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0269",
+          "x": [
+            "1375",
+            "1375",
+            "1450",
+            "1375",
+            "1325"
+          ],
+          "x_decision": "1375",
+          "z": [
+            "1450",
+            "1375",
+            "1450",
+            "1375",
+            "1325"
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "cyclic",
+          "batch": 6,
+          "gold": "1375",
+          "minimal_sets_one_based": [
+            [
+              1
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0269",
+          "x": [
+            "1375",
+            "1425",
+            "1375",
+            "1375",
+            "1425"
+          ],
+          "x_decision": "1375",
+          "z": [
+            "1450",
+            "1425",
+            "1375",
+            "1375",
+            "1425"
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "cyclic",
+          "batch": 6,
+          "gold": "40",
+          "minimal_sets_one_based": [
+            [
+              2,
+              4
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0863",
+          "x": [
+            "40",
+            "4000",
+            "4000",
+            "4000",
+            "40"
+          ],
+          "x_decision": "4000",
+          "z": [
+            "40",
+            "200",
+            "4000",
+            "200",
+            "40"
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "anchor",
+          "batch": 0,
+          "gold": "3",
+          "minimal_sets_one_based": [
+            [
+              5
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-1226",
+          "x": [
+            "3",
+            "3",
+            "6",
+            "7",
+            "3"
+          ],
+          "x_decision": "3",
+          "z": [
+            "3",
+            "3",
+            "6",
+            "5",
+            "8"
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "cyclic",
+          "batch": 9,
+          "gold": "13",
+          "minimal_sets_one_based": [
+            [
+              2
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-1156",
+          "x": [
+            "6.8",
+            "15",
+            "15",
+            "15",
+            "132"
+          ],
+          "x_decision": "15",
+          "z": [
+            "6.8",
+            "11",
+            "15",
+            "15",
+            "132"
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "anchor",
+          "batch": 4,
+          "gold": "280",
+          "minimal_sets_one_based": [
+            [
+              5
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0941",
+          "x": [
+            "280",
+            "200",
+            "280",
+            "281",
+            "280"
+          ],
+          "x_decision": "280",
+          "z": [
+            "280",
+            "200",
+            "280",
+            "281",
+            "285"
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "cyclic",
+          "batch": 5,
+          "gold": "280",
+          "minimal_sets_one_based": [
+            [
+              4
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0941",
+          "x": [
+            "280",
+            "200",
+            "280",
+            "336",
+            "392"
+          ],
+          "x_decision": null,
+          "z": [
+            "280",
+            "200",
+            "280",
+            "280",
+            "392"
+          ],
+          "z_decision": "280"
+        },
+        {
+          "arm": "cyclic",
+          "batch": 9,
+          "gold": "2100",
+          "minimal_sets_one_based": [
+            [
+              1,
+              3,
+              5
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-0652",
+          "x": [
+            "1200",
+            "2100",
+            "2100",
+            "2600",
+            "2100"
+          ],
+          "x_decision": "2100",
+          "z": [
+            null,
+            "2100",
+            null,
+            "2600",
+            "4600"
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "anchor",
+          "batch": 1,
+          "gold": "594",
+          "minimal_sets_one_based": [
+            [
+              1
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-1312",
+          "x": [
+            "594",
+            "594",
+            "606",
+            "594",
+            "594"
+          ],
+          "x_decision": "594",
+          "z": [
+            null,
+            "594",
+            "606",
+            "594",
+            "594"
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "cyclic",
+          "batch": 6,
+          "gold": "594",
+          "minimal_sets_one_based": [
+            [
+              1
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-1312",
+          "x": [
+            "594",
+            "606",
+            "594",
+            "594",
+            "594"
+          ],
+          "x_decision": "594",
+          "z": [
+            null,
+            "606",
+            "594",
+            "594",
+            "594"
+          ],
+          "z_decision": null
+        },
+        {
+          "arm": "anchor",
+          "batch": 0,
+          "gold": "31",
+          "minimal_sets_one_based": [
+            [
+              1
+            ]
+          ],
+          "minimum_pins": 1,
+          "question": "GSM8K-test-1061",
+          "x": [
+            null,
+            "31",
+            "31",
+            "31",
+            "19"
+          ],
+          "x_decision": null,
+          "z": [
+            "37",
+            "31",
+            "31",
+            "31",
+            "19"
+          ],
+          "z_decision": "31"
+        }
+      ]
+    },
+    "counts": {
+      "any_singleton": 29,
+      "any_witness": 35,
+      "changed": 33,
+      "changed_hidden_by_correctness": 11,
+      "changed_no_singleton": 5,
+      "changed_singleton": 28,
+      "changed_visible_by_correctness": 22,
+      "equal_endpoints_with_witness": 2,
+      "new_wrong": 6,
+      "new_wrong_hidden_by_correctness": 6,
+      "new_wrong_no_singleton": 1,
+      "new_wrong_singleton": 5,
+      "new_wrong_visible_by_correctness": 0,
+      "total_pins": 37,
+      "total_witnesses": 37
+    },
+    "histograms": {
+      "family_size_all": {
+        "0": 465,
+        "1": 33,
+        "2": 2
+      },
+      "family_size_changed": {
+        "1": 31,
+        "2": 2
+      },
+      "family_size_new_wrong": {
+        "1": 6
+      },
+      "minimum_rollback_size_changed": {
+        "1": 28,
+        "2": 3,
+        "3": 2
+      },
+      "minimum_rollback_size_new_wrong": {
+        "1": 5,
+        "2": 1
+      },
+      "witness_sizes_all": {
+        "1": 31,
+        "2": 4,
+        "3": 2
+      }
+    },
+    "pairs": 500
+  }
+}

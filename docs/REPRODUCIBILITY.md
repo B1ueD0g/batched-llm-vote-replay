@@ -1,5 +1,7 @@
 # Evidence guide
 
+Use these commands from the root of the main branch. For the two separate release archives see the [archive instructions](../README.md#from-the-two-release-archives).
+
 The unit of analysis for uncertainty is a question. Each of 50 questions contributes five anchors and five cyclic donor batches to the cross-configuration comparison. Within a configuration, each schedule receives five follow-up calls per question. Each complete call returns five candidates. Keep parse failures and abstentions when recounting.
 
 ## Map from results to files
@@ -12,7 +14,10 @@ The unit of analysis for uncertainty is a question. Each of 50 questions contrib
 | RQ3. Input mixtures, assertions and test selection | [APC, off and reset plans](../data/voter/prospective) | [Algorithm checks](../scripts/check_algorithms.py) and [voter evaluation](../scripts/voter/voter_eval.py) |
 | Historical voter repair | [Before and after sources](../data/voter/inspect-ai) | [Paired comparison](../data/voter/inspect-ai/prospective.py) |
 | Question-level intervals | [Uncertainty output](../data/metal/results/paired_uncertainty.json) | [20,000 resamples](../scripts/paired_uncertainty.py) |
-| Figures 1, 2, 3, 4 and E.1 | [Cache namespace follow-up](../data/metal/results/followup), main summary, schedule and voter results | [Vector figures](../scripts/make_figures.py) |
+| Four schedules and controls on ten additional questions | [Held-out plan and traces](../supplement/heldout/README.md) | [Independent replay checks](../supplement/heldout/verify.py) |
+| Decision assertions and minimal reversals | [Paired labels](../data/metal/results/pairs.jsonl) and [synthetic inputs](../supplement/certificates/README.md) | [Certificates](../supplement/certificates/check.py) and [reversals](../supplement/certificates/reversals.py) |
+| EvalScope, NeMo Skills and DSPy | [Source snapshots](../supplement/extra-voters/sources.json) | [Historical checks](../supplement/extra-voters/check.py) |
+| Figures 1–5 and E.1 | [Plot inputs and units](../supplement/figures/README.md) | [Vector figures](../supplement/figures/make_figures.py) |
 
 ## Record interpretation
 
@@ -24,12 +29,13 @@ The unit of analysis for uncertainty is a question. Each of 50 questions contrib
 
 ## Reconstructing the inputs
 
-Run `python3 -B verify.py --rebuild --voters` at the repository root. To keep the intermediate files instead of removing them at exit, run `python3 -B scripts/rebuild_primary.py --output build` with a new directory.
+Run `python3 -B verify.py --rebuild --voters --extension` at the repository root. To keep the intermediate files instead of removing them at exit, run `python3 -B scripts/rebuild_primary.py --output build` with a new directory.
 
 1. Rejoin the two interrupted off-profile shards at complete question boundaries. For each shard, 21 complete blocks precede four resumed blocks. Decompress the other two shards unchanged. Verify all four digests against [verified-capture.sha256](../data/metal/results/verified-capture.sha256). Its capture paths describe the reconstructed streams, which are temporary by default.
 2. [Rebuild the primary analysis](../scripts/analyze_apc50.py) and compare both the summary and all paired records byte for byte. The main panel contains 2,000 accepted calls, 10,000 candidate records and 495,696 sample keys. The two targeted follow-ups are separate supporting records.
 3. [Read the assembled records independently](../scripts/verify_metal_independently.py) and compare the result to the recorded second-reader output. Recalculate intervals using the reconstructed pairs. Both comparisons require byte equality.
 4. Match the three voter cohorts to the main label pairs. Regenerate the selection plans, verify their hashes and evaluate 17 fixed variants. The original lock includes a digest of `capture_pairs.py`, which is retained unchanged for verification. It refers to earlier local acquisition paths and is never run here. The small `run_apc50.py` module supplies only three file utilities. The optional Inspect AI check uses the pinned source snapshots and Pydantic.
-5. To exercise the historical fix and regenerate the figures as well, add `--inspect --figures rebuilt-figures` after installing the optional dependencies. The five PDF basenames are `motivation`, `overview`, `method`, `equal_budget` and `offline_coverage`.
+5. The [supplement verifier](../supplement/verify_extension.py) checks the bindings to the primary data, acquisition plans, probability example, held-out traces, assertion tests and three additional upstream changes. The ten-question study contains 400 complete calls, 2,000 candidates and 84,029 sampler keys. It uses a separate set of questions and denominators.
+6. To exercise the Inspect AI fix and regenerate the figures, add `--inspect --figures rebuilt-figures` after installing the optional dependencies. The six PDF basenames are `motivation`, `overview`, `method`, `equal_budget`, `reversal` and `offline_coverage`.
 
 The top-level [manifest](../SHA256SUMS) covers each distributed file except itself. Frozen acquisition and upstream manifests record the original execution context and can contain provenance hashes of files outside this package. The release checks the captured results without repeating the model calls.

@@ -1,0 +1,6501 @@
+{
+  "assembled": {
+    "cyclic": {
+      "batches_with_label_changes": 0,
+      "batches_with_terminal_changes": 0,
+      "decision_changes": 0,
+      "label_changes": 0,
+      "questions": 10,
+      "questions_decision": [],
+      "questions_label": [],
+      "questions_terminal": [],
+      "questions_wrong_introduced": [],
+      "questions_wrong_removed": [],
+      "references": 50,
+      "slots": 250,
+      "state_transitions": {
+        "correct_release->correct_release": 5,
+        "format_abstention->format_abstention": 11,
+        "no_majority->no_majority": 27,
+        "wrong_release->wrong_release": 7
+      },
+      "terminal_changes": 0,
+      "wrong_introduced": 0,
+      "wrong_removed": 0
+    },
+    "margin": {
+      "batches_with_label_changes": 0,
+      "batches_with_terminal_changes": 0,
+      "decision_changes": 0,
+      "label_changes": 0,
+      "questions": 10,
+      "questions_decision": [],
+      "questions_label": [],
+      "questions_terminal": [],
+      "questions_wrong_introduced": [],
+      "questions_wrong_removed": [],
+      "references": 10,
+      "slots": 50,
+      "state_transitions": {
+        "format_abstention->format_abstention": 4,
+        "no_majority->no_majority": 6
+      },
+      "terminal_changes": 0,
+      "wrong_introduced": 0,
+      "wrong_removed": 0
+    },
+    "parse": {
+      "batches_with_label_changes": 0,
+      "batches_with_terminal_changes": 0,
+      "decision_changes": 0,
+      "label_changes": 0,
+      "questions": 10,
+      "questions_decision": [],
+      "questions_label": [],
+      "questions_terminal": [],
+      "questions_wrong_introduced": [],
+      "questions_wrong_removed": [],
+      "references": 10,
+      "slots": 50,
+      "state_transitions": {
+        "correct_release->correct_release": 1,
+        "format_abstention->format_abstention": 5,
+        "no_majority->no_majority": 3,
+        "wrong_release->wrong_release": 1
+      },
+      "terminal_changes": 0,
+      "wrong_introduced": 0,
+      "wrong_removed": 0
+    },
+    "shift": {
+      "batches_with_label_changes": 1,
+      "batches_with_terminal_changes": 1,
+      "decision_changes": 1,
+      "label_changes": 1,
+      "questions": 10,
+      "questions_decision": [
+        "GSM8K-test-0844"
+      ],
+      "questions_label": [
+        "GSM8K-test-0844"
+      ],
+      "questions_terminal": [
+        "GSM8K-test-0844"
+      ],
+      "questions_wrong_introduced": [],
+      "questions_wrong_removed": [],
+      "references": 50,
+      "slots": 250,
+      "state_transitions": {
+        "correct_release->correct_release": 4,
+        "correct_release->format_abstention": 1,
+        "format_abstention->format_abstention": 11,
+        "no_majority->no_majority": 27,
+        "wrong_release->wrong_release": 7
+      },
+      "terminal_changes": 1,
+      "wrong_introduced": 0,
+      "wrong_removed": 0
+    }
+  },
+  "main_sha256": "61ce526eace3adbb88a59ec128952fc2f73d84511a68530a212f239c25f229da",
+  "margin_to_parse_identical_seed_batches": {
+    "batches_with_label_changes": 0,
+    "batches_with_terminal_changes": 0,
+    "decision_changes": 0,
+    "label_changes": 0,
+    "questions": 2,
+    "questions_decision": [],
+    "questions_label": [],
+    "questions_terminal": [],
+    "questions_wrong_introduced": [],
+    "questions_wrong_removed": [],
+    "references": 10,
+    "slots": 50,
+    "state_transitions": {
+      "format_abstention->format_abstention": 3,
+      "no_majority->no_majority": 7
+    },
+    "terminal_changes": 0,
+    "wrong_introduced": 0,
+    "wrong_removed": 0
+  },
+  "nonidentical_pairs": [
+    {
+      "after": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "arm": "anchor",
+      "batch": 3,
+      "before": {
+        "answer": "19",
+        "state": "correct_release"
+      },
+      "cohort": "shift",
+      "decision_changed": true,
+      "diagnostic_state_changed": true,
+      "gold": "19",
+      "label_changes": 1,
+      "question": "GSM8K-test-0844",
+      "repeat_terminal_stability": true,
+      "reverse_terminal_stability": true,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            120,
+            119
+          ],
+          "first_unequal_shared_position": 118,
+          "parsed_labels": [
+            "40",
+            null
+          ],
+          "slot": 4,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            15,
+            151645
+          ],
+          "verified_shared_native_key": [
+            2189563102,
+            3772404349
+          ]
+        }
+      ],
+      "x": [
+        "19",
+        "19",
+        "19",
+        "16",
+        "40"
+      ],
+      "z": [
+        "19",
+        "19",
+        "19",
+        "16",
+        null
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 1,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_trial",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "1248",
+      "label_changes": 2,
+      "question": "GSM8K-test-1166",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 2,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            72,
+            66
+          ],
+          "first_unequal_shared_position": 35,
+          "parsed_labels": [
+            "6528",
+            "5988"
+          ],
+          "slot": 0,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            28,
+            310
+          ],
+          "verified_shared_native_key": [
+            1313042676,
+            3268170825
+          ]
+        },
+        {
+          "committed_lengths": [
+            32,
+            32
+          ],
+          "first_unequal_shared_position": 17,
+          "parsed_labels": [
+            "480",
+            "72"
+          ],
+          "slot": 2,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            284,
+            353
+          ],
+          "verified_shared_native_key": [
+            1555488050,
+            2981375968
+          ]
+        }
+      ],
+      "x": [
+        "6528",
+        "480",
+        "480",
+        "408",
+        "384"
+      ],
+      "z": [
+        "5988",
+        "480",
+        "72",
+        "408",
+        "384"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "arm": "anchor",
+      "batch": 2,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_trial",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "1248",
+      "label_changes": 1,
+      "question": "GSM8K-test-1166",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            47,
+            69
+          ],
+          "first_unequal_shared_position": 14,
+          "parsed_labels": [
+            "237.6",
+            "86.4"
+          ],
+          "slot": 3,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            13362,
+            28
+          ],
+          "verified_shared_native_key": [
+            1991404466,
+            3378588907
+          ]
+        }
+      ],
+      "x": [
+        "312",
+        "2112",
+        null,
+        "237.6",
+        "136.8"
+      ],
+      "z": [
+        "312",
+        "2112",
+        null,
+        "86.4",
+        "136.8"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 3,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_trial",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "1248",
+      "label_changes": 3,
+      "question": "GSM8K-test-1166",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 4,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            38,
+            39
+          ],
+          "first_unequal_shared_position": 37,
+          "parsed_labels": [
+            "99.2",
+            "99.2"
+          ],
+          "slot": 0,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            151645,
+            15
+          ],
+          "verified_shared_native_key": [
+            4005642159,
+            2655913683
+          ]
+        },
+        {
+          "committed_lengths": [
+            48,
+            48
+          ],
+          "first_unequal_shared_position": 45,
+          "parsed_labels": [
+            "233.28",
+            "233.44"
+          ],
+          "slot": 1,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            17,
+            19
+          ],
+          "verified_shared_native_key": [
+            663028894,
+            932258006
+          ]
+        },
+        {
+          "committed_lengths": [
+            51,
+            52
+          ],
+          "first_unequal_shared_position": 49,
+          "parsed_labels": [
+            "216",
+            "216.48"
+          ],
+          "slot": 3,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            15,
+            19
+          ],
+          "verified_shared_native_key": [
+            4080285951,
+            3040634223
+          ]
+        },
+        {
+          "committed_lengths": [
+            38,
+            40
+          ],
+          "first_unequal_shared_position": 25,
+          "parsed_labels": [
+            "216",
+            "3480"
+          ],
+          "slot": 4,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            20,
+            18
+          ],
+          "verified_shared_native_key": [
+            337797862,
+            2683108470
+          ]
+        }
+      ],
+      "x": [
+        "99.2",
+        "233.28",
+        "360",
+        "216",
+        "216"
+      ],
+      "z": [
+        "99.2",
+        "233.44",
+        "360",
+        "216.48",
+        "3480"
+      ]
+    },
+    {
+      "after": {
+        "answer": "21",
+        "state": "wrong_release"
+      },
+      "arm": "anchor",
+      "batch": 0,
+      "before": {
+        "answer": "21",
+        "state": "wrong_release"
+      },
+      "cohort": "off_to_trial",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "147",
+      "label_changes": 1,
+      "question": "GSM8K-test-1267",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            35,
+            20
+          ],
+          "first_unequal_shared_position": 12,
+          "parsed_labels": [
+            "147",
+            "19"
+          ],
+          "slot": 3,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            20,
+            24
+          ],
+          "verified_shared_native_key": [
+            3317017988,
+            2031401365
+          ]
+        }
+      ],
+      "x": [
+        "147",
+        "21",
+        "21",
+        "147",
+        "21"
+      ],
+      "z": [
+        "147",
+        "21",
+        "21",
+        "19",
+        "21"
+      ]
+    },
+    {
+      "after": {
+        "answer": "21",
+        "state": "wrong_release"
+      },
+      "arm": "anchor",
+      "batch": 4,
+      "before": {
+        "answer": "21",
+        "state": "wrong_release"
+      },
+      "cohort": "off_to_trial",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "147",
+      "label_changes": 1,
+      "question": "GSM8K-test-1267",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            35,
+            22
+          ],
+          "first_unequal_shared_position": 6,
+          "parsed_labels": [
+            "147",
+            "21"
+          ],
+          "slot": 1,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            10,
+            488
+          ],
+          "verified_shared_native_key": [
+            1312808522,
+            1360913079
+          ]
+        }
+      ],
+      "x": [
+        "21",
+        "147",
+        "21",
+        "21",
+        "21"
+      ],
+      "z": [
+        "21",
+        "21",
+        "21",
+        "21",
+        "21"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 2,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_trial",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "13",
+      "label_changes": 1,
+      "question": "GSM8K-test-1300",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            31,
+            46
+          ],
+          "first_unequal_shared_position": 17,
+          "parsed_labels": [
+            "12.5",
+            "13.5"
+          ],
+          "slot": 3,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            17,
+            22
+          ],
+          "verified_shared_native_key": [
+            1485925567,
+            1881150836
+          ]
+        }
+      ],
+      "x": [
+        "13.5",
+        "5.5",
+        "8.5",
+        "12.5",
+        "13"
+      ],
+      "z": [
+        "13.5",
+        "5.5",
+        "8.5",
+        "13.5",
+        "13"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "arm": "anchor",
+      "batch": 4,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_trial",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "13",
+      "label_changes": 1,
+      "question": "GSM8K-test-1300",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            37,
+            34
+          ],
+          "first_unequal_shared_position": 24,
+          "parsed_labels": [
+            "13.5",
+            "16"
+          ],
+          "slot": 2,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            21,
+            16
+          ],
+          "verified_shared_native_key": [
+            795272178,
+            578107468
+          ]
+        }
+      ],
+      "x": [
+        null,
+        "5.5",
+        "13.5",
+        "13.5",
+        "20"
+      ],
+      "z": [
+        null,
+        "5.5",
+        "16",
+        "13.5",
+        "20"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 0,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_trial",
+      "decision_changed": false,
+      "diagnostic_state_changed": true,
+      "gold": "19",
+      "label_changes": 1,
+      "question": "GSM8K-test-0844",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            47,
+            60
+          ],
+          "first_unequal_shared_position": 10,
+          "parsed_labels": [
+            null,
+            "40"
+          ],
+          "slot": 4,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            220,
+            369
+          ],
+          "verified_shared_native_key": [
+            1979604625,
+            2641231810
+          ]
+        }
+      ],
+      "x": [
+        "19",
+        "31",
+        "52",
+        "31",
+        null
+      ],
+      "z": [
+        "19",
+        "31",
+        "52",
+        "31",
+        "40"
+      ]
+    },
+    {
+      "after": {
+        "answer": "19",
+        "state": "correct_release"
+      },
+      "arm": "anchor",
+      "batch": 1,
+      "before": {
+        "answer": "19",
+        "state": "correct_release"
+      },
+      "cohort": "off_to_trial",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "19",
+      "label_changes": 0,
+      "question": "GSM8K-test-0844",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 2,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            80,
+            81
+          ],
+          "first_unequal_shared_position": 72,
+          "parsed_labels": [
+            "22",
+            "22"
+          ],
+          "slot": 0,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            2115,
+            11192
+          ],
+          "verified_shared_native_key": [
+            2125237190,
+            1005634855
+          ]
+        },
+        {
+          "committed_lengths": [
+            24,
+            49
+          ],
+          "first_unequal_shared_position": 3,
+          "parsed_labels": [
+            "19",
+            "19"
+          ],
+          "slot": 2,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            19,
+            17
+          ],
+          "verified_shared_native_key": [
+            668185994,
+            3559631209
+          ]
+        }
+      ],
+      "x": [
+        "22",
+        "19",
+        "19",
+        "19",
+        "26"
+      ],
+      "z": [
+        "22",
+        "19",
+        "19",
+        "19",
+        "26"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "arm": "anchor",
+      "batch": 4,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_trial",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "19",
+      "label_changes": 1,
+      "question": "GSM8K-test-0844",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            71,
+            24
+          ],
+          "first_unequal_shared_position": 7,
+          "parsed_labels": [
+            "9",
+            "22"
+          ],
+          "slot": 1,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            28,
+            481
+          ],
+          "verified_shared_native_key": [
+            290286234,
+            847868581
+          ]
+        }
+      ],
+      "x": [
+        "61",
+        "9",
+        "19",
+        null,
+        "17"
+      ],
+      "z": [
+        "61",
+        "22",
+        "19",
+        null,
+        "17"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 1,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_trial",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "43200",
+      "label_changes": 1,
+      "question": "GSM8K-test-1027",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            36,
+            31
+          ],
+          "first_unequal_shared_position": 5,
+          "parsed_labels": [
+            "36000",
+            "7200"
+          ],
+          "slot": 3,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            59,
+            9
+          ],
+          "verified_shared_native_key": [
+            3913581074,
+            2902239751
+          ]
+        }
+      ],
+      "x": [
+        "720",
+        "216000",
+        "21600",
+        "36000",
+        "43200"
+      ],
+      "z": [
+        "720",
+        "216000",
+        "21600",
+        "7200",
+        "43200"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "arm": "anchor",
+      "batch": 4,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_trial",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "43200",
+      "label_changes": 0,
+      "question": "GSM8K-test-1027",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            68,
+            56
+          ],
+          "first_unequal_shared_position": 15,
+          "parsed_labels": [
+            "21600",
+            "21600"
+          ],
+          "slot": 0,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            16302,
+            11
+          ],
+          "verified_shared_native_key": [
+            2096071977,
+            1272830224
+          ]
+        }
+      ],
+      "x": [
+        "21600",
+        "43200",
+        null,
+        null,
+        "3600"
+      ],
+      "z": [
+        "21600",
+        "43200",
+        null,
+        null,
+        "3600"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 1,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_trial",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "15",
+      "label_changes": 1,
+      "question": "GSM8K-test-0869",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            73,
+            59
+          ],
+          "first_unequal_shared_position": 22,
+          "parsed_labels": [
+            "15",
+            "12.75"
+          ],
+          "slot": 4,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            198,
+            4362
+          ],
+          "verified_shared_native_key": [
+            735745138,
+            742937786
+          ]
+        }
+      ],
+      "x": [
+        "5",
+        "12",
+        "15",
+        "36",
+        "15"
+      ],
+      "z": [
+        "5",
+        "12",
+        "15",
+        "36",
+        "12.75"
+      ]
+    },
+    {
+      "after": {
+        "answer": "15",
+        "state": "correct_release"
+      },
+      "arm": "anchor",
+      "batch": 2,
+      "before": {
+        "answer": "15",
+        "state": "correct_release"
+      },
+      "cohort": "off_to_trial",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "15",
+      "label_changes": 0,
+      "question": "GSM8K-test-0869",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            70,
+            70
+          ],
+          "first_unequal_shared_position": 23,
+          "parsed_labels": [
+            "15",
+            "15"
+          ],
+          "slot": 0,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            13,
+            198
+          ],
+          "verified_shared_native_key": [
+            3040134290,
+            2164655812
+          ]
+        }
+      ],
+      "x": [
+        "15",
+        "12",
+        "1.25",
+        "15",
+        "15"
+      ],
+      "z": [
+        "15",
+        "12",
+        "1.25",
+        "15",
+        "15"
+      ]
+    },
+    {
+      "after": {
+        "answer": "15",
+        "state": "correct_release"
+      },
+      "arm": "anchor",
+      "batch": 3,
+      "before": {
+        "answer": "15",
+        "state": "correct_release"
+      },
+      "cohort": "off_to_trial",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "15",
+      "label_changes": 2,
+      "question": "GSM8K-test-0869",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 2,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            55,
+            127
+          ],
+          "first_unequal_shared_position": 3,
+          "parsed_labels": [
+            "12.5",
+            "30"
+          ],
+          "slot": 0,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            19,
+            16
+          ],
+          "verified_shared_native_key": [
+            13036972,
+            501086823
+          ]
+        },
+        {
+          "committed_lengths": [
+            69,
+            52
+          ],
+          "first_unequal_shared_position": 6,
+          "parsed_labels": [
+            "15",
+            "12"
+          ],
+          "slot": 1,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            856,
+            353
+          ],
+          "verified_shared_native_key": [
+            2523992296,
+            224007401
+          ]
+        }
+      ],
+      "x": [
+        "12.5",
+        "15",
+        "15",
+        "15",
+        "15"
+      ],
+      "z": [
+        "30",
+        "12",
+        "15",
+        "15",
+        "15"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "arm": "anchor",
+      "batch": 2,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_trial",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "2",
+      "label_changes": 0,
+      "question": "GSM8K-test-0345",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            27,
+            58
+          ],
+          "first_unequal_shared_position": 8,
+          "parsed_labels": [
+            "2",
+            "2"
+          ],
+          "slot": 2,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            11,
+            284
+          ],
+          "verified_shared_native_key": [
+            2117585418,
+            2364105943
+          ]
+        }
+      ],
+      "x": [
+        "0.5",
+        null,
+        "2",
+        "1",
+        "12"
+      ],
+      "z": [
+        "0.5",
+        null,
+        "2",
+        "1",
+        "12"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 3,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_trial",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "2",
+      "label_changes": 0,
+      "question": "GSM8K-test-0345",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            40,
+            41
+          ],
+          "first_unequal_shared_position": 23,
+          "parsed_labels": [
+            "2",
+            "2"
+          ],
+          "slot": 4,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            198,
+            271
+          ],
+          "verified_shared_native_key": [
+            1498679242,
+            391575514
+          ]
+        }
+      ],
+      "x": [
+        "-2",
+        "2",
+        "3",
+        "12",
+        "2"
+      ],
+      "z": [
+        "-2",
+        "2",
+        "3",
+        "12",
+        "2"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "arm": "anchor",
+      "batch": 0,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_trial",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "5",
+      "label_changes": 0,
+      "question": "GSM8K-test-0718",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            28,
+            28
+          ],
+          "first_unequal_shared_position": 20,
+          "parsed_labels": [
+            "6",
+            "6"
+          ],
+          "slot": 4,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            198,
+            271
+          ],
+          "verified_shared_native_key": [
+            912032619,
+            2590202200
+          ]
+        }
+      ],
+      "x": [
+        "6",
+        "6.3",
+        null,
+        "6",
+        "6"
+      ],
+      "z": [
+        "6",
+        "6.3",
+        null,
+        "6",
+        "6"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 2,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_trial",
+      "decision_changed": false,
+      "diagnostic_state_changed": true,
+      "gold": "5",
+      "label_changes": 1,
+      "question": "GSM8K-test-0718",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 2,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            65,
+            28
+          ],
+          "first_unequal_shared_position": 19,
+          "parsed_labels": [
+            null,
+            "1.6"
+          ],
+          "slot": 0,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            15,
+            21
+          ],
+          "verified_shared_native_key": [
+            1659754404,
+            1591717134
+          ]
+        },
+        {
+          "committed_lengths": [
+            29,
+            28
+          ],
+          "first_unequal_shared_position": 27,
+          "parsed_labels": [
+            "6.3",
+            "6.3"
+          ],
+          "slot": 3,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            15,
+            151645
+          ],
+          "verified_shared_native_key": [
+            2222276076,
+            1398563578
+          ]
+        }
+      ],
+      "x": [
+        null,
+        "2",
+        "6",
+        "6.3",
+        "6"
+      ],
+      "z": [
+        "1.6",
+        "2",
+        "6",
+        "6.3",
+        "6"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 3,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_trial",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "5",
+      "label_changes": 1,
+      "question": "GSM8K-test-0718",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            32,
+            32
+          ],
+          "first_unequal_shared_position": 28,
+          "parsed_labels": [
+            "2",
+            "6"
+          ],
+          "slot": 0,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            17,
+            21
+          ],
+          "verified_shared_native_key": [
+            3361035586,
+            1104143387
+          ]
+        }
+      ],
+      "x": [
+        "2",
+        "7",
+        "6",
+        "2",
+        "5"
+      ],
+      "z": [
+        "6",
+        "7",
+        "6",
+        "2",
+        "5"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 1,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_trial",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "6",
+      "label_changes": 1,
+      "question": "GSM8K-test-0544",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            43,
+            73
+          ],
+          "first_unequal_shared_position": 6,
+          "parsed_labels": [
+            "10",
+            "2.5"
+          ],
+          "slot": 4,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            10,
+            9
+          ],
+          "verified_shared_native_key": [
+            677303233,
+            865862724
+          ]
+        }
+      ],
+      "x": [
+        "5",
+        "21",
+        "26",
+        "11",
+        "10"
+      ],
+      "z": [
+        "5",
+        "21",
+        "26",
+        "11",
+        "2.5"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 2,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_trial",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "6",
+      "label_changes": 1,
+      "question": "GSM8K-test-0544",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            31,
+            30
+          ],
+          "first_unequal_shared_position": 20,
+          "parsed_labels": [
+            "2.5",
+            "26"
+          ],
+          "slot": 1,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            13,
+            21
+          ],
+          "verified_shared_native_key": [
+            982924914,
+            3132525683
+          ]
+        }
+      ],
+      "x": [
+        "26",
+        "2.5",
+        "21",
+        "21",
+        "2"
+      ],
+      "z": [
+        "26",
+        "26",
+        "21",
+        "21",
+        "2"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 3,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_trial",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "6",
+      "label_changes": 1,
+      "question": "GSM8K-test-0544",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            33,
+            18
+          ],
+          "first_unequal_shared_position": 3,
+          "parsed_labels": [
+            "21",
+            "0.3"
+          ],
+          "slot": 1,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            17,
+            21
+          ],
+          "verified_shared_native_key": [
+            1533341916,
+            920090520
+          ]
+        }
+      ],
+      "x": [
+        "1",
+        "21",
+        "21",
+        "26",
+        "26"
+      ],
+      "z": [
+        "1",
+        "0.3",
+        "21",
+        "26",
+        "26"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 0,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_trial",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "50",
+      "label_changes": 1,
+      "question": "GSM8K-test-1160",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            50,
+            47
+          ],
+          "first_unequal_shared_position": 2,
+          "parsed_labels": [
+            "41.67",
+            "33.33"
+          ],
+          "slot": 4,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            220,
+            320
+          ],
+          "verified_shared_native_key": [
+            1828069395,
+            343777450
+          ]
+        }
+      ],
+      "x": [
+        "33.33",
+        "83.33",
+        "0.375",
+        "25",
+        "41.67"
+      ],
+      "z": [
+        "33.33",
+        "83.33",
+        "0.375",
+        "25",
+        "33.33"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "arm": "anchor",
+      "batch": 1,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_trial",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "50",
+      "label_changes": 1,
+      "question": "GSM8K-test-1160",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 3,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            33,
+            33
+          ],
+          "first_unequal_shared_position": 12,
+          "parsed_labels": [
+            "28",
+            "28"
+          ],
+          "slot": 1,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            320,
+            29465
+          ],
+          "verified_shared_native_key": [
+            1855484048,
+            1416875398
+          ]
+        },
+        {
+          "committed_lengths": [
+            144,
+            143
+          ],
+          "first_unequal_shared_position": 124,
+          "parsed_labels": [
+            "33.33",
+            "37.5"
+          ],
+          "slot": 3,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            1883,
+            1295
+          ],
+          "verified_shared_native_key": [
+            1890347578,
+            912008802
+          ]
+        },
+        {
+          "committed_lengths": [
+            117,
+            87
+          ],
+          "first_unequal_shared_position": 8,
+          "parsed_labels": [
+            null,
+            null
+          ],
+          "slot": 4,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            18,
+            23
+          ],
+          "verified_shared_native_key": [
+            4210013154,
+            3279172439
+          ]
+        }
+      ],
+      "x": [
+        null,
+        "28",
+        "16.25",
+        "33.33",
+        null
+      ],
+      "z": [
+        null,
+        "28",
+        "16.25",
+        "37.5",
+        null
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 2,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_trial",
+      "decision_changed": false,
+      "diagnostic_state_changed": true,
+      "gold": "50",
+      "label_changes": 1,
+      "question": "GSM8K-test-1160",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            96,
+            112
+          ],
+          "first_unequal_shared_position": 42,
+          "parsed_labels": [
+            null,
+            "6.3"
+          ],
+          "slot": 2,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            12233,
+            624
+          ],
+          "verified_shared_native_key": [
+            3163504365,
+            2642535017
+          ]
+        }
+      ],
+      "x": [
+        "25",
+        "23.5",
+        null,
+        "37.5",
+        "0.333333333333"
+      ],
+      "z": [
+        "25",
+        "23.5",
+        "6.3",
+        "37.5",
+        "0.333333333333"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "arm": "anchor",
+      "batch": 3,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_trial",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "50",
+      "label_changes": 1,
+      "question": "GSM8K-test-1160",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            44,
+            60
+          ],
+          "first_unequal_shared_position": 3,
+          "parsed_labels": [
+            "58.33",
+            null
+          ],
+          "slot": 3,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            15,
+            16
+          ],
+          "verified_shared_native_key": [
+            3008995596,
+            900699367
+          ]
+        }
+      ],
+      "x": [
+        "25",
+        null,
+        "45.45",
+        "58.33",
+        "50"
+      ],
+      "z": [
+        "25",
+        null,
+        "45.45",
+        null,
+        "50"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 4,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_trial",
+      "decision_changed": false,
+      "diagnostic_state_changed": true,
+      "gold": "50",
+      "label_changes": 1,
+      "question": "GSM8K-test-1160",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 2,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            39,
+            39
+          ],
+          "first_unequal_shared_position": 31,
+          "parsed_labels": [
+            "0.4",
+            "0.4"
+          ],
+          "slot": 1,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            198,
+            271
+          ],
+          "verified_shared_native_key": [
+            1608686747,
+            1456171407
+          ]
+        },
+        {
+          "committed_lengths": [
+            43,
+            30
+          ],
+          "first_unequal_shared_position": 11,
+          "parsed_labels": [
+            null,
+            "32.5"
+          ],
+          "slot": 3,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            20,
+            17
+          ],
+          "verified_shared_native_key": [
+            1867239712,
+            2141566608
+          ]
+        }
+      ],
+      "x": [
+        "16.25",
+        "0.4",
+        "22.222222222222224",
+        null,
+        "50"
+      ],
+      "z": [
+        "16.25",
+        "0.4",
+        "22.222222222222224",
+        "32.5",
+        "50"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 1,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_restart",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "1248",
+      "label_changes": 2,
+      "question": "GSM8K-test-1166",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 2,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            72,
+            66
+          ],
+          "first_unequal_shared_position": 35,
+          "parsed_labels": [
+            "6528",
+            "5988"
+          ],
+          "slot": 0,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            28,
+            310
+          ],
+          "verified_shared_native_key": [
+            1313042676,
+            3268170825
+          ]
+        },
+        {
+          "committed_lengths": [
+            32,
+            32
+          ],
+          "first_unequal_shared_position": 17,
+          "parsed_labels": [
+            "480",
+            "72"
+          ],
+          "slot": 2,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            284,
+            353
+          ],
+          "verified_shared_native_key": [
+            1555488050,
+            2981375968
+          ]
+        }
+      ],
+      "x": [
+        "6528",
+        "480",
+        "480",
+        "408",
+        "384"
+      ],
+      "z": [
+        "5988",
+        "480",
+        "72",
+        "408",
+        "384"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "arm": "anchor",
+      "batch": 2,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_restart",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "1248",
+      "label_changes": 1,
+      "question": "GSM8K-test-1166",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            47,
+            69
+          ],
+          "first_unequal_shared_position": 14,
+          "parsed_labels": [
+            "237.6",
+            "86.4"
+          ],
+          "slot": 3,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            13362,
+            28
+          ],
+          "verified_shared_native_key": [
+            1991404466,
+            3378588907
+          ]
+        }
+      ],
+      "x": [
+        "312",
+        "2112",
+        null,
+        "237.6",
+        "136.8"
+      ],
+      "z": [
+        "312",
+        "2112",
+        null,
+        "86.4",
+        "136.8"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 3,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_restart",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "1248",
+      "label_changes": 3,
+      "question": "GSM8K-test-1166",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 4,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            38,
+            39
+          ],
+          "first_unequal_shared_position": 37,
+          "parsed_labels": [
+            "99.2",
+            "99.2"
+          ],
+          "slot": 0,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            151645,
+            15
+          ],
+          "verified_shared_native_key": [
+            4005642159,
+            2655913683
+          ]
+        },
+        {
+          "committed_lengths": [
+            48,
+            48
+          ],
+          "first_unequal_shared_position": 45,
+          "parsed_labels": [
+            "233.28",
+            "233.44"
+          ],
+          "slot": 1,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            17,
+            19
+          ],
+          "verified_shared_native_key": [
+            663028894,
+            932258006
+          ]
+        },
+        {
+          "committed_lengths": [
+            51,
+            52
+          ],
+          "first_unequal_shared_position": 49,
+          "parsed_labels": [
+            "216",
+            "216.48"
+          ],
+          "slot": 3,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            15,
+            19
+          ],
+          "verified_shared_native_key": [
+            4080285951,
+            3040634223
+          ]
+        },
+        {
+          "committed_lengths": [
+            38,
+            40
+          ],
+          "first_unequal_shared_position": 25,
+          "parsed_labels": [
+            "216",
+            "3480"
+          ],
+          "slot": 4,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            20,
+            18
+          ],
+          "verified_shared_native_key": [
+            337797862,
+            2683108470
+          ]
+        }
+      ],
+      "x": [
+        "99.2",
+        "233.28",
+        "360",
+        "216",
+        "216"
+      ],
+      "z": [
+        "99.2",
+        "233.44",
+        "360",
+        "216.48",
+        "3480"
+      ]
+    },
+    {
+      "after": {
+        "answer": "21",
+        "state": "wrong_release"
+      },
+      "arm": "anchor",
+      "batch": 0,
+      "before": {
+        "answer": "21",
+        "state": "wrong_release"
+      },
+      "cohort": "off_to_restart",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "147",
+      "label_changes": 1,
+      "question": "GSM8K-test-1267",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            35,
+            20
+          ],
+          "first_unequal_shared_position": 12,
+          "parsed_labels": [
+            "147",
+            "19"
+          ],
+          "slot": 3,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            20,
+            24
+          ],
+          "verified_shared_native_key": [
+            3317017988,
+            2031401365
+          ]
+        }
+      ],
+      "x": [
+        "147",
+        "21",
+        "21",
+        "147",
+        "21"
+      ],
+      "z": [
+        "147",
+        "21",
+        "21",
+        "19",
+        "21"
+      ]
+    },
+    {
+      "after": {
+        "answer": "21",
+        "state": "wrong_release"
+      },
+      "arm": "anchor",
+      "batch": 4,
+      "before": {
+        "answer": "21",
+        "state": "wrong_release"
+      },
+      "cohort": "off_to_restart",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "147",
+      "label_changes": 1,
+      "question": "GSM8K-test-1267",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            35,
+            22
+          ],
+          "first_unequal_shared_position": 6,
+          "parsed_labels": [
+            "147",
+            "21"
+          ],
+          "slot": 1,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            10,
+            488
+          ],
+          "verified_shared_native_key": [
+            1312808522,
+            1360913079
+          ]
+        }
+      ],
+      "x": [
+        "21",
+        "147",
+        "21",
+        "21",
+        "21"
+      ],
+      "z": [
+        "21",
+        "21",
+        "21",
+        "21",
+        "21"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 2,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_restart",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "13",
+      "label_changes": 1,
+      "question": "GSM8K-test-1300",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            31,
+            46
+          ],
+          "first_unequal_shared_position": 17,
+          "parsed_labels": [
+            "12.5",
+            "13.5"
+          ],
+          "slot": 3,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            17,
+            22
+          ],
+          "verified_shared_native_key": [
+            1485925567,
+            1881150836
+          ]
+        }
+      ],
+      "x": [
+        "13.5",
+        "5.5",
+        "8.5",
+        "12.5",
+        "13"
+      ],
+      "z": [
+        "13.5",
+        "5.5",
+        "8.5",
+        "13.5",
+        "13"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "arm": "anchor",
+      "batch": 4,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_restart",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "13",
+      "label_changes": 1,
+      "question": "GSM8K-test-1300",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            37,
+            34
+          ],
+          "first_unequal_shared_position": 24,
+          "parsed_labels": [
+            "13.5",
+            "16"
+          ],
+          "slot": 2,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            21,
+            16
+          ],
+          "verified_shared_native_key": [
+            795272178,
+            578107468
+          ]
+        }
+      ],
+      "x": [
+        null,
+        "5.5",
+        "13.5",
+        "13.5",
+        "20"
+      ],
+      "z": [
+        null,
+        "5.5",
+        "16",
+        "13.5",
+        "20"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 0,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_restart",
+      "decision_changed": false,
+      "diagnostic_state_changed": true,
+      "gold": "19",
+      "label_changes": 1,
+      "question": "GSM8K-test-0844",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            47,
+            60
+          ],
+          "first_unequal_shared_position": 10,
+          "parsed_labels": [
+            null,
+            "40"
+          ],
+          "slot": 4,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            220,
+            369
+          ],
+          "verified_shared_native_key": [
+            1979604625,
+            2641231810
+          ]
+        }
+      ],
+      "x": [
+        "19",
+        "31",
+        "52",
+        "31",
+        null
+      ],
+      "z": [
+        "19",
+        "31",
+        "52",
+        "31",
+        "40"
+      ]
+    },
+    {
+      "after": {
+        "answer": "19",
+        "state": "correct_release"
+      },
+      "arm": "anchor",
+      "batch": 1,
+      "before": {
+        "answer": "19",
+        "state": "correct_release"
+      },
+      "cohort": "off_to_restart",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "19",
+      "label_changes": 0,
+      "question": "GSM8K-test-0844",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 2,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            80,
+            81
+          ],
+          "first_unequal_shared_position": 72,
+          "parsed_labels": [
+            "22",
+            "22"
+          ],
+          "slot": 0,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            2115,
+            11192
+          ],
+          "verified_shared_native_key": [
+            2125237190,
+            1005634855
+          ]
+        },
+        {
+          "committed_lengths": [
+            24,
+            49
+          ],
+          "first_unequal_shared_position": 3,
+          "parsed_labels": [
+            "19",
+            "19"
+          ],
+          "slot": 2,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            19,
+            17
+          ],
+          "verified_shared_native_key": [
+            668185994,
+            3559631209
+          ]
+        }
+      ],
+      "x": [
+        "22",
+        "19",
+        "19",
+        "19",
+        "26"
+      ],
+      "z": [
+        "22",
+        "19",
+        "19",
+        "19",
+        "26"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "arm": "anchor",
+      "batch": 4,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_restart",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "19",
+      "label_changes": 1,
+      "question": "GSM8K-test-0844",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            71,
+            24
+          ],
+          "first_unequal_shared_position": 7,
+          "parsed_labels": [
+            "9",
+            "22"
+          ],
+          "slot": 1,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            28,
+            481
+          ],
+          "verified_shared_native_key": [
+            290286234,
+            847868581
+          ]
+        }
+      ],
+      "x": [
+        "61",
+        "9",
+        "19",
+        null,
+        "17"
+      ],
+      "z": [
+        "61",
+        "22",
+        "19",
+        null,
+        "17"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 1,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_restart",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "43200",
+      "label_changes": 1,
+      "question": "GSM8K-test-1027",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            36,
+            31
+          ],
+          "first_unequal_shared_position": 5,
+          "parsed_labels": [
+            "36000",
+            "7200"
+          ],
+          "slot": 3,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            59,
+            9
+          ],
+          "verified_shared_native_key": [
+            3913581074,
+            2902239751
+          ]
+        }
+      ],
+      "x": [
+        "720",
+        "216000",
+        "21600",
+        "36000",
+        "43200"
+      ],
+      "z": [
+        "720",
+        "216000",
+        "21600",
+        "7200",
+        "43200"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "arm": "anchor",
+      "batch": 4,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_restart",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "43200",
+      "label_changes": 0,
+      "question": "GSM8K-test-1027",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            68,
+            56
+          ],
+          "first_unequal_shared_position": 15,
+          "parsed_labels": [
+            "21600",
+            "21600"
+          ],
+          "slot": 0,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            16302,
+            11
+          ],
+          "verified_shared_native_key": [
+            2096071977,
+            1272830224
+          ]
+        }
+      ],
+      "x": [
+        "21600",
+        "43200",
+        null,
+        null,
+        "3600"
+      ],
+      "z": [
+        "21600",
+        "43200",
+        null,
+        null,
+        "3600"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 1,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_restart",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "15",
+      "label_changes": 1,
+      "question": "GSM8K-test-0869",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            73,
+            59
+          ],
+          "first_unequal_shared_position": 22,
+          "parsed_labels": [
+            "15",
+            "12.75"
+          ],
+          "slot": 4,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            198,
+            4362
+          ],
+          "verified_shared_native_key": [
+            735745138,
+            742937786
+          ]
+        }
+      ],
+      "x": [
+        "5",
+        "12",
+        "15",
+        "36",
+        "15"
+      ],
+      "z": [
+        "5",
+        "12",
+        "15",
+        "36",
+        "12.75"
+      ]
+    },
+    {
+      "after": {
+        "answer": "15",
+        "state": "correct_release"
+      },
+      "arm": "anchor",
+      "batch": 2,
+      "before": {
+        "answer": "15",
+        "state": "correct_release"
+      },
+      "cohort": "off_to_restart",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "15",
+      "label_changes": 0,
+      "question": "GSM8K-test-0869",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            70,
+            70
+          ],
+          "first_unequal_shared_position": 23,
+          "parsed_labels": [
+            "15",
+            "15"
+          ],
+          "slot": 0,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            13,
+            198
+          ],
+          "verified_shared_native_key": [
+            3040134290,
+            2164655812
+          ]
+        }
+      ],
+      "x": [
+        "15",
+        "12",
+        "1.25",
+        "15",
+        "15"
+      ],
+      "z": [
+        "15",
+        "12",
+        "1.25",
+        "15",
+        "15"
+      ]
+    },
+    {
+      "after": {
+        "answer": "15",
+        "state": "correct_release"
+      },
+      "arm": "anchor",
+      "batch": 3,
+      "before": {
+        "answer": "15",
+        "state": "correct_release"
+      },
+      "cohort": "off_to_restart",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "15",
+      "label_changes": 2,
+      "question": "GSM8K-test-0869",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 2,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            55,
+            127
+          ],
+          "first_unequal_shared_position": 3,
+          "parsed_labels": [
+            "12.5",
+            "30"
+          ],
+          "slot": 0,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            19,
+            16
+          ],
+          "verified_shared_native_key": [
+            13036972,
+            501086823
+          ]
+        },
+        {
+          "committed_lengths": [
+            69,
+            52
+          ],
+          "first_unequal_shared_position": 6,
+          "parsed_labels": [
+            "15",
+            "12"
+          ],
+          "slot": 1,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            856,
+            353
+          ],
+          "verified_shared_native_key": [
+            2523992296,
+            224007401
+          ]
+        }
+      ],
+      "x": [
+        "12.5",
+        "15",
+        "15",
+        "15",
+        "15"
+      ],
+      "z": [
+        "30",
+        "12",
+        "15",
+        "15",
+        "15"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "arm": "anchor",
+      "batch": 2,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_restart",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "2",
+      "label_changes": 0,
+      "question": "GSM8K-test-0345",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            27,
+            58
+          ],
+          "first_unequal_shared_position": 8,
+          "parsed_labels": [
+            "2",
+            "2"
+          ],
+          "slot": 2,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            11,
+            284
+          ],
+          "verified_shared_native_key": [
+            2117585418,
+            2364105943
+          ]
+        }
+      ],
+      "x": [
+        "0.5",
+        null,
+        "2",
+        "1",
+        "12"
+      ],
+      "z": [
+        "0.5",
+        null,
+        "2",
+        "1",
+        "12"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 3,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_restart",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "2",
+      "label_changes": 0,
+      "question": "GSM8K-test-0345",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            40,
+            41
+          ],
+          "first_unequal_shared_position": 23,
+          "parsed_labels": [
+            "2",
+            "2"
+          ],
+          "slot": 4,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            198,
+            271
+          ],
+          "verified_shared_native_key": [
+            1498679242,
+            391575514
+          ]
+        }
+      ],
+      "x": [
+        "-2",
+        "2",
+        "3",
+        "12",
+        "2"
+      ],
+      "z": [
+        "-2",
+        "2",
+        "3",
+        "12",
+        "2"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "arm": "anchor",
+      "batch": 0,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_restart",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "5",
+      "label_changes": 0,
+      "question": "GSM8K-test-0718",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            28,
+            28
+          ],
+          "first_unequal_shared_position": 20,
+          "parsed_labels": [
+            "6",
+            "6"
+          ],
+          "slot": 4,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            198,
+            271
+          ],
+          "verified_shared_native_key": [
+            912032619,
+            2590202200
+          ]
+        }
+      ],
+      "x": [
+        "6",
+        "6.3",
+        null,
+        "6",
+        "6"
+      ],
+      "z": [
+        "6",
+        "6.3",
+        null,
+        "6",
+        "6"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 2,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_restart",
+      "decision_changed": false,
+      "diagnostic_state_changed": true,
+      "gold": "5",
+      "label_changes": 1,
+      "question": "GSM8K-test-0718",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 2,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            65,
+            28
+          ],
+          "first_unequal_shared_position": 19,
+          "parsed_labels": [
+            null,
+            "1.6"
+          ],
+          "slot": 0,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            15,
+            21
+          ],
+          "verified_shared_native_key": [
+            1659754404,
+            1591717134
+          ]
+        },
+        {
+          "committed_lengths": [
+            29,
+            28
+          ],
+          "first_unequal_shared_position": 27,
+          "parsed_labels": [
+            "6.3",
+            "6.3"
+          ],
+          "slot": 3,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            15,
+            151645
+          ],
+          "verified_shared_native_key": [
+            2222276076,
+            1398563578
+          ]
+        }
+      ],
+      "x": [
+        null,
+        "2",
+        "6",
+        "6.3",
+        "6"
+      ],
+      "z": [
+        "1.6",
+        "2",
+        "6",
+        "6.3",
+        "6"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 3,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_restart",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "5",
+      "label_changes": 1,
+      "question": "GSM8K-test-0718",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            32,
+            32
+          ],
+          "first_unequal_shared_position": 28,
+          "parsed_labels": [
+            "2",
+            "6"
+          ],
+          "slot": 0,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            17,
+            21
+          ],
+          "verified_shared_native_key": [
+            3361035586,
+            1104143387
+          ]
+        }
+      ],
+      "x": [
+        "2",
+        "7",
+        "6",
+        "2",
+        "5"
+      ],
+      "z": [
+        "6",
+        "7",
+        "6",
+        "2",
+        "5"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 1,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_restart",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "6",
+      "label_changes": 1,
+      "question": "GSM8K-test-0544",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            43,
+            73
+          ],
+          "first_unequal_shared_position": 6,
+          "parsed_labels": [
+            "10",
+            "2.5"
+          ],
+          "slot": 4,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            10,
+            9
+          ],
+          "verified_shared_native_key": [
+            677303233,
+            865862724
+          ]
+        }
+      ],
+      "x": [
+        "5",
+        "21",
+        "26",
+        "11",
+        "10"
+      ],
+      "z": [
+        "5",
+        "21",
+        "26",
+        "11",
+        "2.5"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 2,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_restart",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "6",
+      "label_changes": 1,
+      "question": "GSM8K-test-0544",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            31,
+            30
+          ],
+          "first_unequal_shared_position": 20,
+          "parsed_labels": [
+            "2.5",
+            "26"
+          ],
+          "slot": 1,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            13,
+            21
+          ],
+          "verified_shared_native_key": [
+            982924914,
+            3132525683
+          ]
+        }
+      ],
+      "x": [
+        "26",
+        "2.5",
+        "21",
+        "21",
+        "2"
+      ],
+      "z": [
+        "26",
+        "26",
+        "21",
+        "21",
+        "2"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 3,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_restart",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "6",
+      "label_changes": 1,
+      "question": "GSM8K-test-0544",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            33,
+            18
+          ],
+          "first_unequal_shared_position": 3,
+          "parsed_labels": [
+            "21",
+            "0.3"
+          ],
+          "slot": 1,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            17,
+            21
+          ],
+          "verified_shared_native_key": [
+            1533341916,
+            920090520
+          ]
+        }
+      ],
+      "x": [
+        "1",
+        "21",
+        "21",
+        "26",
+        "26"
+      ],
+      "z": [
+        "1",
+        "0.3",
+        "21",
+        "26",
+        "26"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 0,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_restart",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "50",
+      "label_changes": 1,
+      "question": "GSM8K-test-1160",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            50,
+            47
+          ],
+          "first_unequal_shared_position": 2,
+          "parsed_labels": [
+            "41.67",
+            "33.33"
+          ],
+          "slot": 4,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            220,
+            320
+          ],
+          "verified_shared_native_key": [
+            1828069395,
+            343777450
+          ]
+        }
+      ],
+      "x": [
+        "33.33",
+        "83.33",
+        "0.375",
+        "25",
+        "41.67"
+      ],
+      "z": [
+        "33.33",
+        "83.33",
+        "0.375",
+        "25",
+        "33.33"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "arm": "anchor",
+      "batch": 1,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_restart",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "50",
+      "label_changes": 1,
+      "question": "GSM8K-test-1160",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 3,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            33,
+            33
+          ],
+          "first_unequal_shared_position": 12,
+          "parsed_labels": [
+            "28",
+            "28"
+          ],
+          "slot": 1,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            320,
+            29465
+          ],
+          "verified_shared_native_key": [
+            1855484048,
+            1416875398
+          ]
+        },
+        {
+          "committed_lengths": [
+            144,
+            143
+          ],
+          "first_unequal_shared_position": 124,
+          "parsed_labels": [
+            "33.33",
+            "37.5"
+          ],
+          "slot": 3,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            1883,
+            1295
+          ],
+          "verified_shared_native_key": [
+            1890347578,
+            912008802
+          ]
+        },
+        {
+          "committed_lengths": [
+            117,
+            87
+          ],
+          "first_unequal_shared_position": 8,
+          "parsed_labels": [
+            null,
+            null
+          ],
+          "slot": 4,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            18,
+            23
+          ],
+          "verified_shared_native_key": [
+            4210013154,
+            3279172439
+          ]
+        }
+      ],
+      "x": [
+        null,
+        "28",
+        "16.25",
+        "33.33",
+        null
+      ],
+      "z": [
+        null,
+        "28",
+        "16.25",
+        "37.5",
+        null
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 2,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_restart",
+      "decision_changed": false,
+      "diagnostic_state_changed": true,
+      "gold": "50",
+      "label_changes": 1,
+      "question": "GSM8K-test-1160",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            96,
+            112
+          ],
+          "first_unequal_shared_position": 42,
+          "parsed_labels": [
+            null,
+            "6.3"
+          ],
+          "slot": 2,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            12233,
+            624
+          ],
+          "verified_shared_native_key": [
+            3163504365,
+            2642535017
+          ]
+        }
+      ],
+      "x": [
+        "25",
+        "23.5",
+        null,
+        "37.5",
+        "0.333333333333"
+      ],
+      "z": [
+        "25",
+        "23.5",
+        "6.3",
+        "37.5",
+        "0.333333333333"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "arm": "anchor",
+      "batch": 3,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_restart",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "50",
+      "label_changes": 1,
+      "question": "GSM8K-test-1160",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            44,
+            60
+          ],
+          "first_unequal_shared_position": 3,
+          "parsed_labels": [
+            "58.33",
+            null
+          ],
+          "slot": 3,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            15,
+            16
+          ],
+          "verified_shared_native_key": [
+            3008995596,
+            900699367
+          ]
+        }
+      ],
+      "x": [
+        "25",
+        null,
+        "45.45",
+        "58.33",
+        "50"
+      ],
+      "z": [
+        "25",
+        null,
+        "45.45",
+        null,
+        "50"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 4,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_restart",
+      "decision_changed": false,
+      "diagnostic_state_changed": true,
+      "gold": "50",
+      "label_changes": 1,
+      "question": "GSM8K-test-1160",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 2,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            39,
+            39
+          ],
+          "first_unequal_shared_position": 31,
+          "parsed_labels": [
+            "0.4",
+            "0.4"
+          ],
+          "slot": 1,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            198,
+            271
+          ],
+          "verified_shared_native_key": [
+            1608686747,
+            1456171407
+          ]
+        },
+        {
+          "committed_lengths": [
+            43,
+            30
+          ],
+          "first_unequal_shared_position": 11,
+          "parsed_labels": [
+            null,
+            "32.5"
+          ],
+          "slot": 3,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            20,
+            17
+          ],
+          "verified_shared_native_key": [
+            1867239712,
+            2141566608
+          ]
+        }
+      ],
+      "x": [
+        "16.25",
+        "0.4",
+        "22.222222222222224",
+        null,
+        "50"
+      ],
+      "z": [
+        "16.25",
+        "0.4",
+        "22.222222222222224",
+        "32.5",
+        "50"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 1,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_reverse",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "1248",
+      "label_changes": 2,
+      "question": "GSM8K-test-1166",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 2,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            72,
+            66
+          ],
+          "first_unequal_shared_position": 35,
+          "parsed_labels": [
+            "6528",
+            "5988"
+          ],
+          "slot": 0,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            28,
+            310
+          ],
+          "verified_shared_native_key": [
+            1313042676,
+            3268170825
+          ]
+        },
+        {
+          "committed_lengths": [
+            32,
+            32
+          ],
+          "first_unequal_shared_position": 17,
+          "parsed_labels": [
+            "480",
+            "72"
+          ],
+          "slot": 2,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            284,
+            353
+          ],
+          "verified_shared_native_key": [
+            1555488050,
+            2981375968
+          ]
+        }
+      ],
+      "x": [
+        "6528",
+        "480",
+        "480",
+        "408",
+        "384"
+      ],
+      "z": [
+        "5988",
+        "480",
+        "72",
+        "408",
+        "384"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "arm": "anchor",
+      "batch": 2,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_reverse",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "1248",
+      "label_changes": 1,
+      "question": "GSM8K-test-1166",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            47,
+            69
+          ],
+          "first_unequal_shared_position": 14,
+          "parsed_labels": [
+            "237.6",
+            "86.4"
+          ],
+          "slot": 3,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            13362,
+            28
+          ],
+          "verified_shared_native_key": [
+            1991404466,
+            3378588907
+          ]
+        }
+      ],
+      "x": [
+        "312",
+        "2112",
+        null,
+        "237.6",
+        "136.8"
+      ],
+      "z": [
+        "312",
+        "2112",
+        null,
+        "86.4",
+        "136.8"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 3,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_reverse",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "1248",
+      "label_changes": 3,
+      "question": "GSM8K-test-1166",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 4,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            38,
+            39
+          ],
+          "first_unequal_shared_position": 37,
+          "parsed_labels": [
+            "99.2",
+            "99.2"
+          ],
+          "slot": 0,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            151645,
+            15
+          ],
+          "verified_shared_native_key": [
+            4005642159,
+            2655913683
+          ]
+        },
+        {
+          "committed_lengths": [
+            48,
+            48
+          ],
+          "first_unequal_shared_position": 45,
+          "parsed_labels": [
+            "233.28",
+            "233.44"
+          ],
+          "slot": 1,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            17,
+            19
+          ],
+          "verified_shared_native_key": [
+            663028894,
+            932258006
+          ]
+        },
+        {
+          "committed_lengths": [
+            51,
+            52
+          ],
+          "first_unequal_shared_position": 49,
+          "parsed_labels": [
+            "216",
+            "216.48"
+          ],
+          "slot": 3,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            15,
+            19
+          ],
+          "verified_shared_native_key": [
+            4080285951,
+            3040634223
+          ]
+        },
+        {
+          "committed_lengths": [
+            38,
+            40
+          ],
+          "first_unequal_shared_position": 25,
+          "parsed_labels": [
+            "216",
+            "3480"
+          ],
+          "slot": 4,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            20,
+            18
+          ],
+          "verified_shared_native_key": [
+            337797862,
+            2683108470
+          ]
+        }
+      ],
+      "x": [
+        "99.2",
+        "233.28",
+        "360",
+        "216",
+        "216"
+      ],
+      "z": [
+        "99.2",
+        "233.44",
+        "360",
+        "216.48",
+        "3480"
+      ]
+    },
+    {
+      "after": {
+        "answer": "21",
+        "state": "wrong_release"
+      },
+      "arm": "anchor",
+      "batch": 0,
+      "before": {
+        "answer": "21",
+        "state": "wrong_release"
+      },
+      "cohort": "off_to_reverse",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "147",
+      "label_changes": 1,
+      "question": "GSM8K-test-1267",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            35,
+            20
+          ],
+          "first_unequal_shared_position": 12,
+          "parsed_labels": [
+            "147",
+            "19"
+          ],
+          "slot": 3,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            20,
+            24
+          ],
+          "verified_shared_native_key": [
+            3317017988,
+            2031401365
+          ]
+        }
+      ],
+      "x": [
+        "147",
+        "21",
+        "21",
+        "147",
+        "21"
+      ],
+      "z": [
+        "147",
+        "21",
+        "21",
+        "19",
+        "21"
+      ]
+    },
+    {
+      "after": {
+        "answer": "21",
+        "state": "wrong_release"
+      },
+      "arm": "anchor",
+      "batch": 4,
+      "before": {
+        "answer": "21",
+        "state": "wrong_release"
+      },
+      "cohort": "off_to_reverse",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "147",
+      "label_changes": 1,
+      "question": "GSM8K-test-1267",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            35,
+            22
+          ],
+          "first_unequal_shared_position": 6,
+          "parsed_labels": [
+            "147",
+            "21"
+          ],
+          "slot": 1,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            10,
+            488
+          ],
+          "verified_shared_native_key": [
+            1312808522,
+            1360913079
+          ]
+        }
+      ],
+      "x": [
+        "21",
+        "147",
+        "21",
+        "21",
+        "21"
+      ],
+      "z": [
+        "21",
+        "21",
+        "21",
+        "21",
+        "21"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 2,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_reverse",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "13",
+      "label_changes": 1,
+      "question": "GSM8K-test-1300",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            31,
+            46
+          ],
+          "first_unequal_shared_position": 17,
+          "parsed_labels": [
+            "12.5",
+            "13.5"
+          ],
+          "slot": 3,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            17,
+            22
+          ],
+          "verified_shared_native_key": [
+            1485925567,
+            1881150836
+          ]
+        }
+      ],
+      "x": [
+        "13.5",
+        "5.5",
+        "8.5",
+        "12.5",
+        "13"
+      ],
+      "z": [
+        "13.5",
+        "5.5",
+        "8.5",
+        "13.5",
+        "13"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "arm": "anchor",
+      "batch": 4,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_reverse",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "13",
+      "label_changes": 1,
+      "question": "GSM8K-test-1300",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            37,
+            34
+          ],
+          "first_unequal_shared_position": 24,
+          "parsed_labels": [
+            "13.5",
+            "16"
+          ],
+          "slot": 2,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            21,
+            16
+          ],
+          "verified_shared_native_key": [
+            795272178,
+            578107468
+          ]
+        }
+      ],
+      "x": [
+        null,
+        "5.5",
+        "13.5",
+        "13.5",
+        "20"
+      ],
+      "z": [
+        null,
+        "5.5",
+        "16",
+        "13.5",
+        "20"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 0,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_reverse",
+      "decision_changed": false,
+      "diagnostic_state_changed": true,
+      "gold": "19",
+      "label_changes": 1,
+      "question": "GSM8K-test-0844",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            47,
+            60
+          ],
+          "first_unequal_shared_position": 10,
+          "parsed_labels": [
+            null,
+            "40"
+          ],
+          "slot": 4,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            220,
+            369
+          ],
+          "verified_shared_native_key": [
+            1979604625,
+            2641231810
+          ]
+        }
+      ],
+      "x": [
+        "19",
+        "31",
+        "52",
+        "31",
+        null
+      ],
+      "z": [
+        "19",
+        "31",
+        "52",
+        "31",
+        "40"
+      ]
+    },
+    {
+      "after": {
+        "answer": "19",
+        "state": "correct_release"
+      },
+      "arm": "anchor",
+      "batch": 1,
+      "before": {
+        "answer": "19",
+        "state": "correct_release"
+      },
+      "cohort": "off_to_reverse",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "19",
+      "label_changes": 0,
+      "question": "GSM8K-test-0844",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 2,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            80,
+            81
+          ],
+          "first_unequal_shared_position": 72,
+          "parsed_labels": [
+            "22",
+            "22"
+          ],
+          "slot": 0,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            2115,
+            11192
+          ],
+          "verified_shared_native_key": [
+            2125237190,
+            1005634855
+          ]
+        },
+        {
+          "committed_lengths": [
+            24,
+            49
+          ],
+          "first_unequal_shared_position": 3,
+          "parsed_labels": [
+            "19",
+            "19"
+          ],
+          "slot": 2,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            19,
+            17
+          ],
+          "verified_shared_native_key": [
+            668185994,
+            3559631209
+          ]
+        }
+      ],
+      "x": [
+        "22",
+        "19",
+        "19",
+        "19",
+        "26"
+      ],
+      "z": [
+        "22",
+        "19",
+        "19",
+        "19",
+        "26"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "arm": "anchor",
+      "batch": 4,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_reverse",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "19",
+      "label_changes": 1,
+      "question": "GSM8K-test-0844",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            71,
+            24
+          ],
+          "first_unequal_shared_position": 7,
+          "parsed_labels": [
+            "9",
+            "22"
+          ],
+          "slot": 1,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            28,
+            481
+          ],
+          "verified_shared_native_key": [
+            290286234,
+            847868581
+          ]
+        }
+      ],
+      "x": [
+        "61",
+        "9",
+        "19",
+        null,
+        "17"
+      ],
+      "z": [
+        "61",
+        "22",
+        "19",
+        null,
+        "17"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 1,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_reverse",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "43200",
+      "label_changes": 1,
+      "question": "GSM8K-test-1027",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            36,
+            31
+          ],
+          "first_unequal_shared_position": 5,
+          "parsed_labels": [
+            "36000",
+            "7200"
+          ],
+          "slot": 3,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            59,
+            9
+          ],
+          "verified_shared_native_key": [
+            3913581074,
+            2902239751
+          ]
+        }
+      ],
+      "x": [
+        "720",
+        "216000",
+        "21600",
+        "36000",
+        "43200"
+      ],
+      "z": [
+        "720",
+        "216000",
+        "21600",
+        "7200",
+        "43200"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "arm": "anchor",
+      "batch": 4,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_reverse",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "43200",
+      "label_changes": 0,
+      "question": "GSM8K-test-1027",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            68,
+            56
+          ],
+          "first_unequal_shared_position": 15,
+          "parsed_labels": [
+            "21600",
+            "21600"
+          ],
+          "slot": 0,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            16302,
+            11
+          ],
+          "verified_shared_native_key": [
+            2096071977,
+            1272830224
+          ]
+        }
+      ],
+      "x": [
+        "21600",
+        "43200",
+        null,
+        null,
+        "3600"
+      ],
+      "z": [
+        "21600",
+        "43200",
+        null,
+        null,
+        "3600"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 1,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_reverse",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "15",
+      "label_changes": 1,
+      "question": "GSM8K-test-0869",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            73,
+            59
+          ],
+          "first_unequal_shared_position": 22,
+          "parsed_labels": [
+            "15",
+            "12.75"
+          ],
+          "slot": 4,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            198,
+            4362
+          ],
+          "verified_shared_native_key": [
+            735745138,
+            742937786
+          ]
+        }
+      ],
+      "x": [
+        "5",
+        "12",
+        "15",
+        "36",
+        "15"
+      ],
+      "z": [
+        "5",
+        "12",
+        "15",
+        "36",
+        "12.75"
+      ]
+    },
+    {
+      "after": {
+        "answer": "15",
+        "state": "correct_release"
+      },
+      "arm": "anchor",
+      "batch": 2,
+      "before": {
+        "answer": "15",
+        "state": "correct_release"
+      },
+      "cohort": "off_to_reverse",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "15",
+      "label_changes": 0,
+      "question": "GSM8K-test-0869",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            70,
+            70
+          ],
+          "first_unequal_shared_position": 23,
+          "parsed_labels": [
+            "15",
+            "15"
+          ],
+          "slot": 0,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            13,
+            198
+          ],
+          "verified_shared_native_key": [
+            3040134290,
+            2164655812
+          ]
+        }
+      ],
+      "x": [
+        "15",
+        "12",
+        "1.25",
+        "15",
+        "15"
+      ],
+      "z": [
+        "15",
+        "12",
+        "1.25",
+        "15",
+        "15"
+      ]
+    },
+    {
+      "after": {
+        "answer": "15",
+        "state": "correct_release"
+      },
+      "arm": "anchor",
+      "batch": 3,
+      "before": {
+        "answer": "15",
+        "state": "correct_release"
+      },
+      "cohort": "off_to_reverse",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "15",
+      "label_changes": 2,
+      "question": "GSM8K-test-0869",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 2,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            55,
+            127
+          ],
+          "first_unequal_shared_position": 3,
+          "parsed_labels": [
+            "12.5",
+            "30"
+          ],
+          "slot": 0,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            19,
+            16
+          ],
+          "verified_shared_native_key": [
+            13036972,
+            501086823
+          ]
+        },
+        {
+          "committed_lengths": [
+            69,
+            52
+          ],
+          "first_unequal_shared_position": 6,
+          "parsed_labels": [
+            "15",
+            "12"
+          ],
+          "slot": 1,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            856,
+            353
+          ],
+          "verified_shared_native_key": [
+            2523992296,
+            224007401
+          ]
+        }
+      ],
+      "x": [
+        "12.5",
+        "15",
+        "15",
+        "15",
+        "15"
+      ],
+      "z": [
+        "30",
+        "12",
+        "15",
+        "15",
+        "15"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "arm": "anchor",
+      "batch": 2,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_reverse",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "2",
+      "label_changes": 0,
+      "question": "GSM8K-test-0345",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            27,
+            58
+          ],
+          "first_unequal_shared_position": 8,
+          "parsed_labels": [
+            "2",
+            "2"
+          ],
+          "slot": 2,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            11,
+            284
+          ],
+          "verified_shared_native_key": [
+            2117585418,
+            2364105943
+          ]
+        }
+      ],
+      "x": [
+        "0.5",
+        null,
+        "2",
+        "1",
+        "12"
+      ],
+      "z": [
+        "0.5",
+        null,
+        "2",
+        "1",
+        "12"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 3,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_reverse",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "2",
+      "label_changes": 0,
+      "question": "GSM8K-test-0345",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            40,
+            41
+          ],
+          "first_unequal_shared_position": 23,
+          "parsed_labels": [
+            "2",
+            "2"
+          ],
+          "slot": 4,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            198,
+            271
+          ],
+          "verified_shared_native_key": [
+            1498679242,
+            391575514
+          ]
+        }
+      ],
+      "x": [
+        "-2",
+        "2",
+        "3",
+        "12",
+        "2"
+      ],
+      "z": [
+        "-2",
+        "2",
+        "3",
+        "12",
+        "2"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "arm": "anchor",
+      "batch": 0,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_reverse",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "5",
+      "label_changes": 0,
+      "question": "GSM8K-test-0718",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            28,
+            28
+          ],
+          "first_unequal_shared_position": 20,
+          "parsed_labels": [
+            "6",
+            "6"
+          ],
+          "slot": 4,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            198,
+            271
+          ],
+          "verified_shared_native_key": [
+            912032619,
+            2590202200
+          ]
+        }
+      ],
+      "x": [
+        "6",
+        "6.3",
+        null,
+        "6",
+        "6"
+      ],
+      "z": [
+        "6",
+        "6.3",
+        null,
+        "6",
+        "6"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 2,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_reverse",
+      "decision_changed": false,
+      "diagnostic_state_changed": true,
+      "gold": "5",
+      "label_changes": 1,
+      "question": "GSM8K-test-0718",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 2,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            65,
+            28
+          ],
+          "first_unequal_shared_position": 19,
+          "parsed_labels": [
+            null,
+            "1.6"
+          ],
+          "slot": 0,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            15,
+            21
+          ],
+          "verified_shared_native_key": [
+            1659754404,
+            1591717134
+          ]
+        },
+        {
+          "committed_lengths": [
+            29,
+            28
+          ],
+          "first_unequal_shared_position": 27,
+          "parsed_labels": [
+            "6.3",
+            "6.3"
+          ],
+          "slot": 3,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            15,
+            151645
+          ],
+          "verified_shared_native_key": [
+            2222276076,
+            1398563578
+          ]
+        }
+      ],
+      "x": [
+        null,
+        "2",
+        "6",
+        "6.3",
+        "6"
+      ],
+      "z": [
+        "1.6",
+        "2",
+        "6",
+        "6.3",
+        "6"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 3,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_reverse",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "5",
+      "label_changes": 1,
+      "question": "GSM8K-test-0718",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            32,
+            32
+          ],
+          "first_unequal_shared_position": 28,
+          "parsed_labels": [
+            "2",
+            "6"
+          ],
+          "slot": 0,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            17,
+            21
+          ],
+          "verified_shared_native_key": [
+            3361035586,
+            1104143387
+          ]
+        }
+      ],
+      "x": [
+        "2",
+        "7",
+        "6",
+        "2",
+        "5"
+      ],
+      "z": [
+        "6",
+        "7",
+        "6",
+        "2",
+        "5"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 1,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_reverse",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "6",
+      "label_changes": 1,
+      "question": "GSM8K-test-0544",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            43,
+            73
+          ],
+          "first_unequal_shared_position": 6,
+          "parsed_labels": [
+            "10",
+            "2.5"
+          ],
+          "slot": 4,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            10,
+            9
+          ],
+          "verified_shared_native_key": [
+            677303233,
+            865862724
+          ]
+        }
+      ],
+      "x": [
+        "5",
+        "21",
+        "26",
+        "11",
+        "10"
+      ],
+      "z": [
+        "5",
+        "21",
+        "26",
+        "11",
+        "2.5"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 2,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_reverse",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "6",
+      "label_changes": 1,
+      "question": "GSM8K-test-0544",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            31,
+            30
+          ],
+          "first_unequal_shared_position": 20,
+          "parsed_labels": [
+            "2.5",
+            "26"
+          ],
+          "slot": 1,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            13,
+            21
+          ],
+          "verified_shared_native_key": [
+            982924914,
+            3132525683
+          ]
+        }
+      ],
+      "x": [
+        "26",
+        "2.5",
+        "21",
+        "21",
+        "2"
+      ],
+      "z": [
+        "26",
+        "26",
+        "21",
+        "21",
+        "2"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 3,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_reverse",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "6",
+      "label_changes": 1,
+      "question": "GSM8K-test-0544",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            33,
+            18
+          ],
+          "first_unequal_shared_position": 3,
+          "parsed_labels": [
+            "21",
+            "0.3"
+          ],
+          "slot": 1,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            17,
+            21
+          ],
+          "verified_shared_native_key": [
+            1533341916,
+            920090520
+          ]
+        }
+      ],
+      "x": [
+        "1",
+        "21",
+        "21",
+        "26",
+        "26"
+      ],
+      "z": [
+        "1",
+        "0.3",
+        "21",
+        "26",
+        "26"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 0,
+      "before": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "cohort": "off_to_reverse",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "50",
+      "label_changes": 1,
+      "question": "GSM8K-test-1160",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            50,
+            47
+          ],
+          "first_unequal_shared_position": 2,
+          "parsed_labels": [
+            "41.67",
+            "33.33"
+          ],
+          "slot": 4,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            220,
+            320
+          ],
+          "verified_shared_native_key": [
+            1828069395,
+            343777450
+          ]
+        }
+      ],
+      "x": [
+        "33.33",
+        "83.33",
+        "0.375",
+        "25",
+        "41.67"
+      ],
+      "z": [
+        "33.33",
+        "83.33",
+        "0.375",
+        "25",
+        "33.33"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "arm": "anchor",
+      "batch": 1,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_reverse",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "50",
+      "label_changes": 1,
+      "question": "GSM8K-test-1160",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 3,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            33,
+            33
+          ],
+          "first_unequal_shared_position": 12,
+          "parsed_labels": [
+            "28",
+            "28"
+          ],
+          "slot": 1,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            320,
+            29465
+          ],
+          "verified_shared_native_key": [
+            1855484048,
+            1416875398
+          ]
+        },
+        {
+          "committed_lengths": [
+            144,
+            143
+          ],
+          "first_unequal_shared_position": 124,
+          "parsed_labels": [
+            "33.33",
+            "37.5"
+          ],
+          "slot": 3,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            1883,
+            1295
+          ],
+          "verified_shared_native_key": [
+            1890347578,
+            912008802
+          ]
+        },
+        {
+          "committed_lengths": [
+            117,
+            87
+          ],
+          "first_unequal_shared_position": 8,
+          "parsed_labels": [
+            null,
+            null
+          ],
+          "slot": 4,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            18,
+            23
+          ],
+          "verified_shared_native_key": [
+            4210013154,
+            3279172439
+          ]
+        }
+      ],
+      "x": [
+        null,
+        "28",
+        "16.25",
+        "33.33",
+        null
+      ],
+      "z": [
+        null,
+        "28",
+        "16.25",
+        "37.5",
+        null
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 2,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_reverse",
+      "decision_changed": false,
+      "diagnostic_state_changed": true,
+      "gold": "50",
+      "label_changes": 1,
+      "question": "GSM8K-test-1160",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            96,
+            112
+          ],
+          "first_unequal_shared_position": 42,
+          "parsed_labels": [
+            null,
+            "6.3"
+          ],
+          "slot": 2,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            12233,
+            624
+          ],
+          "verified_shared_native_key": [
+            3163504365,
+            2642535017
+          ]
+        }
+      ],
+      "x": [
+        "25",
+        "23.5",
+        null,
+        "37.5",
+        "0.333333333333"
+      ],
+      "z": [
+        "25",
+        "23.5",
+        "6.3",
+        "37.5",
+        "0.333333333333"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "arm": "anchor",
+      "batch": 3,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_reverse",
+      "decision_changed": false,
+      "diagnostic_state_changed": false,
+      "gold": "50",
+      "label_changes": 1,
+      "question": "GSM8K-test-1160",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 1,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            44,
+            60
+          ],
+          "first_unequal_shared_position": 3,
+          "parsed_labels": [
+            "58.33",
+            null
+          ],
+          "slot": 3,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            15,
+            16
+          ],
+          "verified_shared_native_key": [
+            3008995596,
+            900699367
+          ]
+        }
+      ],
+      "x": [
+        "25",
+        null,
+        "45.45",
+        "58.33",
+        "50"
+      ],
+      "z": [
+        "25",
+        null,
+        "45.45",
+        null,
+        "50"
+      ]
+    },
+    {
+      "after": {
+        "answer": null,
+        "state": "no_majority"
+      },
+      "arm": "anchor",
+      "batch": 4,
+      "before": {
+        "answer": null,
+        "state": "format_abstention"
+      },
+      "cohort": "off_to_reverse",
+      "decision_changed": false,
+      "diagnostic_state_changed": true,
+      "gold": "50",
+      "label_changes": 1,
+      "question": "GSM8K-test-1160",
+      "repeat_terminal_stability": null,
+      "terminal_changes": 2,
+      "terminal_shift_locations": [
+        {
+          "committed_lengths": [
+            39,
+            39
+          ],
+          "first_unequal_shared_position": 31,
+          "parsed_labels": [
+            "0.4",
+            "0.4"
+          ],
+          "slot": 1,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            198,
+            271
+          ],
+          "verified_shared_native_key": [
+            1608686747,
+            1456171407
+          ]
+        },
+        {
+          "committed_lengths": [
+            43,
+            30
+          ],
+          "first_unequal_shared_position": 11,
+          "parsed_labels": [
+            null,
+            "32.5"
+          ],
+          "slot": 3,
+          "stopping_statuses": [
+            "eog",
+            "eog"
+          ],
+          "unequal_token_ids": [
+            20,
+            17
+          ],
+          "verified_shared_native_key": [
+            1867239712,
+            2141566608
+          ]
+        }
+      ],
+      "x": [
+        "16.25",
+        "0.4",
+        "22.222222222222224",
+        null,
+        "50"
+      ],
+      "z": [
+        "16.25",
+        "0.4",
+        "22.222222222222224",
+        "32.5",
+        "50"
+      ]
+    }
+  ],
+  "physical": {
+    "off_to_restart": {
+      "batches_with_label_changes": 22,
+      "batches_with_terminal_changes": 28,
+      "decision_changes": 0,
+      "label_changes": 26,
+      "questions": 10,
+      "questions_decision": [],
+      "questions_label": [
+        "GSM8K-test-0544",
+        "GSM8K-test-0718",
+        "GSM8K-test-0844",
+        "GSM8K-test-0869",
+        "GSM8K-test-1027",
+        "GSM8K-test-1160",
+        "GSM8K-test-1166",
+        "GSM8K-test-1267",
+        "GSM8K-test-1300"
+      ],
+      "questions_terminal": [
+        "GSM8K-test-0345",
+        "GSM8K-test-0544",
+        "GSM8K-test-0718",
+        "GSM8K-test-0844",
+        "GSM8K-test-0869",
+        "GSM8K-test-1027",
+        "GSM8K-test-1160",
+        "GSM8K-test-1166",
+        "GSM8K-test-1267",
+        "GSM8K-test-1300"
+      ],
+      "questions_wrong_introduced": [],
+      "questions_wrong_removed": [],
+      "references": 50,
+      "slots": 250,
+      "state_transitions": {
+        "correct_release->correct_release": 5,
+        "format_abstention->format_abstention": 11,
+        "format_abstention->no_majority": 4,
+        "no_majority->no_majority": 23,
+        "wrong_release->wrong_release": 7
+      },
+      "terminal_changes": 38,
+      "wrong_introduced": 0,
+      "wrong_removed": 0
+    },
+    "off_to_reverse": {
+      "batches_with_label_changes": 22,
+      "batches_with_terminal_changes": 28,
+      "decision_changes": 0,
+      "label_changes": 26,
+      "questions": 10,
+      "questions_decision": [],
+      "questions_label": [
+        "GSM8K-test-0544",
+        "GSM8K-test-0718",
+        "GSM8K-test-0844",
+        "GSM8K-test-0869",
+        "GSM8K-test-1027",
+        "GSM8K-test-1160",
+        "GSM8K-test-1166",
+        "GSM8K-test-1267",
+        "GSM8K-test-1300"
+      ],
+      "questions_terminal": [
+        "GSM8K-test-0345",
+        "GSM8K-test-0544",
+        "GSM8K-test-0718",
+        "GSM8K-test-0844",
+        "GSM8K-test-0869",
+        "GSM8K-test-1027",
+        "GSM8K-test-1160",
+        "GSM8K-test-1166",
+        "GSM8K-test-1267",
+        "GSM8K-test-1300"
+      ],
+      "questions_wrong_introduced": [],
+      "questions_wrong_removed": [],
+      "references": 50,
+      "slots": 250,
+      "state_transitions": {
+        "correct_release->correct_release": 5,
+        "format_abstention->format_abstention": 11,
+        "format_abstention->no_majority": 4,
+        "no_majority->no_majority": 23,
+        "wrong_release->wrong_release": 7
+      },
+      "terminal_changes": 38,
+      "wrong_introduced": 0,
+      "wrong_removed": 0
+    },
+    "off_to_trial": {
+      "batches_with_label_changes": 22,
+      "batches_with_terminal_changes": 28,
+      "decision_changes": 0,
+      "label_changes": 26,
+      "questions": 10,
+      "questions_decision": [],
+      "questions_label": [
+        "GSM8K-test-0544",
+        "GSM8K-test-0718",
+        "GSM8K-test-0844",
+        "GSM8K-test-0869",
+        "GSM8K-test-1027",
+        "GSM8K-test-1160",
+        "GSM8K-test-1166",
+        "GSM8K-test-1267",
+        "GSM8K-test-1300"
+      ],
+      "questions_terminal": [
+        "GSM8K-test-0345",
+        "GSM8K-test-0544",
+        "GSM8K-test-0718",
+        "GSM8K-test-0844",
+        "GSM8K-test-0869",
+        "GSM8K-test-1027",
+        "GSM8K-test-1160",
+        "GSM8K-test-1166",
+        "GSM8K-test-1267",
+        "GSM8K-test-1300"
+      ],
+      "questions_wrong_introduced": [],
+      "questions_wrong_removed": [],
+      "references": 50,
+      "slots": 250,
+      "state_transitions": {
+        "correct_release->correct_release": 5,
+        "format_abstention->format_abstention": 11,
+        "format_abstention->no_majority": 4,
+        "no_majority->no_majority": 23,
+        "wrong_release->wrong_release": 7
+      },
+      "terminal_changes": 38,
+      "wrong_introduced": 0,
+      "wrong_removed": 0
+    },
+    "restart_to_reverse": {
+      "batches_with_label_changes": 0,
+      "batches_with_terminal_changes": 0,
+      "decision_changes": 0,
+      "label_changes": 0,
+      "questions": 10,
+      "questions_decision": [],
+      "questions_label": [],
+      "questions_terminal": [],
+      "questions_wrong_introduced": [],
+      "questions_wrong_removed": [],
+      "references": 50,
+      "slots": 250,
+      "state_transitions": {
+        "correct_release->correct_release": 5,
+        "format_abstention->format_abstention": 11,
+        "no_majority->no_majority": 27,
+        "wrong_release->wrong_release": 7
+      },
+      "terminal_changes": 0,
+      "wrong_introduced": 0,
+      "wrong_removed": 0
+    },
+    "trial_to_restart": {
+      "batches_with_label_changes": 0,
+      "batches_with_terminal_changes": 0,
+      "decision_changes": 0,
+      "label_changes": 0,
+      "questions": 10,
+      "questions_decision": [],
+      "questions_label": [],
+      "questions_terminal": [],
+      "questions_wrong_introduced": [],
+      "questions_wrong_removed": [],
+      "references": 50,
+      "slots": 250,
+      "state_transitions": {
+        "correct_release->correct_release": 5,
+        "format_abstention->format_abstention": 11,
+        "no_majority->no_majority": 27,
+        "wrong_release->wrong_release": 7
+      },
+      "terminal_changes": 0,
+      "wrong_introduced": 0,
+      "wrong_removed": 0
+    },
+    "trial_to_reverse": {
+      "batches_with_label_changes": 0,
+      "batches_with_terminal_changes": 0,
+      "decision_changes": 0,
+      "label_changes": 0,
+      "questions": 10,
+      "questions_decision": [],
+      "questions_label": [],
+      "questions_terminal": [],
+      "questions_wrong_introduced": [],
+      "questions_wrong_removed": [],
+      "references": 50,
+      "slots": 250,
+      "state_transitions": {
+        "correct_release->correct_release": 5,
+        "format_abstention->format_abstention": 11,
+        "no_majority->no_majority": 27,
+        "wrong_release->wrong_release": 7
+      },
+      "terminal_changes": 0,
+      "wrong_introduced": 0,
+      "wrong_removed": 0
+    }
+  },
+  "plan_sha256": "ae0a820be89d539cd6daff49e25c039effe70d33ebb2cbc5a62b57e6561f032c",
+  "profiles": {
+    "off": {
+      "block_size": 16,
+      "calls": 50,
+      "cross_check": {
+        "coverage": {
+          "batches": 50,
+          "eog": 250,
+          "keys": 10399,
+          "outputs": 250,
+          "parse_invalid": 17
+        },
+        "prefix_rows_histogram": {
+          "0": 250
+        }
+      },
+      "forward_rows": 50299,
+      "jsonl_sha256": "42400364d527ca366f2e80e579440ee4808bc0f202306b3b21198bb14d7d8292",
+      "median_seconds": 2.721698,
+      "native_keys": 10399,
+      "prefill_rows": 40150,
+      "requests_with_prefix_hits": 0,
+      "seconds": 144.00467
+    },
+    "restart": {
+      "block_size": 16,
+      "calls": 50,
+      "cross_check": {
+        "coverage": {
+          "batches": 50,
+          "eog": 250,
+          "keys": 10412,
+          "outputs": 250,
+          "parse_invalid": 14
+        },
+        "prefix_rows_histogram": {
+          "0": 50,
+          "128": 20,
+          "144": 80,
+          "160": 80,
+          "176": 20
+        }
+      },
+      "forward_rows": 19912,
+      "jsonl_sha256": "74361fccdc1aef5f9bf7451677603f2b632bcda9f96abad067b80755e6097b8e",
+      "median_seconds": 1.859789,
+      "native_keys": 10412,
+      "prefill_rows": 9750,
+      "requests_with_prefix_hits": 200,
+      "seconds": 99.058008
+    },
+    "reverse": {
+      "block_size": 16,
+      "calls": 50,
+      "cross_check": {
+        "coverage": {
+          "batches": 50,
+          "eog": 250,
+          "keys": 10412,
+          "outputs": 250,
+          "parse_invalid": 14
+        },
+        "prefix_rows_histogram": {
+          "0": 50,
+          "128": 20,
+          "144": 80,
+          "160": 80,
+          "176": 20
+        }
+      },
+      "forward_rows": 19912,
+      "jsonl_sha256": "5bf983877d5f8528721efc34bcb1512a1c6e25fed0a602412fe8a488c411946d",
+      "median_seconds": 1.825032,
+      "native_keys": 10412,
+      "prefill_rows": 9750,
+      "requests_with_prefix_hits": 200,
+      "seconds": 95.68031
+    },
+    "trial": {
+      "block_size": 16,
+      "calls": 250,
+      "cross_check": {
+        "coverage": {
+          "answer_line": 1,
+          "batches": 250,
+          "cap": 1,
+          "eog": 1248,
+          "keys": 52806,
+          "outputs": 1250,
+          "parse_invalid": 75
+        },
+        "prefix_rows_histogram": {
+          "0": 250,
+          "128": 100,
+          "144": 400,
+          "160": 400,
+          "176": 100
+        }
+      },
+      "forward_rows": 100306,
+      "jsonl_sha256": "d6d8f88d5282b6f9d2125599744767bdd1e505cd3ab096fb132d61e22117f265",
+      "median_seconds": 1.849675,
+      "native_keys": 52806,
+      "prefill_rows": 48750,
+      "requests_with_prefix_hits": 1000,
+      "seconds": 518.051621
+    }
+  },
+  "same_anchor_assembled": {
+    "margin": {
+      "cyclic": {
+        "batches_with_label_changes": 0,
+        "batches_with_terminal_changes": 0,
+        "decision_changes": 0,
+        "label_changes": 0,
+        "questions": 10,
+        "questions_decision": [],
+        "questions_label": [],
+        "questions_terminal": [],
+        "questions_wrong_introduced": [],
+        "questions_wrong_removed": [],
+        "references": 10,
+        "slots": 50,
+        "state_transitions": {
+          "format_abstention->format_abstention": 4,
+          "no_majority->no_majority": 6
+        },
+        "terminal_changes": 0,
+        "wrong_introduced": 0,
+        "wrong_removed": 0
+      },
+      "margin": {
+        "batches_with_label_changes": 0,
+        "batches_with_terminal_changes": 0,
+        "decision_changes": 0,
+        "label_changes": 0,
+        "questions": 10,
+        "questions_decision": [],
+        "questions_label": [],
+        "questions_terminal": [],
+        "questions_wrong_introduced": [],
+        "questions_wrong_removed": [],
+        "references": 10,
+        "slots": 50,
+        "state_transitions": {
+          "format_abstention->format_abstention": 4,
+          "no_majority->no_majority": 6
+        },
+        "terminal_changes": 0,
+        "wrong_introduced": 0,
+        "wrong_removed": 0
+      },
+      "shift": {
+        "batches_with_label_changes": 0,
+        "batches_with_terminal_changes": 0,
+        "decision_changes": 0,
+        "label_changes": 0,
+        "questions": 10,
+        "questions_decision": [],
+        "questions_label": [],
+        "questions_terminal": [],
+        "questions_wrong_introduced": [],
+        "questions_wrong_removed": [],
+        "references": 10,
+        "slots": 50,
+        "state_transitions": {
+          "format_abstention->format_abstention": 4,
+          "no_majority->no_majority": 6
+        },
+        "terminal_changes": 0,
+        "wrong_introduced": 0,
+        "wrong_removed": 0
+      }
+    },
+    "parse": {
+      "cyclic": {
+        "batches_with_label_changes": 0,
+        "batches_with_terminal_changes": 0,
+        "decision_changes": 0,
+        "label_changes": 0,
+        "questions": 10,
+        "questions_decision": [],
+        "questions_label": [],
+        "questions_terminal": [],
+        "questions_wrong_introduced": [],
+        "questions_wrong_removed": [],
+        "references": 10,
+        "slots": 50,
+        "state_transitions": {
+          "correct_release->correct_release": 1,
+          "format_abstention->format_abstention": 5,
+          "no_majority->no_majority": 3,
+          "wrong_release->wrong_release": 1
+        },
+        "terminal_changes": 0,
+        "wrong_introduced": 0,
+        "wrong_removed": 0
+      },
+      "parse": {
+        "batches_with_label_changes": 0,
+        "batches_with_terminal_changes": 0,
+        "decision_changes": 0,
+        "label_changes": 0,
+        "questions": 10,
+        "questions_decision": [],
+        "questions_label": [],
+        "questions_terminal": [],
+        "questions_wrong_introduced": [],
+        "questions_wrong_removed": [],
+        "references": 10,
+        "slots": 50,
+        "state_transitions": {
+          "correct_release->correct_release": 1,
+          "format_abstention->format_abstention": 5,
+          "no_majority->no_majority": 3,
+          "wrong_release->wrong_release": 1
+        },
+        "terminal_changes": 0,
+        "wrong_introduced": 0,
+        "wrong_removed": 0
+      },
+      "shift": {
+        "batches_with_label_changes": 0,
+        "batches_with_terminal_changes": 0,
+        "decision_changes": 0,
+        "label_changes": 0,
+        "questions": 10,
+        "questions_decision": [],
+        "questions_label": [],
+        "questions_terminal": [],
+        "questions_wrong_introduced": [],
+        "questions_wrong_removed": [],
+        "references": 10,
+        "slots": 50,
+        "state_transitions": {
+          "correct_release->correct_release": 1,
+          "format_abstention->format_abstention": 5,
+          "no_majority->no_majority": 3,
+          "wrong_release->wrong_release": 1
+        },
+        "terminal_changes": 0,
+        "wrong_introduced": 0,
+        "wrong_removed": 0
+      }
+    }
+  },
+  "same_target_questions": [
+    "GSM8K-test-0844",
+    "GSM8K-test-0345"
+  ],
+  "selected_anchor_indices": {
+    "GSM8K-test-0345": {
+      "margin": 2,
+      "parse": 2
+    },
+    "GSM8K-test-0544": {
+      "margin": 0,
+      "parse": 2
+    },
+    "GSM8K-test-0718": {
+      "margin": 2,
+      "parse": 0
+    },
+    "GSM8K-test-0844": {
+      "margin": 4,
+      "parse": 4
+    },
+    "GSM8K-test-0869": {
+      "margin": 1,
+      "parse": 2
+    },
+    "GSM8K-test-1027": {
+      "margin": 1,
+      "parse": 0
+    },
+    "GSM8K-test-1160": {
+      "margin": 1,
+      "parse": 0
+    },
+    "GSM8K-test-1166": {
+      "margin": 0,
+      "parse": 2
+    },
+    "GSM8K-test-1267": {
+      "margin": 2,
+      "parse": 3
+    },
+    "GSM8K-test-1300": {
+      "margin": 0,
+      "parse": 1
+    }
+  },
+  "total": {
+    "calls": 400,
+    "forward_rows": 190429,
+    "median_seconds": 1.964224,
+    "native_keys": 84029,
+    "prefill_rows": 108400,
+    "requests_with_prefix_hits": 1400,
+    "seconds": 856.794609
+  },
+  "trial_work": {
+    "anchor": {
+      "calls": 50,
+      "forward_rows": 19912,
+      "median_seconds": 1.833994,
+      "native_keys": 10412,
+      "prefill_rows": 9750,
+      "requests_with_prefix_hits": 200,
+      "seconds": 99.330273
+    },
+    "cyclic": {
+      "calls": 50,
+      "forward_rows": 19912,
+      "median_seconds": 1.960754,
+      "native_keys": 10412,
+      "prefill_rows": 9750,
+      "requests_with_prefix_hits": 200,
+      "seconds": 101.519079
+    },
+    "margin": {
+      "calls": 50,
+      "forward_rows": 20173,
+      "median_seconds": 1.920958,
+      "native_keys": 10673,
+      "prefill_rows": 9750,
+      "requests_with_prefix_hits": 200,
+      "seconds": 107.382796
+    },
+    "parse": {
+      "calls": 50,
+      "forward_rows": 20398,
+      "median_seconds": 1.80121,
+      "native_keys": 10898,
+      "prefill_rows": 9750,
+      "requests_with_prefix_hits": 200,
+      "seconds": 109.914357
+    },
+    "shift": {
+      "calls": 50,
+      "forward_rows": 19911,
+      "median_seconds": 1.936601,
+      "native_keys": 10411,
+      "prefill_rows": 9750,
+      "requests_with_prefix_hits": 200,
+      "seconds": 99.905117
+    }
+  }
+}

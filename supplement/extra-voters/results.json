@@ -1,0 +1,263 @@
+{
+  "input_sha256": "fead377599181c41453bc3a43cea430417eb677031e68d8b08ac21e67061eedc",
+  "columns": [
+    "endpoints",
+    "all slotwise combinations including endpoints"
+  ],
+  "reducers": {
+    "evalscope-1839": {
+      "pairs_distinguished": [
+        15,
+        16
+      ],
+      "questions": [
+        9,
+        9
+      ],
+      "inputs_in_pairs": [
+        745,
+        1065
+      ],
+      "distinct_inputs": [
+        680,
+        998
+      ],
+      "distinct_inputs_distinguishing": [
+        15,
+        27
+      ],
+      "extra_questions": [],
+      "extra_pair_witnesses": [
+        {
+          "question": "GSM8K-test-0799",
+          "batch": 9,
+          "gold": "20",
+          "x": [
+            "80",
+            "20",
+            "450",
+            "230",
+            "818.5"
+          ],
+          "z": [
+            null,
+            "50",
+            "60",
+            "1200",
+            "818.5"
+          ],
+          "mixed": [
+            null,
+            "20",
+            "450",
+            "230",
+            "818.5"
+          ],
+          "outputs": [
+            0.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    "Skills-679": {
+      "pairs_distinguished": [
+        102,
+        107
+      ],
+      "questions": [
+        32,
+        32
+      ],
+      "inputs_in_pairs": [
+        745,
+        1065
+      ],
+      "distinct_inputs": [
+        680,
+        998
+      ],
+      "distinct_inputs_distinguishing": [
+        131,
+        227
+      ],
+      "extra_questions": [],
+      "extra_pair_witnesses": [
+        {
+          "question": "GSM8K-test-0031",
+          "batch": 1,
+          "gold": "109",
+          "x": [
+            "109",
+            null,
+            "9",
+            "24",
+            "109"
+          ],
+          "z": [
+            "109",
+            null,
+            "9",
+            "109",
+            "88.5"
+          ],
+          "mixed": [
+            "109",
+            null,
+            "9",
+            "24",
+            "88.5"
+          ],
+          "outputs": [
+            1.0,
+            0.25
+          ]
+        },
+        {
+          "question": "GSM8K-test-0732",
+          "batch": 2,
+          "gold": "1",
+          "x": [
+            "7",
+            "3",
+            "12",
+            "1",
+            "3"
+          ],
+          "z": [
+            "8",
+            "3",
+            "12",
+            "2",
+            "11"
+          ],
+          "mixed": [
+            "7",
+            "3",
+            "12",
+            "1",
+            "11"
+          ],
+          "outputs": [
+            1.0,
+            0.2
+          ]
+        },
+        {
+          "question": "GSM8K-test-0884",
+          "batch": 1,
+          "gold": "25",
+          "x": [
+            "20",
+            "25",
+            "50",
+            "16.6666666667",
+            "16.6666666667"
+          ],
+          "z": [
+            "20",
+            null,
+            "50",
+            "21.6666666667",
+            "16.6666666667"
+          ],
+          "mixed": [
+            "20",
+            "25",
+            "50",
+            "21.6666666667",
+            "16.6666666667"
+          ],
+          "outputs": [
+            0.0,
+            0.2
+          ]
+        },
+        {
+          "question": "GSM8K-test-0689",
+          "batch": 2,
+          "gold": "100",
+          "x": [
+            "0",
+            null,
+            "90",
+            "100",
+            "90"
+          ],
+          "z": [
+            "0",
+            "60",
+            "90",
+            "90",
+            "20"
+          ],
+          "mixed": [
+            "0",
+            null,
+            "90",
+            "100",
+            "20"
+          ],
+          "outputs": [
+            0.0,
+            0.25
+          ]
+        },
+        {
+          "question": "GSM8K-test-0689",
+          "batch": 6,
+          "gold": "100",
+          "x": [
+            "100",
+            "220",
+            "140",
+            "100",
+            "90"
+          ],
+          "z": [
+            null,
+            "20",
+            "40",
+            "100",
+            "20"
+          ],
+          "mixed": [
+            "100",
+            "20",
+            "140",
+            "100",
+            "20"
+          ],
+          "outputs": [
+            1.0,
+            0.5
+          ]
+        }
+      ]
+    },
+    "dspy-10720": {
+      "pairs_distinguished": [
+        162,
+        162
+      ],
+      "questions": [
+        31,
+        31
+      ],
+      "inputs_in_pairs": [
+        745,
+        1065
+      ],
+      "distinct_inputs": [
+        680,
+        998
+      ],
+      "distinct_inputs_distinguishing": [
+        225,
+        367
+      ],
+      "extra_questions": [],
+      "extra_pair_witnesses": []
+    }
+  }
+}
